@@ -88,4 +88,5 @@ page.
 The two "pointer at (0,0)" stories open a scroll area that covers the page's top-left corner. Mantine's ScrollArea shows
 its scrollbar on `pointerenter` (`type: 'hover'`), and during a capture the page gets `pointerover` and `pointerenter`
 at (0,0) around the full-page viewport growth, in some loads and not others. So the scrollbar shows in one load and not
-the next. The same stories with the scroll area away from that corner run with a `wait` hook.
+the next. The same stories with the scroll area away from that corner run with a `wait` hook. They come back when
+[visual-check#254](https://github.com/visual-check/visual-check/issues/254) is fixed.
