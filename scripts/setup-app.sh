@@ -10,7 +10,7 @@
 # build command, each Storybook's port and static build, and whether it takes the addon.
 #
 # The app installs the packed browser package, and its config names the loaded image through TEST_APPS_IMAGE, which
-# this script hands to later steps through GITHUB_ENV.
+# this script hands to later steps through GITHUB_ENV. Its package manager and http-server reach them through GITHUB_PATH.
 set -euo pipefail
 
 if [[ $# -ne 1 ]]; then
@@ -89,6 +89,11 @@ else
   "$tools/node_modules/.bin/corepack" enable --install-directory "$tools/bin"
 fi
 export PATH="$tools/bin:$tools/node_modules/.bin:$PATH"
+# Later steps, such as one that rebuilds the Storybooks, get the package manager too.
+if [[ -n ${GITHUB_PATH:-} ]]; then
+  echo "$tools/node_modules/.bin" >> "$GITHUB_PATH"
+  echo "$tools/bin" >> "$GITHUB_PATH"
+fi
 echo '::endgroup::'
 
 names=(cli chromium storybook)
