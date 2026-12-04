@@ -1,0 +1,5 @@
+{
+  "build": "NX_NO_CLOUD=true NX_DAEMON=false pnpm exec nx run ui-storybook:build-storybook --skip-nx-cache",
+  "storybooks": [{ "port": 4400, "staticDir": "dist/storybook/ui-storybook" }],
+  "addon": true
+}

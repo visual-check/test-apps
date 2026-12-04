@@ -1,0 +1,59 @@
+{
+	"generators": {
+		"set-release-version": {
+			"factory": "./src/generators/set-release-version/generator",
+			"schema": "./src/generators/set-release-version/schema.json",
+			"description": "Sets the published @spartan-ng package versions (brain, cli, mcp) in lockstep"
+		},
+		"hlm-to-cli-generator": {
+			"factory": "./src/generators/hlm-to-cli-generator/generator",
+			"schema": "./src/generators/hlm-to-cli-generator/schema.json",
+			"description": "hlm-to-cli-generator generator"
+		},
+		"brain-secondary-entrypoint": {
+			"factory": "./src/generators/brain-secondary-entrypoint/generator",
+			"schema": "./src/generators/brain-secondary-entrypoint/schema.json",
+			"description": "Add a secondary entrypoint to the Brain library"
+		},
+		"helm-secondary-entrypoint": {
+			"factory": "./src/generators/helm-secondary-entrypoint/generator",
+			"schema": "./src/generators/helm-secondary-entrypoint/schema.json",
+			"description": "Create a new Helm secondary entrypoint."
+		},
+		"helm-story": {
+			"factory": "./src/generators/helm-story/generator",
+			"schema": "./src/generators/helm-story/schema.json",
+			"description": "Generate a story for a helm component."
+		},
+		"helm-component": {
+			"factory": "./src/generators/helm-component/generator",
+			"schema": "./src/generators/helm-component/schema.json",
+			"description": "Generate a helm component."
+		},
+		"helm-directive": {
+			"factory": "./src/generators/helm-directive/generator",
+			"schema": "./src/generators/helm-directive/schema.json",
+			"description": "Generate a helm directive."
+		},
+		"helm-documentation": {
+			"factory": "./src/generators/helm-documentation/generator",
+			"schema": "./src/generators/helm-documentation/schema.json",
+			"description": "Generate a documentation page for a Helm component."
+		},
+		"generate-primitive-snippets": {
+			"factory": "./src/generators/generate-primitive-snippets/generator",
+			"schema": "./src/generators/generate-primitive-snippets/schema.json",
+			"description": "Extracts code parts from primitive example and preview components."
+		},
+		"update-contributors": {
+			"factory": "./src/generators/update-contributors/generator",
+			"schema": "./src/generators/update-contributors/schema.json",
+			"description": "Updates the README and three-hundred.ts with all Git contributors who are not already listed"
+		},
+		"generate-hlm-component-preview": {
+			"factory": "./src/generators/generate-hlm-component-preview/generator",
+			"schema": "./src/generators/generate-hlm-component-preview/schema.json",
+			"description": "Generate the hlm component with the correct tailwind classes instead of the spartan classes"
+		}
+	}
+}

@@ -1,9 +1,10 @@
 # The test apps on visual-check's packed packages (visual-check's docs/prd/17-test-apps.md › A run, Jobs). Each app
 # installs the packages with its own package manager, builds and serves its Storybooks with scripts/setup-app.sh, and
 # runs `test` against its committed baselines through visual-check/action. freecodecamp-ui and mantine run through the
-# Action's reusable workflow, sharded, each with its consistency job. react-inspector also runs from a node job container with the
-# docker CLI added, where the browser joins that container's network. On Windows, react-inspector runs from inside a
-# WSL distro with Docker Engine in it. No job installs Docker Desktop, whose install hangs Windows runners.
+# Action's reusable workflow, sharded, each with its consistency job. react-inspector also runs from a node job
+# container with the docker CLI added, where the browser joins that container's network. spartan runs in its own job,
+# which adds an affected run after a global stylesheet change. On Windows, react-inspector runs from inside a WSL distro
+# with Docker Engine in it. No job installs Docker Desktop, whose install hangs Windows runners.
 #
 # This repository's CI calls it, and so does visual-check's on every pull request. A workflow called from another
 # repository's workflow gets that repository's github context, so every checkout here names this repository: that
@@ -106,6 +107,71 @@ jobs:
         with:
           name: test-apps-report-${{ matrix.app }}-${{ matrix.runner }}
           path: apps/${{ matrix.app }}/.visual-check/report/
+          include-hidden-files: true
+          if-no-files-found: ignore
+          retention-days: 7
+
+  # spartan: an Angular Storybook in an Nx workspace, built by an Nx executor target from a project folder with no
+  # package.json, with Tailwind global styles through the builder's styles option. Its config is init's output. After
+  # the plain run, an affected run checks that a change to a global stylesheet selects the stories it changes
+  # (visual-check/visual-check#245).
+  spartan:
+    name: spartan (ubuntu-24.04)
+    needs: ref
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          repository: visual-check/test-apps
+          ref: ${{ needs.ref.outputs.ref }}
+          persist-credentials: false
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version-file: apps/spartan/.nvmrc
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: ${{ inputs.artifact }}
+          path: ${{ runner.temp }}/packages
+      - name: Set up the app
+        working-directory: apps/spartan
+        run: ../../scripts/setup-app.sh "$RUNNER_TEMP/packages"
+      - name: visual-check
+        uses: visual-check/action@d22b2b78c1f46774f69318e08a855300c9df4fee # main
+        with:
+          working-directory: apps/spartan
+      # The setup's install changed package.json and the lockfile, which reach every story, so a local commit takes
+      # them out of the changed files. Then badges lose their rounded corners in the stylesheet tailwind.css imports,
+      # which no story or preview file imports, and the Storybook is rebuilt and served again from the same folder.
+      - name: Affected stories after a global stylesheet change
+        working-directory: apps/spartan
+        run: |
+          git add --all .
+          git -c user.name=test-apps -c user.email=test-apps@localhost commit --quiet --message 'Set up the app'
+          sed -i 's/rounded-4xl/rounded-none/' libs/registry/src/styles/style-nova.css
+          bash -c "$(node -p "require('./test-app.json').build")"
+          status=0
+          ./node_modules/.bin/visual-check test --affected --base HEAD --reporter json > "$RUNNER_TEMP/affected.json" \
+            || status=$?
+          node -e '
+            const report = require(process.argv[1]);
+            const differs = report.snapshots.filter((entry) => entry.status === "differs").map((entry) => entry.story);
+            console.log("Selected by", report.selection.by, JSON.stringify(report.counts), "differ:", differs.join(", "));
+            if (report.selection.by !== "affected" || !differs.includes("badge--default")) {
+              console.error("::error::The affected run missed badge--default, which the stylesheet change alters.");
+              process.exit(1);
+            }
+          ' "$RUNNER_TEMP/affected.json"
+          if [[ $status -ne 1 ]]; then
+            echo "::error::The affected run exited $status, not 1."
+            exit 1
+          fi
+      - name: Upload the report
+        if: failure()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: test-apps-report-spartan
+          path: apps/spartan/.visual-check/report/
           include-hidden-files: true
           if-no-files-found: ignore
           retention-days: 7
