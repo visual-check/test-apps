@@ -1,6 +1,10 @@
 import { useEffect, useRef, useState } from 'react';
 import { useDisclosure } from '@mantine/hooks';
 import { visualCheck } from '../../../../../../.storybook/visual-check';
+import {
+  waitForKeptMountedRef,
+  waitForScrollAreaScrollbar,
+} from '../../../../../../.storybook/visual-check-waits';
 import { Button } from '../Button';
 import { useModalsStack } from '../Modal';
 import { ScrollArea } from '../ScrollArea';
@@ -284,5 +288,6 @@ export function KeepMountedMode() {
   );
 }
 
-ScrollbarWithOffset.parameters = { ...visualCheck({ disable: true }) };
-KeepMountedMode.parameters = { ...visualCheck({ disable: true }) };
+ScrollbarWithOffset.parameters = { ...visualCheck({ wait: waitForScrollAreaScrollbar }) };
+AutosizeScrollarea.parameters = { ...visualCheck({ disable: true }) };
+KeepMountedMode.parameters = { ...visualCheck({ wait: waitForKeptMountedRef }) };

@@ -55,7 +55,12 @@ run time and are never committed.
 - Five stories set `allowOverflow: true`: `aspectratio--unstyled`, and four slider stories whose thumb, at the track's
   end, overflows the viewport by 1 px (`alphaslider--usage`, `hueslider--usage`, `colorpicker--separate-alpha-slider`
   and `colorpicker--separate-hue-slider`).
-- 17 stories are disabled for visual-check (see below).
+- `.storybook/visual-check-waits.ts`: `wait` hooks for four Modal and Drawer stories that change after Storybook says
+  they're done, on timers visual-check can't see. `waitForScrollAreaScrollbar` waits for the scroll area's scrollbar,
+  which mounts after the open transition and shifts the content by its width (`modal--autosize-scrollarea`,
+  `drawer--scrollbar-with-offset`). `waitForKeptMountedRef` waits for the story's 100 ms interval to show the kept
+  input's ref (`modal--keep-mounted-mode`, `drawer--keep-mounted-mode`).
+- 14 stories are disabled for visual-check (see below).
 
 ## Disabled stories
 
@@ -73,15 +78,14 @@ run time and are never committed.
 | `backgroundimage--unstyled` | `packages/@mantine/core/src/components/BackgroundImage/BackgroundImage.story.tsx` | remote image |
 | `accordion--keep-mounted-mode` | `packages/@mantine/core/src/components/Accordion/Accordion.story.tsx` | doesn't render the same way twice, not investigated |
 | `floatingindicator--scaled-element` | `packages/@mantine/core/src/components/FloatingIndicator/FloatingIndicator.story.tsx` | doesn't render the same way twice, not investigated |
-| `modal--keep-mounted-mode` | `packages/@mantine/core/src/components/Modal/Modal.story.tsx` | `changed-after-capture` |
-| `modal--autosize-scrollarea` | `packages/@mantine/core/src/components/Modal/Modal.story.tsx` | `changed-after-capture` |
-| `modal--fullscreen-with-scroll-area` | `packages/@mantine/core/src/components/Modal/Modal.story.tsx` | `changed-after-capture` |
-| `drawer--keep-mounted-mode` | `packages/@mantine/core/src/components/Drawer/Drawer.story.tsx` | `changed-after-capture` |
-| `drawer--scrollbar-with-offset` | `packages/@mantine/core/src/components/Drawer/Drawer.story.tsx` | `changed-after-capture` |
+| `modal--fullscreen-with-scroll-area` | `packages/@mantine/core/src/components/Modal/Modal.story.tsx` | pointer at (0,0) |
+| `drawer--autosize-scrollarea` | `packages/@mantine/core/src/components/Drawer/Drawer.story.tsx` | pointer at (0,0) |
 
 The random-data stories build their data with `Math.random`. visual-check's `randomSeed` wouldn't hold them: a capture
 page is reused from one story to the next, so the sequence a story gets depends on which stories ran before it on that
 page.
 
-The five modal and drawer stories open with a scroll area inside, which still changes in the second after the capture.
-They broke in the first `update-baselines.yml` run on CI; the field trial's CI passed three of them on a retry.
+The two "pointer at (0,0)" stories open a scroll area that covers the page's top-left corner. Mantine's ScrollArea shows
+its scrollbar on `pointerenter` (`type: 'hover'`), and during a capture the page gets `pointerover` and `pointerenter`
+at (0,0) around the full-page viewport growth, in some loads and not others. So the scrollbar shows in one load and not
+the next. The same stories with the scroll area away from that corner run with a `wait` hook.
