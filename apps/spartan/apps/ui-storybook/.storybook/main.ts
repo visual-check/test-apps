@@ -2,7 +2,7 @@ import { dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 const config = {
 	stories: ['../**/*.@(mdx|stories.@(js|jsx|ts|tsx))'],
-	addons: [getAbsolutePath('@storybook/addon-themes')],
+	addons: [getAbsolutePath('@storybook/addon-themes'), getAbsolutePath('@visual-check/storybook-addon')],
 
 	framework: {
 		name: getAbsolutePath('@storybook/angular'),

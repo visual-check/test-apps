@@ -51,6 +51,7 @@ export default meta;
 type Story = StoryObj<HlmTable>;
 
 export const Default: Story = {
+	parameters: { visualCheck: { disable: true } },
 	render: () => ({
 		moduleMetadata: {
 			imports: [TableStory],

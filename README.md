@@ -15,6 +15,7 @@ published are installed and tested in. The spec is visual-check's
 | `dnd-kit` | clauderic/dnd-kit | `ccaf3d5` | MIT | 9.1.21 | Bun 1.3.11 | `stories` on 6006, `stories-vanilla` on 6007, `stories-vue` on 6008, `stories-solid` on 6009, `stories-svelte` on 6010 | 111 (63, 10, 13, 12, 13) | 1 (1, 0, 0, 0, 0) |
 | `sb11` | `apps/freecodecamp-ui`, upgraded | `b0c467b` | BSD-3-Clause | 11.0.0-beta.3 | pnpm 12.21.0 | `sb11` on 6006 | 112 | 4 |
 | `mantine` | mantinedev/mantine | `49e2bcb` | MIT | 10.6.3 + addon, `@storybook/nextjs` | Yarn 4.18.1 | `mantine` on 6006 | 1,810, `@mantine/core` only | 14 |
+| `spartan` | spartan-ng/spartan | `556abc0` | MIT | 10.4.2 + addon, `@storybook/angular` in Nx | pnpm 10.30.3 | `ui-storybook` on 4400 | 259 | 1 |
 
 ## Storybook 11
 
@@ -36,6 +37,7 @@ The reusable workflow `.github/workflows/test-apps.yml` runs every app. This rep
 visual-check's on every pull request. Its jobs:
 
 - The `app` matrix: react-inspector, dnd-kit and sb11 on Linux, each through the Action.
+- spartan through the Action, then an affected run after a change to a global stylesheet (its `UPSTREAM.md` says how).
 - The job container: react-inspector in `node:24-bookworm` with the docker CLI added, as a project whose CI runs in a
   container would. The browser joins that container's network.
 - WSL: react-inspector from inside Ubuntu 24.04 in WSL on a Windows runner, with Docker Engine installed in the distro. It's

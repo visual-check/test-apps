@@ -27,6 +27,7 @@ export default meta;
 type Story = StoryObj<AspectRatio>;
 
 export const Default: Story = {
+	parameters: { visualCheck: { expectedPageErrors: ['ctx.ratio is not a function'] } },
 	args: {
 		ratio: '16/9',
 	},

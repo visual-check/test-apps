@@ -97,6 +97,7 @@ export const Default: Story = {
 };
 
 export const Range: Story = {
+	parameters: { visualCheck: { allowOverflow: true } },
 	args: {
 		value: [20, 50],
 	},
@@ -111,6 +112,7 @@ export const Range: Story = {
 };
 
 export const Disabled: Story = {
+	parameters: { visualCheck: { allowOverflow: true } },
 	args: {
 		value: [50],
 		disabled: true,
@@ -182,6 +184,7 @@ export const Step: Story = {
 };
 
 export const MinStepsBetweenThumbs: Story = {
+	parameters: { visualCheck: { allowOverflow: true } },
 	args: {
 		step: 5,
 		value: [30, 70],
@@ -258,6 +261,7 @@ export const TickLabelInterval: Story = {
 };
 
 export const DraggableRange: Story = {
+	parameters: { visualCheck: { allowOverflow: true } },
 	args: {
 		value: [25, 50],
 		step: 5,
@@ -276,6 +280,7 @@ export const DraggableRange: Story = {
 };
 
 export const DraggableRangeOnly: Story = {
+	parameters: { visualCheck: { allowOverflow: true } },
 	args: {
 		value: [25, 50, 75],
 		step: 5,
@@ -295,6 +300,7 @@ export const DraggableRangeOnly: Story = {
 };
 
 export const TemplateDrivenForm: Story = {
+	parameters: { visualCheck: { allowOverflow: true } },
 	render: (args) => ({
 		props: { ...args, temperature: signal([10]) },
 		template: /* HTML */ `
@@ -325,6 +331,7 @@ export const ReactiveFormControl: Story = {
 };
 
 export const ReactiveFormControlWithInitialValue: Story = {
+	parameters: { visualCheck: { allowOverflow: true } },
 	render: (args) => ({
 		props: { ...args, temperatureGroup: new FormGroup({ temperature: new FormControl([26]) }) },
 		template: /* HTML */ `

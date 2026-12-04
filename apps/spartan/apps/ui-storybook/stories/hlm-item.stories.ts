@@ -229,6 +229,7 @@ export const Group: Story = {
 };
 
 export const Header: Story = {
+	parameters: { visualCheck: { masks: { unsplash: { host: 'images.unsplash.com' } } } },
 	render: () => ({
 		props: {
 			models: [
