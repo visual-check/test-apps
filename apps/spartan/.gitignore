@@ -1,0 +1,73 @@
+# See http://help.github.com/ignore-files/ for more about ignoring files.
+
+# compiled output
+dist
+tmp
+/out-tsc
+.vercel
+
+# dependencies
+node_modules
+
+# IDEs and editors
+/.idea
+.project
+.classpath
+.c9/
+*.launch
+.settings/
+*.sublime-workspace
+
+# IDE - VSCode
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# misc
+/.sass-cache
+/connect.lock
+/coverage
+/libpeerconnection.log
+npm-debug.log
+yarn-error.log
+testem.log
+/typings
+
+# System Files
+.DS_Store
+Thumbs.db
+
+.angular
+
+#env
+.env
+
+#
+/stats.html
+build-storybook.log
+
+.nx/cache
+.nx/workspace-data
+
+
+vite.config.*.timestamp*
+
+vitest.config.*.timestamp*
+### generated docs files
+apps/app/src/public/data/stackblitz-meta.json
+apps/app/src/public/data/stackblitz-project.json
+apps/app/src/public/data/stackblitz-example-files.json
+apps/app/src/public/data/ui-api/
+apps/app/src/public/data/primitives-snippets/
+apps/app/src/public/data/manual-install-snippets/
+
+.cursor/rules/nx-rules.mdc
+.github/instructions/nx.instructions.md
+
+.claude/worktrees
+.nx/polygraph
+.nx/self-healing
+# Vitest browser-mode failure screenshots (debug artifacts, written on test failure)
+**/__screenshots__/

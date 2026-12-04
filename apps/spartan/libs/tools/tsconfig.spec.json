@@ -1,0 +1,11 @@
+{
+	"extends": "./tsconfig.json",
+	"compilerOptions": {
+		"outDir": "../../dist/out-tsc",
+		"module": "preserve",
+		"types": ["vitest/globals", "node"],
+		"moduleResolution": "bundler",
+		"isolatedModules": true
+	},
+	"include": ["vite.config.mts", "src/**/*.test.ts", "src/**/*.spec.ts", "src/**/*.d.ts"]
+}
