@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import { useDisclosure } from '@mantine/hooks';
+import { visualCheck } from '../../../../../../.storybook/visual-check';
 import { Button } from '../Button';
 import { Card } from '../Card';
 import { Menu } from '../Menu';
@@ -418,3 +419,7 @@ export function KeepMountedMode() {
     </div>
   );
 }
+
+FullscreenWithScrollArea.parameters = { ...visualCheck({ disable: true }) };
+AutosizeScrollarea.parameters = { ...visualCheck({ disable: true }) };
+KeepMountedMode.parameters = { ...visualCheck({ disable: true }) };

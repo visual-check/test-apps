@@ -55,7 +55,7 @@ run time and are never committed.
 - Five stories set `allowOverflow: true`: `aspectratio--unstyled`, and four slider stories whose thumb, at the track's
   end, overflows the viewport by 1 px (`alphaslider--usage`, `hueslider--usage`, `colorpicker--separate-alpha-slider`
   and `colorpicker--separate-hue-slider`).
-- 12 stories are disabled for visual-check (see below).
+- 17 stories are disabled for visual-check (see below).
 
 ## Disabled stories
 
@@ -73,7 +73,15 @@ run time and are never committed.
 | `backgroundimage--unstyled` | `packages/@mantine/core/src/components/BackgroundImage/BackgroundImage.story.tsx` | remote image |
 | `accordion--keep-mounted-mode` | `packages/@mantine/core/src/components/Accordion/Accordion.story.tsx` | doesn't render the same way twice, not investigated |
 | `floatingindicator--scaled-element` | `packages/@mantine/core/src/components/FloatingIndicator/FloatingIndicator.story.tsx` | doesn't render the same way twice, not investigated |
+| `modal--keep-mounted-mode` | `packages/@mantine/core/src/components/Modal/Modal.story.tsx` | `changed-after-capture` |
+| `modal--autosize-scrollarea` | `packages/@mantine/core/src/components/Modal/Modal.story.tsx` | `changed-after-capture` |
+| `modal--fullscreen-with-scroll-area` | `packages/@mantine/core/src/components/Modal/Modal.story.tsx` | `changed-after-capture` |
+| `drawer--keep-mounted-mode` | `packages/@mantine/core/src/components/Drawer/Drawer.story.tsx` | `changed-after-capture` |
+| `drawer--scrollbar-with-offset` | `packages/@mantine/core/src/components/Drawer/Drawer.story.tsx` | `changed-after-capture` |
 
 The random-data stories build their data with `Math.random`. visual-check's `randomSeed` wouldn't hold them: a capture
 page is reused from one story to the next, so the sequence a story gets depends on which stories ran before it on that
 page.
+
+The five modal and drawer stories open with a scroll area inside, which still changes in the second after the capture.
+They broke in the first `update-baselines.yml` run on CI; the field trial's CI passed three of them on a retry.

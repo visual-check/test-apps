@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import { useDisclosure } from '@mantine/hooks';
+import { visualCheck } from '../../../../../../.storybook/visual-check';
 import { Button } from '../Button';
 import { useModalsStack } from '../Modal';
 import { ScrollArea } from '../ScrollArea';
@@ -282,3 +283,6 @@ export function KeepMountedMode() {
     </div>
   );
 }
+
+ScrollbarWithOffset.parameters = { ...visualCheck({ disable: true }) };
+KeepMountedMode.parameters = { ...visualCheck({ disable: true }) };
