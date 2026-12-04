@@ -1,3 +1,4 @@
+import { visualCheck } from '../../../../../../.storybook/visual-check';
 import { BackgroundImage } from './BackgroundImage';
 
 export default { title: 'BackgroundImage' };
@@ -31,3 +32,7 @@ export function Unstyled() {
     </div>
   );
 }
+
+Usage.parameters = { ...visualCheck({ disable: true }) };
+
+Unstyled.parameters = { ...visualCheck({ disable: true }) };

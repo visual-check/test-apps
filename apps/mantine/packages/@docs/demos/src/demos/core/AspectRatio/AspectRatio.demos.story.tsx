@@ -1,3 +1,4 @@
+import { visualCheck } from '../../../../../../../.storybook/visual-check';
 import { renderDemo } from '../../../render-demo';
 import * as demos from './index';
 
@@ -9,11 +10,13 @@ export const Demo_image = {
 };
 
 export const Demo_map = {
+  parameters: { ...visualCheck({ disable: true }) },
   name: '⭐ Demo: map',
   render: renderDemo(demos.map),
 };
 
 export const Demo_video = {
+  parameters: { ...visualCheck({ disable: true }) },
   name: '⭐ Demo: video',
   render: renderDemo(demos.video),
 };

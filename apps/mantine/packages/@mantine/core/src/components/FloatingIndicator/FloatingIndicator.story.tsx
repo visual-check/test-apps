@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react';
 import { useDisclosure, useInterval } from '@mantine/hooks';
+import { visualCheck } from '../../../../../../.storybook/visual-check';
 import { Button } from '../Button';
 import { Modal } from '../Modal';
 import { FloatingIndicator } from './FloatingIndicator';
@@ -144,3 +145,5 @@ export function ScaledElement() {
     </div>
   );
 }
+
+ScaledElement.parameters = { ...visualCheck({ disable: true }) };

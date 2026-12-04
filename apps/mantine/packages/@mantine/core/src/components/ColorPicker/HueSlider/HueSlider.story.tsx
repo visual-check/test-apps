@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import { visualCheck } from '../../../../../../../.storybook/visual-check';
 import { HueSlider } from './HueSlider';
 
 export default { title: 'HueSlider' };
@@ -13,3 +14,5 @@ export function Usage() {
     </>
   );
 }
+
+Usage.parameters = { ...visualCheck({ allowOverflow: true }) };

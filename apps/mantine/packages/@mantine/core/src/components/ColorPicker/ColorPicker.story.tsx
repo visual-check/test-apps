@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import { visualCheck } from '../../../../../../.storybook/visual-check';
 import { AlphaSlider } from './AlphaSlider/AlphaSlider';
 import { ColorPicker } from './ColorPicker';
 import { HueSlider } from './HueSlider/HueSlider';
@@ -128,3 +129,6 @@ export function Controlled() {
     </div>
   );
 }
+
+SeparateAlphaSlider.parameters = { ...visualCheck({ allowOverflow: true }) };
+SeparateHueSlider.parameters = { ...visualCheck({ allowOverflow: true }) };

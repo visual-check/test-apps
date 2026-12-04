@@ -1,3 +1,4 @@
+import { visualCheck } from '../../../../../../.storybook/visual-check';
 import { AspectRatio } from './AspectRatio';
 
 export default { title: 'AspectRatio' };
@@ -56,3 +57,5 @@ export function WithinFlexContainer() {
     </div>
   );
 }
+
+Unstyled.parameters = { ...visualCheck({ allowOverflow: true }) };

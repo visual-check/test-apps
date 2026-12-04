@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react';
+import { visualCheck } from '../../../../../../.storybook/visual-check';
 import { TextInput } from '../TextInput';
 import { Accordion } from './Accordion';
 
@@ -177,3 +178,5 @@ export function VariantsWithOrder() {
     </>
   );
 }
+
+KeepMountedMode.parameters = { ...visualCheck({ disable: true }) };

@@ -7,11 +7,11 @@ const __dirname = path.dirname(fileURLToPath(import.meta.url));
 
 const getPath = (storyPath: string) => path.resolve(process.cwd(), storyPath).replace(/\\/g, '/');
 
+// visual-check runs @mantine/core's stories and its demos only (UPSTREAM.md › Local changes).
 function getStoryPaths(fileName: string = '*') {
   return [
-    getPath(`packages/@mantine/*/src/**/${fileName}.story.@(ts|tsx)`),
-    getPath(`packages/@mantinex/*/src/**/${fileName}.story.@(ts|tsx)`),
-    getPath(`packages/@docs/*/src/**/${fileName}.story.@(ts|tsx)`),
+    getPath(`packages/@mantine/core/src/**/${fileName}.story.@(ts|tsx)`),
+    getPath(`packages/@docs/demos/src/demos/core/**/${fileName}.story.@(ts|tsx)`),
   ];
 }
 
@@ -30,7 +30,7 @@ const config: StorybookConfig = {
     sidebarOnboardingChecklist: false,
   },
   stories: storiesPath,
-  addons: [],
+  addons: ['@visual-check/storybook-addon'],
   framework: {
     name: '@storybook/nextjs',
     options: {},

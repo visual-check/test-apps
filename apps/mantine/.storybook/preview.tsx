@@ -8,6 +8,7 @@ import { MantineEmotionProvider } from '@mantine/emotion';
 import { ModalsProvider } from '@mantine/modals';
 import { Notifications } from '@mantine/notifications';
 import { theme } from '../apps/mantine.dev/theme';
+import { visualCheck } from './visual-check';
 
 export const globalTypes = {
   theme: {
@@ -26,6 +27,7 @@ export const globalTypes = {
 
 const preview: Preview = {
   parameters: {
+    ...visualCheck({ wait: waitForCodeHighlight }),
     layout: 'fullscreen',
     controls: {
       matchers: {
@@ -89,14 +91,31 @@ function DirectionWrapper({ children }: { children: React.ReactNode }) {
   );
 }
 
-async function loadShiki() {
-  const { createHighlighter } = await import('shiki');
-  const shiki = await createHighlighter({
-    langs: ['tsx', 'scss', 'html', 'bash', 'json'],
-    themes: [],
-  });
+let shikiPromise: Promise<any> | undefined;
 
-  return shiki;
+function loadShiki() {
+  shikiPromise ??= import('shiki').then(({ createHighlighter }) =>
+    createHighlighter({
+      langs: ['tsx', 'scss', 'html', 'bash', 'json'],
+      themes: [],
+    })
+  );
+
+  return shikiPromise;
+}
+
+const codeHighlightSelector =
+  '[class*="mantine-CodeHighlight"], [class*="mantine-InlineCodeHighlight"]';
+
+// visual-check waits for Shiki before it captures a story that shows a code block, which Shiki highlights after the
+// story renders.
+async function waitForCodeHighlight() {
+  if (!document.querySelector(codeHighlightSelector)) {
+    return;
+  }
+
+  await loadShiki();
+  await new Promise((resolve) => requestAnimationFrame(() => requestAnimationFrame(resolve)));
 }
 
 const shikiAdapter = createShikiAdapter(loadShiki);

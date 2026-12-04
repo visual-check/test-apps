@@ -2,6 +2,7 @@ import { useMemo, useRef, useState } from 'react';
 import { CaretDownIcon } from '@phosphor-icons/react';
 import { useVirtualizer } from '@tanstack/react-virtual';
 import { Highlight, Stack, Text, TextInput } from '../..';
+import { visualCheck } from '../../../../../../.storybook/visual-check';
 import { Button } from '../Button';
 import { Checkbox } from '../Checkbox';
 import { Group } from '../Group';
@@ -820,3 +821,7 @@ export function Virtualized() {
     </div>
   );
 }
+
+LargeTreeNoDragDrop.parameters = { ...visualCheck({ disable: true }) };
+LargeTreeWithDragDrop.parameters = { ...visualCheck({ disable: true }) };
+Virtualized.parameters = { ...visualCheck({ disable: true }) };

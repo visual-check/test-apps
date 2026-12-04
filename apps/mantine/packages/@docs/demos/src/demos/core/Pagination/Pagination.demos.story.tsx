@@ -1,3 +1,4 @@
+import { visualCheck } from '../../../../../../../.storybook/visual-check';
 import { renderDemo } from '../../../render-demo';
 import * as demos from './index';
 
@@ -44,6 +45,7 @@ export const Demo_links = {
 };
 
 export const Demo_withContent = {
+  parameters: { ...visualCheck({ disable: true }) },
   name: '⭐ Demo: withContent',
   render: renderDemo(demos.withContent),
 };

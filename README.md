@@ -14,6 +14,7 @@ published are installed and tested in. The spec is visual-check's
 | `freecodecamp-ui` | freeCodeCamp/ui | `b0c467b` | BSD-3-Clause | 10.6.7 + addon | pnpm 12.21.0 | `freecodecamp-ui` on 6006 | 112 | 4 |
 | `dnd-kit` | clauderic/dnd-kit | `ccaf3d5` | MIT | 9.1.21 | Bun 1.3.11 | `stories` on 6006, `stories-vanilla` on 6007, `stories-vue` on 6008, `stories-solid` on 6009, `stories-svelte` on 6010 | 111 (63, 10, 13, 12, 13) | 1 (1, 0, 0, 0, 0) |
 | `sb11` | `apps/freecodecamp-ui`, upgraded | `b0c467b` | BSD-3-Clause | 11.0.0-beta.3 | pnpm 12.21.0 | `sb11` on 6006 | 112 | 4 |
+| `mantine` | mantinedev/mantine | `49e2bcb` | MIT | 10.6.3 + addon, `@storybook/nextjs` | Yarn 4.18.1 | `mantine` on 6006 | 1,810, `@mantine/core` only | 12 |
 
 ## Storybook 11
 
@@ -39,15 +40,17 @@ visual-check's on every pull request. Its jobs:
   container would. The browser joins that container's network.
 - WSL: react-inspector from inside Ubuntu 24.04 in WSL on a Windows runner, with Docker Engine installed in the distro. It's
   a plain step, `scripts/run-in-wsl.sh`, because no Action can run in the distro.
-- The sharded run: freecodecamp-ui, 3 shards plus its consistency job, through the Action's reusable workflow
-  `visual-check/action/.github/workflows/test.yml`.
+- The sharded runs: freecodecamp-ui and mantine, each 3 shards plus its consistency job, through the Action's reusable
+  workflow `visual-check/action/.github/workflows/test.yml`.
 
 Stories disabled per app are listed in each `UPSTREAM.md`.
 
 ## Disabled stories
 
 A story that breaks, or doesn't render the same way twice, gets `visualCheck({ disable: true })` in its stories file.
-Each one is listed with its reason in the app's `UPSTREAM.md`. Every other story runs, with no filters.
+Each one is listed with its reason in the app's `UPSTREAM.md`. Every other story runs, with no filters, except in
+`mantine`, whose `stories` globs take `@mantine/core`'s stories and its demos only, to keep its baselines and run time
+in bounds (its `UPSTREAM.md` says why).
 
 ## Browser package and image
 
