@@ -1,0 +1,28 @@
+{
+  "id": "details",
+  "name": "Details",
+  "status": "alpha",
+  "a11yReviewed": "2025-01-08",
+  "stories": [
+    {
+      "id": "components-details--default"
+    }
+  ],
+  "importPath": "@primer/react",
+  "props": [],
+  "subcomponents": [
+    {
+      "name": "Details.Summary",
+      "props": [
+        {
+          "name": "as",
+          "derive": true
+        },
+        {
+          "name": "children",
+          "derive": true
+        }
+      ]
+    }
+  ]
+}

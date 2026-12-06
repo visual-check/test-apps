@@ -1,0 +1,124 @@
+{
+  "id": "action_menu",
+  "name": "ActionMenu",
+  "status": "beta",
+  "a11yReviewed": "2025-01-08",
+  "stories": [
+    {
+      "id": "components-actionmenu--default"
+    },
+    {
+      "id": "components-actionmenu-features--links-and-actions"
+    },
+    {
+      "id": "components-actionmenu-features--single-select"
+    },
+    {
+      "id": "components-actionmenu-features--multi-select"
+    },
+    {
+      "id": "components-actionmenu-features--inactive-items"
+    },
+    {
+      "id": "components-actionmenu-features--loading-items"
+    },
+    {
+      "id": "components-actionmenu-features--submenus"
+    }
+  ],
+  "importPath": "@primer/react",
+  "props": [
+    {
+      "name": "children",
+      "derive": true
+    },
+    {
+      "name": "open",
+      "derive": true
+    },
+    {
+      "name": "onOpenChange",
+      "derive": true
+    },
+    {
+      "name": "anchorRef",
+      "derive": true,
+      "description": "Ref to the element the menu is anchored to. Useful for defining an external anchor."
+    }
+  ],
+  "subcomponents": [
+    {
+      "name": "ActionMenu.Button",
+      "props": [
+        {
+          "name": "children",
+          "derive": true
+        }
+      ]
+    },
+    {
+      "name": "ActionMenu.Anchor",
+      "props": [
+        {
+          "name": "children",
+          "derive": true
+        },
+        {
+          "name": "id",
+          "derive": true
+        }
+      ]
+    },
+    {
+      "name": "ActionMenu.Overlay",
+      "props": [
+        {
+          "name": "children",
+          "derive": true
+        },
+        {
+          "name": "align",
+          "type": "'start' | 'center' | 'end'",
+          "defaultValue": "'start'"
+        },
+        {
+          "name": "side",
+          "type": "'inside-top' | 'inside-bottom' | 'inside-left' | 'inside-right' | 'inside-center' | 'outside-top' | 'outside-bottom' | 'outside-left' | 'outside-right'",
+          "defaultValue": "'outside-bottom'",
+          "description": "Controls which side of the anchor the menu will appear. Submenus default to `'outside-right'`."
+        },
+        {
+          "name": "onPositionChange",
+          "derive": true
+        },
+        {
+          "name": "preventFocusOnClose",
+          "derive": true,
+          "description": "If true, focus will not be returned to the anchor or returnFocusRef when the menu closes. Consumers must manage focus themselves."
+        },
+        {
+          "name": "variant",
+          "derive": true
+        },
+        {
+          "name": "data-test-id",
+          "derive": true,
+          "description": "ID to use for React testing utilities."
+        }
+      ]
+    },
+    {
+      "name": "ActionMenu.Divider",
+      "props": [
+        {
+          "name": "className",
+          "derive": true
+        },
+        {
+          "name": "style",
+          "derive": true
+        }
+      ]
+    }
+  ]
+}

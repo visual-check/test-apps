@@ -1,0 +1,63 @@
+{
+  "id": "pagination",
+  "name": "Pagination",
+  "status": "alpha",
+  "a11yReviewed": "2025-01-08",
+  "stories": [
+    {
+      "id": "components-pagination--default"
+    },
+    {
+      "id": "components-pagination-features--larger-page-count-margin"
+    },
+    {
+      "id": "components-pagination-features--hide-page-numbers"
+    },
+    {
+      "id": "components-pagination-features--hide-page-numbers-by-viewport"
+    },
+    {
+      "id": "components-pagination-features--higher-surrounding-page-count"
+    }
+  ],
+  "importPath": "@primer/react",
+  "props": [
+    {
+      "name": "currentPage",
+      "derive": true
+    },
+    {
+      "name": "pageCount",
+      "derive": true
+    },
+    {
+      "name": "hrefBuilder",
+      "derive": true
+    },
+    {
+      "name": "marginPageCount",
+      "derive": true
+    },
+    {
+      "name": "onPageChange",
+      "derive": true
+    },
+    {
+      "name": "showPages",
+      "derive": true
+    },
+    {
+      "name": "surroundingPageCount",
+      "derive": true
+    },
+    {
+      "name": "renderPage",
+      "derive": true
+    },
+    {
+      "name": "className",
+      "derive": true
+    }
+  ],
+  "subcomponents": []
+}

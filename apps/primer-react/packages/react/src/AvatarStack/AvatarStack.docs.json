@@ -1,0 +1,71 @@
+{
+  "id": "avatar_stack",
+  "name": "AvatarStack",
+  "status": "alpha",
+  "a11yReviewed": "2025-01-08",
+  "stories": [
+    {
+      "id": "components-avatarstack--default"
+    },
+    {
+      "id": "components-avatarstack-features--align-left"
+    },
+    {
+      "id": "components-avatarstack-features--align-right"
+    },
+    {
+      "id": "components-avatarstack-features--disable-expand-on-hover"
+    },
+    {
+      "id": "components-avatarstack-features--custom-size-on-parent"
+    },
+    {
+      "id": "components-avatarstack-features--custom-size-on-parent-responsive"
+    },
+    {
+      "id": "components-avatarstack-features--custom-size-on-children"
+    },
+    {
+      "id": "components-avatarstack-features--custom-size-on-children-responsive"
+    },
+    {
+      "id": "components-avatarstack-features--with-single-avatar"
+    }
+  ],
+  "importPath": "@primer/react",
+  "props": [
+    {
+      "name": "children",
+      "derive": true
+    },
+    {
+      "name": "alignRight",
+      "derive": true
+    },
+    {
+      "name": "disableExpand",
+      "derive": true
+    },
+    {
+      "name": "variant",
+      "derive": true
+    },
+    {
+      "name": "shape",
+      "derive": true
+    },
+    {
+      "name": "size",
+      "derive": true
+    },
+    {
+      "name": "className",
+      "derive": true
+    },
+    {
+      "name": "style",
+      "derive": true
+    }
+  ],
+  "subcomponents": []
+}

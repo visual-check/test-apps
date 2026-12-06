@@ -1,0 +1,153 @@
+{
+  "id": "anchored_overlay",
+  "name": "AnchoredOverlay",
+  "status": "alpha",
+  "a11yReviewed": "2025-01-08",
+  "stories": [
+    {
+      "id": "components-anchoredoverlay--default"
+    },
+    {
+      "id": "components-anchoredoverlay-features--portal-inside-scrolling-element"
+    },
+    {
+      "id": "components-anchoredoverlay-features--custom-anchor-id"
+    },
+    {
+      "id": "components-anchoredoverlay-features--height"
+    },
+    {
+      "id": "components-anchoredoverlay-features--width"
+    },
+    {
+      "id": "components-anchoredoverlay-features--anchor-alignment"
+    },
+    {
+      "id": "components-anchoredoverlay-features--anchor-side"
+    },
+    {
+      "id": "components-anchoredoverlay-features--offset-position-from-anchor"
+    },
+    {
+      "id": "components-anchoredoverlay-features--offset-alignment-from-anchor"
+    },
+    {
+      "id": "components-anchoredoverlay-features--focus-trap-overrides"
+    },
+    {
+      "id": "components-anchoredoverlay-features--focus-zone-overrides"
+    },
+    {
+      "id": "components-anchoredoverlay-features--overlay-props-overrides"
+    }
+  ],
+  "importPath": "@primer/react",
+  "props": [
+    {
+      "name": "open",
+      "derive": true
+    },
+    {
+      "name": "onOpen",
+      "derive": true
+    },
+    {
+      "name": "onClose",
+      "derive": true
+    },
+    {
+      "name": "renderAnchor",
+      "derive": true
+    },
+    {
+      "name": "anchorRef",
+      "derive": true
+    },
+    {
+      "name": "anchorId",
+      "derive": true
+    },
+    {
+      "name": "side",
+      "type": "'inside-top' | 'inside-bottom' | 'inside-left' | 'inside-right' | 'inside-center' | 'outside-top' | 'outside-bottom' | 'outside-left' | 'outside-right'",
+      "defaultValue": "'outside-bottom'",
+      "description": ""
+    },
+    {
+      "name": "align",
+      "type": "'start' | 'center' | 'end'",
+      "defaultValue": "'start'",
+      "description": ""
+    },
+    {
+      "name": "alignmentOffset",
+      "type": "number",
+      "defaultValue": "4",
+      "description": "An additional offset, in pixels, to move the floating element from the aligning edge. Positive values move the floating element in the direction of center-alignment. Negative values move the floating element away from center-alignment. When align is `'center`, positive offsets move the floating element right (top or bottom anchor side) or down (left or right anchor side). If using outside positioning, or if `align` is set to `'center'`, this defaults to `0` instead of `4`."
+    },
+    {
+      "name": "anchorOffset",
+      "type": "number",
+      "defaultValue": "4",
+      "description": "The number of pixels between the anchor edge and the floating element. Positive values move the floating element farther from the anchor element (for outside positioning) or further inside the anchor element (for inside positioning). Negative values have the opposite effect. If `side` is set to `'inside-center'`, this defaults to `0` instead of `4`."
+    },
+    {
+      "name": "overlayProps",
+      "derive": true
+    },
+    {
+      "name": "focusTrapSettings",
+      "derive": true
+    },
+    {
+      "name": "focusZoneSettings",
+      "derive": true
+    },
+    {
+      "name": "className",
+      "derive": true
+    },
+    {
+      "name": "preventOverflow",
+      "derive": true
+    },
+    {
+      "name": "height",
+      "derive": true,
+      "type": "'xsmall' | 'small' | 'medium' | 'large' | 'xlarge' | 'auto' | 'initial' | 'fit-content'"
+    },
+    {
+      "name": "width",
+      "derive": true,
+      "type": "'small' | 'medium' | 'large' | 'xlarge' | 'xxlarge' | 'auto'"
+    },
+    {
+      "name": "pinPosition",
+      "derive": true
+    },
+    {
+      "name": "variant",
+      "derive": true
+    },
+    {
+      "name": "onPositionChange",
+      "derive": true
+    },
+    {
+      "name": "displayCloseButton",
+      "derive": true
+    },
+    {
+      "name": "closeButtonProps",
+      "derive": true
+    },
+    {
+      "name": "renderAs",
+      "derive": true
+    },
+    {
+      "name": "cssAnchorPositioningSettings",
+      "derive": true
+    }
+  ]
+}

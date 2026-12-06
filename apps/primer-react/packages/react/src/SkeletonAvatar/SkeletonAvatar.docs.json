@@ -1,0 +1,39 @@
+{
+  "id": "skeleton_avatar",
+  "name": "SkeletonAvatar",
+  "status": "alpha",
+  "a11yReviewed": "2025-01-08",
+  "stories": [
+    {
+      "id": "components-skeleton-skeletonavatar--default"
+    },
+    {
+      "id": "components-skeleton-skeletonavatar-features--square"
+    },
+    {
+      "id": "components-skeleton-skeletonavatar-features--size"
+    },
+    {
+      "id": "components-skeleton-skeletonavatar-features--size-responsive"
+    },
+    {
+      "id": "components-skeleton-skeletonavatar-features--in-a-stack"
+    }
+  ],
+  "importPath": "@primer/react/experimental",
+  "props": [
+    {
+      "name": "size",
+      "derive": true
+    },
+    {
+      "name": "square",
+      "derive": true
+    },
+    {
+      "name": "className",
+      "derive": true
+    }
+  ],
+  "subcomponents": []
+}

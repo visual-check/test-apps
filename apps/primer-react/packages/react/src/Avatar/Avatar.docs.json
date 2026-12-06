@@ -1,0 +1,44 @@
+{
+  "id": "avatar",
+  "name": "Avatar",
+  "status": "alpha",
+  "a11yReviewed": "2025-01-08",
+  "stories": [
+    {
+      "id": "components-avatar--default"
+    },
+    {
+      "id": "components-avatar-features--square"
+    },
+    {
+      "id": "components-avatar-features--size"
+    },
+    {
+      "id": "components-avatar-features--size-responsive"
+    }
+  ],
+  "importPath": "@primer/react",
+  "props": [
+    {
+      "name": "alt",
+      "derive": true
+    },
+    {
+      "name": "size",
+      "derive": true
+    },
+    {
+      "name": "square",
+      "derive": true
+    },
+    {
+      "name": "src",
+      "derive": true
+    },
+    {
+      "name": "className",
+      "derive": true
+    }
+  ],
+  "subcomponents": []
+}

@@ -1,0 +1,37 @@
+{
+  "id": "tooltip",
+  "name": "Tooltip",
+  "docsId": "tooltip",
+  "status": "deprecated",
+  "a11yReviewed": false,
+  "stories": [],
+  "importPath": "@primer/react/deprecated",
+  "props": [
+    {
+      "name": "align",
+      "derive": true
+    },
+    {
+      "name": "direction",
+      "derive": true
+    },
+    {
+      "name": "text",
+      "derive": true
+    },
+    {
+      "name": "noDelay",
+      "derive": true
+    },
+    {
+      "name": "aria-label",
+      "type": "string",
+      "description": "Text used in `aria-label` (for accessibility)"
+    },
+    {
+      "name": "wrap",
+      "derive": true
+    }
+  ],
+  "subcomponents": []
+}

@@ -1,0 +1,185 @@
+{
+  "id": "segmented_control",
+  "name": "SegmentedControl",
+  "status": "alpha",
+  "a11yReviewed": "2025-01-08",
+  "stories": [
+    {
+      "id": "components-segmentedcontrol--default"
+    },
+    {
+      "id": "components-segmentedcontrol-features--with-icons"
+    },
+    {
+      "id": "components-segmentedcontrol-features--controlled"
+    },
+    {
+      "id": "components-segmentedcontrol-features--variant-narrow-hide-labels"
+    },
+    {
+      "id": "components-segmentedcontrol-features--variant-narrow-action-menu"
+    },
+    {
+      "id": "components-segmentedcontrol-features--variant-narrow-action-menu-with-action"
+    },
+    {
+      "id": "components-segmentedcontrol-features--fullwidth-narrow"
+    },
+    {
+      "id": "components-segmentedcontrol-features--fullwidth-regular"
+    },
+    {
+      "id": "components-segmentedcontrol-features--fullwidth-all"
+    },
+    {
+      "id": "components-segmentedcontrol-features--icon-only"
+    },
+    {
+      "id": "components-segmentedcontrol-features--associated-with-a-label-and-caption"
+    },
+    {
+      "id": "components-segmentedcontrol-features--variant-subtle"
+    }
+  ],
+  "importPath": "@primer/react",
+  "props": [
+    {
+      "name": "aria-label",
+      "derive": true
+    },
+    {
+      "name": "aria-labelledby",
+      "derive": true
+    },
+    {
+      "name": "aria-describedby",
+      "derive": true
+    },
+    {
+      "name": "fullWidth",
+      "derive": true
+    },
+    {
+      "name": "onChange",
+      "derive": true
+    },
+    {
+      "name": "variant",
+      "derive": true
+    },
+    {
+      "name": "size",
+      "derive": true
+    },
+    {
+      "name": "className",
+      "derive": true
+    }
+  ],
+  "subcomponents": [
+    {
+      "name": "SegmentedControl.Button",
+      "props": [
+        {
+          "name": "children",
+          "derive": true
+        },
+        {
+          "name": "leadingVisual",
+          "derive": true
+        },
+        {
+          "name": "leadingIcon",
+          "derive": true
+        },
+        {
+          "name": "selected",
+          "derive": true
+        },
+        {
+          "name": "defaultSelected",
+          "derive": true
+        },
+        {
+          "name": "count",
+          "derive": true
+        },
+        {
+          "name": "disabled",
+          "derive": true
+        }
+      ]
+    },
+    {
+      "name": "SegmentedControl.IconButton",
+      "props": [
+        {
+          "name": "aria-label",
+          "derive": true
+        },
+        {
+          "name": "icon",
+          "derive": true
+        },
+        {
+          "name": "selected",
+          "derive": true
+        },
+        {
+          "name": "defaultSelected",
+          "derive": true
+        },
+        {
+          "name": "tooltipDirection",
+          "derive": true
+        },
+        {
+          "name": "description",
+          "derive": true
+        },
+        {
+          "name": "disabled",
+          "derive": true
+        }
+      ]
+    },
+    {
+      "name": "SegmentedControl.Divider",
+      "props": [
+        {
+          "name": "className",
+          "derive": true
+        },
+        {
+          "name": "style",
+          "derive": true
+        }
+      ]
+    },
+    {
+      "name": "SegmentedControl.Action",
+      "props": [
+        {
+          "name": "label",
+          "derive": true
+        },
+        {
+          "name": "icon",
+          "derive": true
+        },
+        {
+          "name": "onClick",
+          "derive": true
+        },
+        {
+          "name": "disabled",
+          "derive": true
+        },
+        {
+          "name": "loading",
+          "derive": true
+        }
+      ]
+    }
+  ]
+}

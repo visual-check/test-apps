@@ -1,0 +1,339 @@
+{
+  "id": "nav_list",
+  "name": "NavList",
+  "status": "alpha",
+  "a11yReviewed": "2025-01-08",
+  "stories": [
+    {
+      "id": "components-navlist--default"
+    },
+    {
+      "id": "components-navlist-features--expand-with-custom-items"
+    },
+    {
+      "id": "components-navlist-features--expand-with-pages"
+    },
+    {
+      "id": "components-navlist-features--group-with-expand-and-custom-items"
+    },
+    {
+      "id": "components-navlist-features--with-description"
+    },
+    {
+      "id": "components-navlist-features--with-expand"
+    },
+    {
+      "id": "components-navlist-features--with-expand-and-icons"
+    },
+    {
+      "id": "components-navlist-features--with-group"
+    },
+    {
+      "id": "components-navlist-features--with-group-expand"
+    },
+    {
+      "id": "components-navlist-features--with-group-heading-links"
+    },
+    {
+      "id": "components-navlist-features--with-inactive-items"
+    },
+    {
+      "id": "components-navlist-features--with-nested-sub-items"
+    },
+    {
+      "id": "components-navlist-features--with-next-js-link"
+    },
+    {
+      "id": "components-navlist-features--with-react-router-link"
+    },
+    {
+      "id": "components-navlist-features--with-reloads"
+    },
+    {
+      "id": "components-navlist-features--with-sub-items"
+    },
+    {
+      "id": "components-navlist-features--with-trailing-action"
+    },
+    {
+      "id": "components-navlist-features--with-trailing-action-in-sub-item"
+    }
+  ],
+  "importPath": "@primer/react",
+  "props": [
+    {
+      "name": "aria-label",
+      "type": "string",
+      "description": "Accessible name for the `nav` landmark. When neither `aria-label` nor `aria-labelledby` is set, the landmark is labelled by `NavList.Heading`."
+    },
+    {
+      "name": "aria-labelledby",
+      "type": "string",
+      "description": "ID of the element that labels the `nav` landmark. Defaults to the `NavList.Heading` id when `aria-label` is not set."
+    },
+    {
+      "name": "children",
+      "derive": true
+    },
+    {
+      "name": "disableItemGap",
+      "derive": true
+    },
+    {
+      "name": "ref",
+      "type": "React.RefObject<HTMLElement>"
+    }
+  ],
+  "subcomponents": [
+    {
+      "name": "NavList.Heading",
+      "props": [
+        {
+          "name": "as",
+          "derive": true
+        },
+        {
+          "name": "visuallyHidden",
+          "derive": true
+        },
+        {
+          "name": "children",
+          "type": "ReactNode",
+          "description": "The text rendered as the NavList's heading."
+        },
+        {
+          "name": "id",
+          "type": "string",
+          "description": "Custom id for the heading element. When set, it is used as the `aria-labelledby` target that names the `nav` landmark; otherwise a generated id is used."
+        },
+        {
+          "name": "className",
+          "type": "string",
+          "description": "Custom CSS class name."
+        },
+        {
+          "name": "style",
+          "type": "React.CSSProperties",
+          "description": "Custom CSS styles."
+        }
+      ]
+    },
+    {
+      "name": "NavList.Item",
+      "props": [
+        {
+          "name": "href",
+          "derive": true
+        },
+        {
+          "name": "aria-current",
+          "derive": true
+        },
+        {
+          "name": "defaultOpen",
+          "derive": true
+        },
+        {
+          "name": "inactiveText",
+          "derive": true
+        },
+        {
+          "name": "tooltipText",
+          "derive": true
+        },
+        {
+          "name": "children",
+          "derive": true
+        },
+        {
+          "name": "ref",
+          "type": "React.RefObject<HTMLAnchorElement>"
+        },
+        {
+          "name": "as",
+          "derive": true,
+          "type": "React.ElementType",
+          "defaultValue": "'a'"
+        }
+      ],
+      "passthrough": {
+        "element": "a",
+        "url": "https://developer.mozilla.org/en-US/docs/Web/HTML/Element/a#Attributes"
+      }
+    },
+    {
+      "name": "NavList.Description",
+      "props": [
+        {
+          "name": "variant",
+          "derive": true,
+          "description": "`inline` descriptions are positioned beside primary text. `block` descriptions are positioned below primary text."
+        },
+        {
+          "name": "truncate",
+          "derive": true
+        },
+        {
+          "name": "className",
+          "derive": true,
+          "description": "Custom CSS class name."
+        },
+        {
+          "name": "style",
+          "derive": true,
+          "description": "Custom CSS styles."
+        }
+      ]
+    },
+    {
+      "name": "NavList.LeadingVisual",
+      "props": []
+    },
+    {
+      "name": "NavList.TrailingVisual",
+      "props": []
+    },
+    {
+      "name": "NavList.SubNav",
+      "props": [
+        {
+          "name": "children",
+          "derive": true
+        },
+        {
+          "name": "ref",
+          "type": "React.RefObject<HTMLElement>"
+        }
+      ]
+    },
+    {
+      "name": "NavList.Group",
+      "props": [
+        {
+          "name": "children",
+          "derive": true
+        },
+        {
+          "name": "title",
+          "derive": true
+        },
+        {
+          "name": "hideDivider",
+          "derive": true
+        }
+      ]
+    },
+    {
+      "name": "NavList.GroupHeading",
+      "props": [
+        {
+          "name": "as",
+          "derive": true,
+          "description": "Heading level for the group heading. Sets the semantic heading tag. Defaults to one level below a `NavList.Heading` (h3 under an h2, h4 under an h3), or `h3` when there is no `NavList.Heading`."
+        },
+        {
+          "name": "auxiliaryText",
+          "derive": true
+        },
+        {
+          "name": "variant",
+          "derive": true
+        },
+        {
+          "name": "visuallyHidden",
+          "derive": true
+        },
+        {
+          "name": "size",
+          "derive": true
+        },
+        {
+          "name": "className",
+          "derive": true
+        },
+        {
+          "name": "style",
+          "derive": true
+        }
+      ]
+    },
+    {
+      "name": "NavList.Divider",
+      "props": [
+        {
+          "name": "className",
+          "derive": true
+        },
+        {
+          "name": "style",
+          "derive": true
+        }
+      ]
+    },
+    {
+      "name": "NavList.TrailingAction",
+      "props": [
+        {
+          "name": "as",
+          "derive": true
+        },
+        {
+          "name": "label",
+          "derive": true,
+          "description": "Accessible name for the control."
+        },
+        {
+          "name": "icon",
+          "derive": true,
+          "description": "Octicon to pass into IconButton. When this is not set, TrailingAction renders as a `Button` instead of an `IconButton`."
+        },
+        {
+          "name": "href",
+          "derive": true,
+          "description": "href when the TrailingAction is rendered as a link."
+        },
+        {
+          "name": "loading",
+          "derive": true
+        },
+        {
+          "name": "tooltipDirection",
+          "derive": true
+        },
+        {
+          "name": "className",
+          "derive": true
+        },
+        {
+          "name": "style",
+          "derive": true
+        }
+      ]
+    },
+    {
+      "name": "NavList.GroupExpand",
+      "props": [
+        {
+          "name": "label",
+          "derive": true
+        },
+        {
+          "name": "pages",
+          "derive": true
+        },
+        {
+          "name": "items",
+          "derive": true
+        },
+        {
+          "name": "renderItem",
+          "derive": true
+        },
+        {
+          "name": "ref",
+          "type": "React.RefObject<HTMLButtonElement>"
+        }
+      ]
+    }
+  ]
+}

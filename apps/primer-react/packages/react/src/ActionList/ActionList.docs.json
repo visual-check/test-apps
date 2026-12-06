@@ -1,0 +1,343 @@
+{
+  "id": "action_list",
+  "name": "ActionList",
+  "status": "beta",
+  "a11yReviewed": "2025-01-08",
+  "stories": [],
+  "importPath": "@primer/react",
+  "props": [
+    {
+      "name": "children",
+      "type": "ActionList.Item[] | ActionList.LinkItem[] | ActionList.Group[]"
+    },
+    {
+      "name": "variant",
+      "derive": true
+    },
+    {
+      "name": "selectionVariant",
+      "derive": true
+    },
+    {
+      "name": "showDividers",
+      "derive": true
+    },
+    {
+      "name": "role",
+      "derive": true
+    },
+    {
+      "name": "disableItemGap",
+      "derive": true
+    },
+    {
+      "name": "disableFocusZone",
+      "derive": true
+    },
+    {
+      "name": "className",
+      "derive": true
+    },
+    {
+      "name": "as",
+      "derive": true,
+      "type": "React.ElementType",
+      "defaultValue": "'ul'"
+    }
+  ],
+  "subcomponents": [
+    {
+      "name": "ActionList.Item",
+      "props": [
+        {
+          "name": "children",
+          "derive": true
+        },
+        {
+          "name": "variant",
+          "derive": true
+        },
+        {
+          "name": "size",
+          "derive": true
+        },
+        {
+          "name": "onSelect",
+          "derive": true
+        },
+        {
+          "name": "selected",
+          "derive": true
+        },
+        {
+          "name": "active",
+          "derive": true
+        },
+        {
+          "name": "disabled",
+          "derive": true
+        },
+        {
+          "name": "inactiveText",
+          "derive": true
+        },
+        {
+          "name": "loading",
+          "derive": true
+        },
+        {
+          "name": "role",
+          "derive": true
+        },
+        {
+          "name": "id",
+          "derive": true
+        },
+        {
+          "name": "className",
+          "derive": true
+        },
+        {
+          "name": "as",
+          "derive": true,
+          "type": "React.ElementType"
+        }
+      ]
+    },
+    {
+      "name": "ActionList.Heading",
+      "props": [
+        {
+          "name": "children",
+          "type": "React.ReactNode",
+          "description": "Use to give a heading to list"
+        },
+        {
+          "name": "as",
+          "derive": true
+        },
+        {
+          "name": "size",
+          "derive": true
+        },
+        {
+          "name": "visuallyHidden",
+          "derive": true
+        },
+        {
+          "name": "className",
+          "derive": true
+        },
+        {
+          "name": "style",
+          "derive": true
+        }
+      ]
+    },
+    {
+      "name": "ActionList.LinkItem",
+      "props": [
+        {
+          "name": "children",
+          "derive": true
+        },
+        {
+          "name": "active",
+          "derive": true
+        },
+        {
+          "name": "size",
+          "derive": true
+        },
+        {
+          "name": "variant",
+          "derive": true
+        },
+        {
+          "name": "inactiveText",
+          "derive": true
+        },
+        {
+          "name": "className",
+          "derive": true
+        },
+        {
+          "name": "ref",
+          "type": "React.RefObject<HTMLAnchorElement>"
+        },
+        {
+          "name": "as",
+          "derive": true,
+          "type": "React.ElementType",
+          "defaultValue": "'a'"
+        }
+      ],
+      "passthrough": {
+        "element": "a",
+        "url": "https://developer.mozilla.org/en-US/docs/Web/HTML/Element/a#Attributes"
+      }
+    },
+    {
+      "name": "ActionList.LeadingVisual",
+      "props": [
+        {
+          "name": "children",
+          "type": "React.ReactNode",
+          "description": "Icon (or similar) positioned before item text."
+        }
+      ]
+    },
+    {
+      "name": "ActionList.TrailingVisual",
+      "props": [
+        {
+          "name": "children",
+          "type": "React.ReactNode",
+          "description": "Visual positioned after item text."
+        }
+      ]
+    },
+    {
+      "name": "ActionList.TrailingAction",
+      "props": [
+        {
+          "name": "as",
+          "derive": true
+        },
+        {
+          "name": "label",
+          "derive": true
+        },
+        {
+          "name": "icon",
+          "derive": true
+        },
+        {
+          "name": "href",
+          "derive": true
+        },
+        {
+          "name": "loading",
+          "derive": true
+        },
+        {
+          "name": "tooltipDirection",
+          "derive": true,
+          "type": "'n' | 'ne' | 'e' | 'se' | 's' | 'sw' | 'w' | 'nw'",
+          "defaultValue": "'w'",
+          "description": "Direction of the tooltip shown when hovering over the TrailingAction. Only applies when `icon` is set."
+        },
+        {
+          "name": "className",
+          "derive": true
+        },
+        {
+          "name": "style",
+          "derive": true
+        }
+      ]
+    },
+    {
+      "name": "ActionList.Description",
+      "props": [
+        {
+          "name": "children",
+          "type": "React.ReactNode"
+        },
+        {
+          "name": "variant",
+          "derive": true
+        },
+        {
+          "name": "className",
+          "derive": true
+        },
+        {
+          "name": "truncate",
+          "derive": true
+        },
+        {
+          "name": "style",
+          "derive": true
+        }
+      ]
+    },
+    {
+      "name": "ActionList.GroupHeading",
+      "props": [
+        {
+          "name": "children",
+          "type": "React.ReactNode",
+          "description": "Use to give a heading to the groups"
+        },
+        {
+          "name": "variant",
+          "derive": true
+        },
+        {
+          "name": "auxiliaryText",
+          "derive": true
+        },
+        {
+          "name": "as",
+          "derive": true
+        },
+        {
+          "name": "headingWrapElement",
+          "derive": true
+        },
+        {
+          "name": "className",
+          "derive": true
+        },
+        {
+          "name": "style",
+          "derive": true
+        }
+      ]
+    },
+    {
+      "name": "ActionList.Group",
+      "props": [
+        {
+          "name": "children",
+          "type": "ActionList.Item[] | ActionList.LinkItem[]"
+        },
+        {
+          "name": "title",
+          "derive": true
+        },
+        {
+          "name": "auxiliaryText",
+          "derive": true
+        },
+        {
+          "name": "variant",
+          "derive": true
+        },
+        {
+          "name": "selectionVariant",
+          "derive": true
+        },
+        {
+          "name": "role",
+          "type": "AriaRole",
+          "description": "ARIA role describing the function of the list inside the group. `listbox` and `menu` are common values."
+        }
+      ]
+    },
+    {
+      "name": "ActionList.Divider",
+      "props": [
+        {
+          "name": "className",
+          "derive": true
+        },
+        {
+          "name": "style",
+          "derive": true
+        }
+      ]
+    }
+  ]
+}

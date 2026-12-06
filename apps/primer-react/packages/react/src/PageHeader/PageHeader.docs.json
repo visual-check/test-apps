@@ -1,0 +1,298 @@
+{
+  "id": "page_header",
+  "name": "PageHeader",
+  "status": "beta",
+  "a11yReviewed": "2025-01-08",
+  "stories": [
+    {
+      "id": "components-pageheader--default"
+    },
+    {
+      "id": "components-pageheader-features--has-title-only"
+    },
+    {
+      "id": "components-pageheader-features--has-large-title"
+    },
+    {
+      "id": "components-pageheader-features--with-leading-and-trailing-visuals"
+    },
+    {
+      "id": "components-pageheader-features--with-leading-visual-hidden-on-regular-viewport"
+    },
+    {
+      "id": "components-pageheader-features--with-actions"
+    },
+    {
+      "id": "components-pageheader-features--with-description-slot"
+    },
+    {
+      "id": "components-pageheader-features--with-navigation-slot"
+    },
+    {
+      "id": "components-pageheader-features--with-custom-navigation"
+    },
+    {
+      "id": "components-pageheader-features--with-leading-and-trailing-actions"
+    },
+    {
+      "id": "components-pageheader-features--with-parent-link-and-actions-of-context-area"
+    },
+    {
+      "id": "components-pageheader-features--with-context-bar-and-actions-of-context-area"
+    },
+    {
+      "id": "components-pageheader-features--with-actions-that-have-responsive-content"
+    }
+  ],
+  "importPath": "@primer/react",
+  "props": [
+    {
+      "name": "aria-label",
+      "derive": true
+    },
+    {
+      "name": "className",
+      "derive": true
+    },
+    {
+      "name": "role",
+      "derive": true
+    },
+    {
+      "name": "as",
+      "derive": true,
+      "type": "React.ElementType"
+    },
+    {
+      "name": "hasBorder",
+      "derive": true
+    }
+  ],
+  "subcomponents": [
+    {
+      "name": "PageHeader.ContextArea",
+      "props": [
+        {
+          "name": "className",
+          "derive": true
+        },
+        {
+          "name": "hidden",
+          "derive": true,
+          "defaultValue": "{narrow: false, regular: true, wide: true}"
+        }
+      ]
+    },
+    {
+      "name": "PageHeader.ParentLink",
+      "props": [
+        {
+          "name": "aria-label",
+          "derive": true
+        },
+        {
+          "name": "className",
+          "derive": true
+        },
+        {
+          "name": "href",
+          "type": "string",
+          "defaultValue": "",
+          "description": "The URL to link to."
+        },
+        {
+          "name": "hidden",
+          "derive": true,
+          "defaultValue": "{narrow: false, regular: true, wide: true}"
+        },
+        {
+          "name": "as",
+          "derive": true,
+          "type": "React.ElementType",
+          "defaultValue": "'a'",
+          "description": "Change the root node to another HTML element or custom component."
+        }
+      ]
+    },
+    {
+      "name": "PageHeader.ContextBar",
+      "props": [
+        {
+          "name": "className",
+          "derive": true
+        },
+        {
+          "name": "hidden",
+          "derive": true,
+          "defaultValue": "{narrow: false, regular: true, wide: true}"
+        }
+      ]
+    },
+    {
+      "name": "PageHeader.ContextAreaActions",
+      "props": [
+        {
+          "name": "className",
+          "derive": true
+        },
+        {
+          "name": "hidden",
+          "derive": true,
+          "defaultValue": "{narrow: false, regular: true, wide: true}"
+        }
+      ]
+    },
+    {
+      "name": "PageHeader.TitleArea",
+      "props": [
+        {
+          "name": "className",
+          "derive": true
+        },
+        {
+          "name": "hidden",
+          "derive": true
+        },
+        {
+          "name": "variant",
+          "derive": true
+        }
+      ]
+    },
+    {
+      "name": "PageHeader.LeadingAction",
+      "props": [
+        {
+          "name": "className",
+          "derive": true
+        },
+        {
+          "name": "hidden",
+          "derive": true,
+          "defaultValue": "{narrow: true, regular: false, wide: false}"
+        }
+      ]
+    },
+    {
+      "name": "PageHeader.LeadingVisual",
+      "props": [
+        {
+          "name": "className",
+          "derive": true
+        },
+        {
+          "name": "hidden",
+          "derive": true
+        }
+      ]
+    },
+    {
+      "name": "PageHeader.Title",
+      "props": [
+        {
+          "name": "className",
+          "derive": true
+        },
+        {
+          "name": "hidden",
+          "derive": true
+        },
+        {
+          "name": "as",
+          "derive": true
+        }
+      ]
+    },
+    {
+      "name": "PageHeader.TrailingVisual",
+      "props": [
+        {
+          "name": "className",
+          "derive": true
+        },
+        {
+          "name": "hidden",
+          "derive": true
+        }
+      ]
+    },
+    {
+      "name": "PageHeader.TrailingAction",
+      "props": [
+        {
+          "name": "className",
+          "derive": true
+        },
+        {
+          "name": "hidden",
+          "derive": true,
+          "defaultValue": "{narrow: true, regular: false, wide: false}"
+        }
+      ]
+    },
+    {
+      "name": "PageHeader.Actions",
+      "props": [
+        {
+          "name": "className",
+          "derive": true
+        },
+        {
+          "name": "hidden",
+          "derive": true
+        }
+      ]
+    },
+    {
+      "name": "PageHeader.Breadcrumbs",
+      "props": [
+        {
+          "name": "className",
+          "derive": true
+        },
+        {
+          "name": "hidden",
+          "derive": true
+        }
+      ]
+    },
+    {
+      "name": "PageHeader.Description",
+      "props": [
+        {
+          "name": "className",
+          "derive": true
+        },
+        {
+          "name": "hidden",
+          "derive": true
+        }
+      ]
+    },
+    {
+      "name": "PageHeader.Navigation",
+      "props": [
+        {
+          "name": "aria-label",
+          "derive": true
+        },
+        {
+          "name": "aria-labelledby",
+          "derive": true
+        },
+        {
+          "name": "as",
+          "derive": true
+        },
+        {
+          "name": "className",
+          "derive": true
+        },
+        {
+          "name": "hidden",
+          "derive": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,323 @@
+{
+  "id": "split_page_layout",
+  "name": "SplitPageLayout",
+  "status": "alpha",
+  "a11yReviewed": "2025-01-08",
+  "stories": [
+    {
+      "id": "components-splitpagelayout--default"
+    },
+    {
+      "id": "components-splitpagelayout-features--settings-page"
+    },
+    {
+      "id": "components-splitpagelayout-features--with-sidebar-start"
+    },
+    {
+      "id": "components-splitpagelayout-features--with-sidebar-end"
+    },
+    {
+      "id": "components-splitpagelayout-features--with-resizable-sidebar"
+    },
+    {
+      "id": "components-splitpagelayout-features--with-sidebar-and-resizable-pane"
+    },
+    {
+      "id": "components-splitpagelayout-features--with-sticky-sidebar"
+    },
+    {
+      "id": "components-splitpagelayout-features--sidebar-fullscreen-responsive-variant"
+    }
+  ],
+  "importPath": "@primer/react",
+  "props": [
+    {
+      "name": "className",
+      "derive": true
+    }
+  ],
+  "subcomponents": [
+    {
+      "name": "SplitPageLayout.Header",
+      "props": [
+        {
+          "name": "aria-label",
+          "derive": true
+        },
+        {
+          "name": "aria-labelledby",
+          "derive": true
+        },
+        {
+          "name": "padding",
+          "derive": true,
+          "type": "'none' | 'condensed' | 'normal'",
+          "defaultValue": "'normal'"
+        },
+        {
+          "name": "divider",
+          "derive": true,
+          "defaultValue": "'line'"
+        },
+        {
+          "name": "hidden",
+          "derive": true
+        },
+        {
+          "name": "dividerWhenNarrow",
+          "derive": true
+        },
+        {
+          "name": "className",
+          "derive": true
+        },
+        {
+          "name": "style",
+          "derive": true
+        }
+      ]
+    },
+    {
+      "name": "SplitPageLayout.Content",
+      "props": [
+        {
+          "name": "aria-label",
+          "derive": true
+        },
+        {
+          "name": "aria-labelledby",
+          "derive": true
+        },
+        {
+          "name": "as",
+          "derive": true
+        },
+        {
+          "name": "width",
+          "derive": true,
+          "defaultValue": "'large'"
+        },
+        {
+          "name": "padding",
+          "derive": true,
+          "type": "'none' | 'condensed' | 'normal'",
+          "defaultValue": "'normal'"
+        },
+        {
+          "name": "hidden",
+          "derive": true
+        },
+        {
+          "name": "className",
+          "derive": true
+        },
+        {
+          "name": "style",
+          "derive": true
+        }
+      ]
+    },
+    {
+      "name": "SplitPageLayout.Pane",
+      "props": [
+        {
+          "name": "aria-label",
+          "derive": true
+        },
+        {
+          "name": "aria-labelledby",
+          "derive": true
+        },
+        {
+          "name": "width",
+          "derive": true
+        },
+        {
+          "name": "minWidth",
+          "derive": true
+        },
+        {
+          "name": "resizable",
+          "derive": true
+        },
+        {
+          "name": "currentWidth",
+          "derive": true
+        },
+        {
+          "name": "onResizeEnd",
+          "derive": true
+        },
+        {
+          "name": "widthStorageKey",
+          "derive": true
+        },
+        {
+          "name": "sticky",
+          "derive": true,
+          "defaultValue": "true"
+        },
+        {
+          "name": "offsetHeader",
+          "derive": true
+        },
+        {
+          "name": "padding",
+          "derive": true,
+          "type": "'none' | 'condensed' | 'normal'",
+          "defaultValue": "'normal'"
+        },
+        {
+          "name": "divider",
+          "derive": true,
+          "defaultValue": "'line'"
+        },
+        {
+          "name": "hidden",
+          "derive": true
+        },
+        {
+          "name": "position",
+          "derive": true,
+          "defaultValue": "'start'"
+        },
+        {
+          "name": "positionWhenNarrow",
+          "derive": true
+        },
+        {
+          "name": "dividerWhenNarrow",
+          "derive": true
+        },
+        {
+          "name": "id",
+          "derive": true
+        },
+        {
+          "name": "className",
+          "derive": true
+        },
+        {
+          "name": "style",
+          "derive": true
+        }
+      ]
+    },
+    {
+      "name": "SplitPageLayout.Sidebar",
+      "props": [
+        {
+          "name": "aria-label",
+          "derive": true
+        },
+        {
+          "name": "aria-labelledby",
+          "derive": true
+        },
+        {
+          "name": "position",
+          "derive": true
+        },
+        {
+          "name": "width",
+          "derive": true
+        },
+        {
+          "name": "minWidth",
+          "derive": true
+        },
+        {
+          "name": "resizable",
+          "derive": true
+        },
+        {
+          "name": "padding",
+          "derive": true,
+          "type": "'none' | 'condensed' | 'normal'",
+          "defaultValue": "'normal'"
+        },
+        {
+          "name": "divider",
+          "derive": true,
+          "defaultValue": "'line'"
+        },
+        {
+          "name": "sticky",
+          "derive": true
+        },
+        {
+          "name": "responsiveVariant",
+          "derive": true
+        },
+        {
+          "name": "hidden",
+          "derive": true
+        },
+        {
+          "name": "currentWidth",
+          "derive": true
+        },
+        {
+          "name": "onResizeEnd",
+          "derive": true
+        },
+        {
+          "name": "widthStorageKey",
+          "derive": true
+        },
+        {
+          "name": "id",
+          "derive": true
+        },
+        {
+          "name": "className",
+          "derive": true
+        },
+        {
+          "name": "style",
+          "derive": true
+        }
+      ]
+    },
+    {
+      "name": "SplitPageLayout.Footer",
+      "props": [
+        {
+          "name": "aria-label",
+          "derive": true
+        },
+        {
+          "name": "aria-labelledby",
+          "derive": true
+        },
+        {
+          "name": "padding",
+          "derive": true,
+          "type": "'none' | 'condensed' | 'normal'",
+          "defaultValue": "'normal'"
+        },
+        {
+          "name": "divider",
+          "derive": true,
+          "defaultValue": "'line'"
+        },
+        {
+          "name": "hidden",
+          "derive": true
+        },
+        {
+          "name": "dividerWhenNarrow",
+          "derive": true
+        },
+        {
+          "name": "className",
+          "derive": true
+        },
+        {
+          "name": "style",
+          "derive": true
+        }
+      ]
+    }
+  ]
+}

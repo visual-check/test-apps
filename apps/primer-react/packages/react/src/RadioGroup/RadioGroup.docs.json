@@ -1,0 +1,105 @@
+{
+  "id": "radio_group",
+  "name": "RadioGroup",
+  "status": "alpha",
+  "a11yReviewed": "2025-01-08",
+  "stories": [
+    {
+      "id": "components-radiogroup--default"
+    },
+    {
+      "id": "components-radiogroup-features--visually-hidden-label"
+    },
+    {
+      "id": "components-radiogroup-features--with-external-label"
+    },
+    {
+      "id": "components-radiogroup-features--error"
+    },
+    {
+      "id": "components-radiogroup-features--success"
+    },
+    {
+      "id": "components-radiogroup-features--caption"
+    }
+  ],
+  "importPath": "@primer/react",
+  "props": [
+    {
+      "name": "aria-labelledby",
+      "derive": true
+    },
+    {
+      "name": "children",
+      "type": "React.ReactNode",
+      "description": "`RadioGroup.Label`, `RadioGroup.Caption`, `RadioGroup.Validation`, and a `FormControl` for each option."
+    },
+    {
+      "name": "disabled",
+      "derive": true
+    },
+    {
+      "name": "id",
+      "derive": true
+    },
+    {
+      "name": "name",
+      "derive": true
+    },
+    {
+      "name": "onChange",
+      "derive": true
+    },
+    {
+      "name": "required",
+      "derive": true
+    },
+    {
+      "name": "className",
+      "derive": true
+    }
+  ],
+  "subcomponents": [
+    {
+      "name": "RadioGroup.Label",
+      "props": [
+        {
+          "name": "visuallyHidden",
+          "derive": true
+        },
+        {
+          "name": "className",
+          "derive": true
+        }
+      ]
+    },
+    {
+      "name": "RadioGroup.Caption",
+      "props": [
+        {
+          "name": "children",
+          "type": "React.ReactNode",
+          "description": "The caption content"
+        },
+        {
+          "name": "className",
+          "derive": true
+        }
+      ]
+    },
+    {
+      "name": "RadioGroup.Validation",
+      "props": [
+        {
+          "name": "children",
+          "type": "React.ReactNode",
+          "description": "The validation message"
+        },
+        {
+          "name": "variant",
+          "derive": true
+        }
+      ]
+    }
+  ]
+}

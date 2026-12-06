@@ -1,0 +1,296 @@
+{
+  "id": "select_panel",
+  "docsId": "select_panel",
+  "name": "SelectPanel",
+  "status": "alpha",
+  "a11yReviewed": "2025-01-08",
+  "stories": [
+    {
+      "id": "components-selectpanel--default"
+    },
+    {
+      "id": "components-selectpanel-features--with-item-dividers"
+    },
+    {
+      "id": "components-selectpanel-features--with-placeholder-for-search-input"
+    },
+    {
+      "id": "components-selectpanel-features--single-select"
+    },
+    {
+      "id": "components-selectpanel-features--multi-select"
+    },
+    {
+      "id": "components-selectpanel-features--with-external-anchor"
+    },
+    {
+      "id": "components-selectpanel-features--with-secondary-action-button"
+    },
+    {
+      "id": "components-selectpanel-features--with-secondary-action-link"
+    },
+    {
+      "id": "components-selectpanel-features--with-groups"
+    }
+  ],
+  "importPath": "@primer/react",
+  "props": [
+    {
+      "name": "items",
+      "derive": true
+    },
+    {
+      "name": "title",
+      "derive": true
+    },
+    {
+      "name": "subtitle",
+      "derive": true
+    },
+    {
+      "name": "open",
+      "derive": true
+    },
+    {
+      "name": "onOpenChange",
+      "derive": true
+    },
+    {
+      "name": "selected",
+      "derive": true
+    },
+    {
+      "name": "onSelectedChange",
+      "derive": true
+    },
+    {
+      "name": "variant",
+      "derive": true
+    },
+    {
+      "name": "onCancel",
+      "derive": true
+    },
+    {
+      "name": "renderAnchor",
+      "derive": true
+    },
+    {
+      "name": "anchorRef",
+      "derive": true
+    },
+    {
+      "name": "anchorId",
+      "derive": true
+    },
+    {
+      "name": "id",
+      "derive": true,
+      "description": "The `id` applied to the anchor element."
+    },
+    {
+      "name": "placeholder",
+      "derive": true
+    },
+    {
+      "name": "placeholderText",
+      "derive": true,
+      "defaultValue": "'Filter items'"
+    },
+    {
+      "name": "inputLabel",
+      "derive": true
+    },
+    {
+      "name": "aria-label",
+      "derive": true
+    },
+    {
+      "name": "filterValue",
+      "derive": true
+    },
+    {
+      "name": "onFilterChange",
+      "derive": true
+    },
+    {
+      "name": "textInputProps",
+      "derive": true
+    },
+    {
+      "name": "inputRef",
+      "derive": true
+    },
+    {
+      "name": "message",
+      "derive": true
+    },
+    {
+      "name": "notice",
+      "derive": true
+    },
+    {
+      "name": "secondaryAction",
+      "derive": true
+    },
+    {
+      "name": "footer",
+      "derive": true
+    },
+    {
+      "name": "loading",
+      "derive": true,
+      "description": "Whether the panel is in a loading state. When omitted, the panel infers the loading state from `items`, showing a loading indicator while `items` is empty.",
+      "defaultValue": ""
+    },
+    {
+      "name": "initialLoadingType",
+      "derive": true
+    },
+    {
+      "name": "showSelectedOptionsFirst",
+      "derive": true
+    },
+    {
+      "name": "showSelectAll",
+      "derive": true
+    },
+    {
+      "name": "showItemDividers",
+      "derive": true
+    },
+    {
+      "name": "groupMetadata",
+      "derive": true
+    },
+    {
+      "name": "renderItem",
+      "derive": true
+    },
+    {
+      "name": "renderGroup",
+      "derive": true
+    },
+    {
+      "name": "virtualized",
+      "derive": true
+    },
+    {
+      "name": "actionListProps",
+      "derive": true
+    },
+    {
+      "name": "scrollContainerRef",
+      "derive": true
+    },
+    {
+      "name": "focusOutBehavior",
+      "derive": true
+    },
+    {
+      "name": "focusPrependedElements",
+      "derive": true
+    },
+    {
+      "name": "onActiveDescendantChanged",
+      "derive": true
+    },
+    {
+      "name": "disableSelectOnHover",
+      "derive": true
+    },
+    {
+      "name": "setInitialFocus",
+      "derive": true
+    },
+    {
+      "name": "scrollBehavior",
+      "derive": true
+    },
+    {
+      "name": "announcementsEnabled",
+      "derive": true
+    },
+    {
+      "name": "overlayProps",
+      "derive": true
+    },
+    {
+      "name": "width",
+      "derive": true,
+      "type": "'small' | 'medium' | 'large' | 'xlarge' | 'xxlarge' | 'auto'"
+    },
+    {
+      "name": "height",
+      "derive": true,
+      "type": "'xsmall' | 'small' | 'medium' | 'large' | 'xlarge' | 'auto' | 'initial' | 'fit-content'"
+    },
+    {
+      "name": "align",
+      "type": "'start' | 'center' | 'end'",
+      "defaultValue": "'start'",
+      "description": "Determines the alignment of the panel relative to the anchor. `start` aligns the left edge of the panel with the left edge of the anchor."
+    },
+    {
+      "name": "displayInViewport",
+      "type": "boolean",
+      "defaultValue": "false",
+      "description": "If true, the panel will attempt to fit entirely into the visible viewport, without having to scroll."
+    },
+    {
+      "name": "cssAnchorPositioningSettings",
+      "derive": true
+    },
+    {
+      "name": "disableFullscreenOnNarrow",
+      "derive": true
+    },
+    {
+      "name": "className",
+      "derive": true
+    }
+  ],
+  "subcomponents": [
+    {
+      "name": "SelectPanel.SecondaryActionButton",
+      "props": []
+    },
+    {
+      "name": "SelectPanel.SecondaryActionLink",
+      "props": [],
+      "passthrough": {
+        "element": "LinkButton",
+        "url": "/react/Button"
+      }
+    },
+    {
+      "name": "SelectPanel.Message",
+      "props": [
+        {
+          "name": "children",
+          "derive": true
+        },
+        {
+          "name": "title",
+          "derive": true
+        },
+        {
+          "name": "variant",
+          "derive": true
+        },
+        {
+          "name": "icon",
+          "derive": true
+        },
+        {
+          "name": "action",
+          "derive": true
+        },
+        {
+          "name": "className",
+          "derive": true
+        }
+      ]
+    }
+  ]
+}

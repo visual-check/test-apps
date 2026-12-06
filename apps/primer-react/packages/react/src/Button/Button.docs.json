@@ -1,0 +1,169 @@
+{
+  "id": "button",
+  "name": "Button",
+  "status": "alpha",
+  "a11yReviewed": "2025-01-08",
+  "stories": [
+    {
+      "id": "components-button--default"
+    },
+    {
+      "id": "components-button-features--primary"
+    },
+    {
+      "id": "components-button-features--danger"
+    },
+    {
+      "id": "components-button-features--invisible"
+    },
+    {
+      "id": "components-button-features--link"
+    },
+    {
+      "id": "components-button-features--leading-visual"
+    },
+    {
+      "id": "components-button-features--trailing-visual"
+    },
+    {
+      "id": "components-button-features--trailing-counter"
+    },
+    {
+      "id": "components-button-features--trailing-counter-with-no-text"
+    },
+    {
+      "id": "components-button-features--trailing-counter-all-variants"
+    },
+    {
+      "id": "components-button-features--trailing-action"
+    },
+    {
+      "id": "components-button-features--block"
+    },
+    {
+      "id": "components-button-features--disabled"
+    },
+    {
+      "id": "components-button-features--inactive"
+    },
+    {
+      "id": "components-button-features--small"
+    },
+    {
+      "id": "components-button-features--medium"
+    },
+    {
+      "id": "components-button-features--large"
+    },
+    {
+      "id": "components-button-features--loading"
+    },
+    {
+      "id": "components-button-features--loading-custom-announcement"
+    },
+    {
+      "id": "components-button-features--loading-with-leading-visual"
+    },
+    {
+      "id": "components-button-features--loading-with-trailing-visual"
+    },
+    {
+      "id": "components-button-features--loading-with-trailing-action"
+    },
+    {
+      "id": "components-button-features--loading-trigger"
+    },
+    {
+      "id": "components-button-examples--loading-status-announcement-successful"
+    },
+    {
+      "id": "components-button-examples--loading-status-announcement-error"
+    },
+    {
+      "id": "components-button-features--label-wrap"
+    },
+    {
+      "id": "components-button-features--inactive-button-with-tooltip"
+    },
+    {
+      "id": "components-button-features--expanded-button"
+    }
+  ],
+  "importPath": "@primer/react",
+  "props": [
+    {
+      "name": "alignContent",
+      "derive": true
+    },
+    {
+      "name": "as",
+      "derive": true,
+      "defaultValue": "'button'"
+    },
+    {
+      "name": "href",
+      "type": "string",
+      "description": "**May only be used when `as` is set to 'a'**.\n The URL the button links to. If `as` is set to 'a', this prop is required."
+    },
+    {
+      "name": "block",
+      "derive": true
+    },
+    {
+      "name": "children",
+      "derive": true
+    },
+    {
+      "name": "count",
+      "derive": true
+    },
+    {
+      "name": "inactive",
+      "derive": true
+    },
+    {
+      "name": "leadingVisual",
+      "derive": true
+    },
+    {
+      "name": "loading",
+      "derive": true
+    },
+    {
+      "name": "loadingAnnouncement",
+      "derive": true
+    },
+    {
+      "name": "ref",
+      "type": "React.RefObject<HTMLButtonElement>"
+    },
+    {
+      "name": "size",
+      "derive": true
+    },
+    {
+      "name": "trailingVisual",
+      "derive": true
+    },
+    {
+      "name": "trailingAction",
+      "derive": true
+    },
+    {
+      "name": "variant",
+      "derive": true
+    },
+    {
+      "name": "labelWrap",
+      "derive": true
+    },
+    {
+      "name": "disabled",
+      "derive": true
+    },
+    {
+      "name": "notificationIndicator",
+      "derive": true
+    }
+  ]
+}

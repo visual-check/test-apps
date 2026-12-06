@@ -1,0 +1,135 @@
+{
+  "id": "overlay",
+  "name": "Overlay",
+  "status": "alpha",
+  "a11yReviewed": "2025-01-08",
+  "stories": [
+    {
+      "id": "private-components-overlay--default"
+    },
+    {
+      "id": "private-components-overlay-features--dialog-overlay"
+    },
+    {
+      "id": "private-components-overlay-features--positioned-overlays"
+    }
+  ],
+  "importPath": "@primer/react",
+  "props": [
+    {
+      "name": "preventFocusOnOpen",
+      "derive": true
+    },
+    {
+      "name": "preventFocusOnClose",
+      "derive": true
+    },
+    {
+      "name": "returnFocusRef",
+      "derive": true
+    },
+    {
+      "name": "onClickOutside",
+      "derive": true
+    },
+    {
+      "name": "onEscape",
+      "derive": true
+    },
+    {
+      "name": "ignoreClickRefs",
+      "derive": true
+    },
+    {
+      "name": "initialFocusRef",
+      "derive": true
+    },
+    {
+      "name": "width",
+      "derive": true,
+      "type": "'small' | 'medium' | 'large' | 'xlarge' | 'xxlarge' | 'auto'"
+    },
+    {
+      "name": "height",
+      "derive": true,
+      "type": "'xsmall' | 'small' | 'medium' | 'large' | 'xlarge' | 'auto' | 'initial' | 'fit-content'"
+    },
+    {
+      "name": "maxHeight",
+      "derive": true,
+      "type": "'xsmall' | 'small' | 'medium' | 'large' | 'xlarge' | 'fit-content'"
+    },
+    {
+      "name": "maxWidth",
+      "derive": true,
+      "type": "'small' | 'medium' | 'large' | 'xlarge' | 'xxlarge'"
+    },
+    {
+      "name": "visibility",
+      "derive": true
+    },
+    {
+      "name": "anchorSide",
+      "derive": true,
+      "type": "'inside-top' | 'inside-bottom' | 'inside-left' | 'inside-right' | 'inside-center' | 'outside-top' | 'outside-bottom' | 'outside-left' | 'outside-right'"
+    },
+    {
+      "name": "top",
+      "derive": true
+    },
+    {
+      "name": "left",
+      "derive": true
+    },
+    {
+      "name": "right",
+      "derive": true
+    },
+    {
+      "name": "bottom",
+      "derive": true
+    },
+    {
+      "name": "position",
+      "derive": true,
+      "type": "React.CSSProperties['position']"
+    },
+    {
+      "name": "portalContainerName",
+      "derive": true
+    },
+    {
+      "name": "overflow",
+      "derive": true
+    },
+    {
+      "name": "preventOverflow",
+      "derive": true
+    },
+    {
+      "name": "role",
+      "derive": true
+    },
+    {
+      "name": "data-test-id",
+      "derive": true
+    },
+    {
+      "name": "responsiveVariant",
+      "derive": true
+    },
+    {
+      "name": "children",
+      "derive": true
+    },
+    {
+      "name": "className",
+      "derive": true
+    },
+    {
+      "name": "style",
+      "derive": true
+    }
+  ],
+  "subcomponents": []
+}

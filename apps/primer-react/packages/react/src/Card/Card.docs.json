@@ -1,0 +1,187 @@
+{
+  "id": "card",
+  "name": "Card",
+  "status": "draft",
+  "a11yReviewed": false,
+  "importPath": "@primer/react/experimental",
+  "stories": [
+    {
+      "id": "experimental-components-card--default"
+    },
+    {
+      "id": "experimental-components-card-features--with-image"
+    },
+    {
+      "id": "experimental-components-card-features--compact"
+    },
+    {
+      "id": "experimental-components-card-features--with-link"
+    },
+    {
+      "id": "experimental-components-card-features--with-button"
+    },
+    {
+      "id": "experimental-components-card-features--custom-content"
+    },
+    {
+      "id": "experimental-components-card-features--with-metadata"
+    },
+    {
+      "id": "experimental-components-card-features--with-menu"
+    },
+    {
+      "id": "experimental-components-card-features--standalone-section"
+    },
+    {
+      "id": "experimental-components-card-features--in-list"
+    },
+    {
+      "id": "experimental-components-card-features--interactive-content"
+    }
+  ],
+  "props": [
+    {
+      "name": "children",
+      "derive": true
+    },
+    {
+      "name": "className",
+      "derive": true
+    },
+    {
+      "name": "padding",
+      "derive": true
+    },
+    {
+      "name": "shadow",
+      "derive": true
+    },
+    {
+      "name": "layout",
+      "derive": true
+    },
+    {
+      "name": "borderRadius",
+      "derive": true
+    },
+    {
+      "name": "as",
+      "type": "'div' | 'section'",
+      "defaultValue": "'div'",
+      "description": "The HTML element to render. Use `'section'` for **standalone** Cards (not inside a list of cards) so screen readers announce the Card as a labelled region. When `Card.Heading` is present, `aria-labelledby` is automatically wired. Use the default `'div'` when the Card is inside an `<li>` of a list of cards."
+    }
+  ],
+  "subcomponents": [
+    {
+      "name": "Card.Icon",
+      "props": [
+        {
+          "name": "icon",
+          "derive": true
+        },
+        {
+          "name": "aria-label",
+          "derive": true
+        },
+        {
+          "name": "className",
+          "derive": true
+        }
+      ]
+    },
+    {
+      "name": "Card.Image",
+      "props": [
+        {
+          "name": "src",
+          "derive": true
+        },
+        {
+          "name": "alt",
+          "derive": true
+        }
+      ]
+    },
+    {
+      "name": "Card.Heading",
+      "props": [
+        {
+          "name": "as",
+          "derive": true
+        },
+        {
+          "name": "children",
+          "derive": true
+        }
+      ]
+    },
+    {
+      "name": "Card.Link",
+      "props": [
+        {
+          "name": "fullCardHitArea",
+          "derive": true
+        },
+        {
+          "name": "href",
+          "derive": true
+        },
+        {
+          "name": "children",
+          "derive": true
+        }
+      ]
+    },
+    {
+      "name": "Card.Button",
+      "props": [
+        {
+          "name": "fullCardHitArea",
+          "derive": true
+        },
+        {
+          "name": "children",
+          "derive": true
+        },
+        {
+          "name": "type",
+          "type": "'button' | 'submit' | 'reset'",
+          "defaultValue": "'button'",
+          "description": "Native button type. Defaults to button to avoid accidentally submitting a surrounding form."
+        },
+        {
+          "name": "disabled",
+          "type": "boolean",
+          "description": "Disables the button, including its expanded hit area when fullCardHitArea is enabled, and removes it from the tab order. Secondary controls remain independent."
+        }
+      ]
+    },
+    {
+      "name": "Card.Description",
+      "props": [
+        {
+          "name": "children",
+          "derive": true
+        }
+      ]
+    },
+    {
+      "name": "Card.Action",
+      "props": [
+        {
+          "name": "children",
+          "derive": true
+        }
+      ]
+    },
+    {
+      "name": "Card.Metadata",
+      "props": [
+        {
+          "name": "children",
+          "derive": true
+        }
+      ]
+    }
+  ]
+}

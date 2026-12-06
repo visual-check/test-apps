@@ -1,0 +1,21 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "outDir": "./dist",
+    "typeRoots": ["../../node_modules/@types", "./node_modules/@types", "./@types"],
+    "plugins": [{"name": "typescript-plugin-css-modules"}]
+  },
+  "include": [
+    "@types/**/*.ts",
+    "src/**/*.js",
+    "src/**/*.ts",
+    "src/**/*.tsx",
+    "script/**/*.ts",
+    "rolldown.config.ts",
+    "vitest.config.mts",
+    "vitest.config.rsc.mts",
+    "config/**/*.ts",
+    ".storybook/**/*.ts",
+    ".storybook/**/*.tsx"
+  ]
+}

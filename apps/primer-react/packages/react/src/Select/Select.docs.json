@@ -1,0 +1,86 @@
+{
+  "id": "select",
+  "name": "Select",
+  "status": "alpha",
+  "a11yReviewed": "2025-01-08",
+  "stories": [
+    {
+      "id": "components-select--default"
+    },
+    {
+      "id": "components-select-features--with-option-groups"
+    },
+    {
+      "id": "components-select-features--disabled"
+    },
+    {
+      "id": "components-select-features--with-caption"
+    },
+    {
+      "id": "components-select-features--visually-hidden-label"
+    },
+    {
+      "id": "components-select-features--error"
+    },
+    {
+      "id": "components-select-features--success"
+    },
+    {
+      "id": "components-select-features--block"
+    },
+    {
+      "id": "components-select-features--small"
+    },
+    {
+      "id": "components-select-features--large"
+    },
+    {
+      "id": "components-select-features--with-custom-styling"
+    },
+    {
+      "id": "components-select-features--with-placeholder-option"
+    }
+  ],
+  "importPath": "@primer/react",
+  "props": [
+    {
+      "name": "className",
+      "derive": true
+    },
+    {
+      "name": "block",
+      "derive": true
+    },
+    {
+      "name": "disabled",
+      "derive": true
+    },
+    {
+      "name": "placeholder",
+      "derive": true
+    },
+    {
+      "name": "size",
+      "derive": true
+    },
+    {
+      "name": "validationStatus",
+      "derive": true
+    }
+  ],
+  "subcomponents": [
+    {
+      "name": "Select.Option",
+      "props": [
+        {
+          "name": "value",
+          "derive": true
+        }
+      ]
+    },
+    {
+      "name": "Select.OptGroup",
+      "props": []
+    }
+  ]
+}

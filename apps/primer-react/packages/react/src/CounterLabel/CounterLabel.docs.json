@@ -1,0 +1,33 @@
+{
+  "id": "counter_label",
+  "name": "CounterLabel",
+  "status": "alpha",
+  "a11yReviewed": "2025-01-08",
+  "stories": [
+    {
+      "id": "components-counterlabel--default"
+    },
+    {
+      "id": "components-counterlabel-features--primary-theme"
+    },
+    {
+      "id": "components-counterlabel-features--secondary-theme"
+    }
+  ],
+  "importPath": "@primer/react",
+  "props": [
+    {
+      "name": "variant",
+      "derive": true
+    },
+    {
+      "name": "scheme",
+      "derive": true
+    },
+    {
+      "name": "className",
+      "derive": true
+    }
+  ],
+  "subcomponents": []
+}

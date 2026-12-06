@@ -82,7 +82,8 @@ package_manager_spec=$(node -p "require('./package.json').packageManager.split('
 package_manager=${package_manager_spec%%@*}
 
 echo "::group::Install $package_manager_spec and http-server"
-if [[ $package_manager == bun ]]; then
+# corepack shims npm only when asked, and Bun has no corepack shim at all, so both come from npm itself.
+if [[ $package_manager == bun || $package_manager == npm ]]; then
   npm install --prefix "$tools" --no-audit --no-fund http-server@14.1.1 "$package_manager_spec"
 else
   npm install --prefix "$tools" --no-audit --no-fund http-server@14.1.1 corepack@0.36.0
@@ -119,6 +120,14 @@ case $package_manager in
       specs+=("@visual-check/$name@file:./.visual-check-packages/$name.tgz")
     done
     YARN_ENABLE_IMMUTABLE_INSTALLS=false yarn add --dev "${specs[@]}"
+    ;;
+  npm)
+    for name in "${names[@]}"; do
+      specs+=("./.visual-check-packages/$name.tgz")
+    done
+    # The root of an npm workspace takes them, as dependencies the workspaces' code resolves from the root. The
+    # packages are new and the app's min-release-age, if any, would refuse their dependencies' newest releases.
+    npm install --save-dev --no-audit --no-fund --min-release-age=0 "${specs[@]}"
     ;;
   bun)
     for name in "${names[@]}"; do

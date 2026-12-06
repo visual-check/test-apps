@@ -1,0 +1,55 @@
+{
+  "a11yReviewed": "2025-01-08",
+  "id": "spinner",
+  "importPath": "@primer/react",
+  "name": "Spinner",
+  "props": [
+    {
+      "name": "size",
+      "derive": true
+    },
+    {
+      "name": "srText",
+      "derive": true
+    },
+    {
+      "name": "aria-label",
+      "derive": true
+    },
+    {
+      "name": "className",
+      "derive": true
+    },
+    {
+      "name": "style",
+      "derive": true
+    },
+    {
+      "name": "data-*",
+      "type": "string"
+    },
+    {
+      "name": "delay",
+      "derive": true
+    }
+  ],
+  "status": "alpha",
+  "stories": [
+    {
+      "id": "components-spinner--default"
+    },
+    {
+      "id": "components-spinner-features--small"
+    },
+    {
+      "id": "components-spinner-features--large"
+    },
+    {
+      "id": "components-spinner-features--suppress-screen-reader-text"
+    },
+    {
+      "id": "components-spinner-features--with-delay"
+    }
+  ],
+  "subcomponents": []
+}

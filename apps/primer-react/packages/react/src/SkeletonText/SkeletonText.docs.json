@@ -1,0 +1,62 @@
+{
+  "id": "skeleton_text",
+  "name": "SkeletonText",
+  "status": "alpha",
+  "a11yReviewed": "2025-01-08",
+  "stories": [
+    {
+      "id": "components-skeleton-skeletontext--default"
+    },
+    {
+      "id": "components-skeleton-skeletontext-features--with-max-width"
+    },
+    {
+      "id": "components-skeleton-skeletontext-features--with-multiple-lines"
+    },
+    {
+      "id": "components-skeleton-skeletontext-features--display"
+    },
+    {
+      "id": "components-skeleton-skeletontext-features--subtitle"
+    },
+    {
+      "id": "components-skeleton-skeletontext-features--title-large"
+    },
+    {
+      "id": "components-skeleton-skeletontext-features--title-medium"
+    },
+    {
+      "id": "components-skeleton-skeletontext-features--title-small"
+    },
+    {
+      "id": "components-skeleton-skeletontext-features--body-large"
+    },
+    {
+      "id": "components-skeleton-skeletontext-features--body-medium"
+    },
+    {
+      "id": "components-skeleton-skeletontext-features--body-small"
+    }
+  ],
+  "importPath": "@primer/react/experimental",
+  "props": [
+    {
+      "name": "size",
+      "derive": true
+    },
+    {
+      "name": "lines",
+      "derive": true
+    },
+    {
+      "name": "maxWidth",
+      "derive": true,
+      "type": "string | number"
+    },
+    {
+      "name": "className",
+      "derive": true
+    }
+  ],
+  "subcomponents": []
+}

@@ -1,0 +1,65 @@
+{
+  "id": "popover",
+  "name": "Popover",
+  "status": "alpha",
+  "a11yReviewed": "2025-01-08",
+  "stories": [
+    {
+      "id": "components-popover--default"
+    }
+  ],
+  "importPath": "@primer/react",
+  "props": [
+    {
+      "name": "caret",
+      "derive": true
+    },
+    {
+      "name": "open",
+      "derive": true
+    },
+    {
+      "name": "relative",
+      "derive": true
+    },
+    {
+      "name": "className",
+      "derive": true
+    }
+  ],
+  "subcomponents": [
+    {
+      "name": "Popover.Content",
+      "props": [
+        {
+          "name": "width",
+          "derive": true
+        },
+        {
+          "name": "height",
+          "derive": true
+        },
+        {
+          "name": "overflow",
+          "derive": true
+        },
+        {
+          "name": "onClickOutside",
+          "derive": true
+        },
+        {
+          "name": "onEscape",
+          "derive": true
+        },
+        {
+          "name": "ignoreClickRefs",
+          "derive": true
+        },
+        {
+          "name": "className",
+          "derive": true
+        }
+      ]
+    }
+  ]
+}

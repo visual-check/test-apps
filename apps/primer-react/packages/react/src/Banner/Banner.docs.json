@@ -1,0 +1,145 @@
+{
+  "id": "banner",
+  "name": "Banner",
+  "status": "alpha",
+  "a11yReviewed": "2025-01-08",
+  "importPath": "@primer/react",
+  "stories": [
+    {
+      "id": "components-banner--default"
+    },
+    {
+      "id": "components-banner-features--critical"
+    },
+    {
+      "id": "components-banner-features--info"
+    },
+    {
+      "id": "components-banner-features--success"
+    },
+    {
+      "id": "components-banner-features--upsell"
+    },
+    {
+      "id": "components-banner-features--warning"
+    },
+    {
+      "id": "components-banner-features--dismiss"
+    },
+    {
+      "id": "components-banner-features--dismiss-with-actions"
+    },
+    {
+      "id": "components-banner-features--with-hidden-title"
+    },
+    {
+      "id": "components-banner-features--with-hidden-title-and-actions"
+    },
+    {
+      "id": "components-banner-features--dismissible-with-hidden-title-and-actions"
+    },
+    {
+      "id": "components-banner-features--dismissible-with-hidden-title-and-secondary-action"
+    },
+    {
+      "id": "components-banner-features--with-actions"
+    },
+    {
+      "id": "components-banner-features--custom-icon"
+    },
+    {
+      "id": "components-banner-examples--with-announcement"
+    }
+  ],
+  "props": [
+    {
+      "name": "aria-label",
+      "derive": true
+    },
+    {
+      "name": "className",
+      "derive": true
+    },
+    {
+      "name": "description",
+      "derive": true
+    },
+    {
+      "name": "hideTitle",
+      "derive": true
+    },
+    {
+      "name": "icon",
+      "derive": true
+    },
+    {
+      "name": "leadingVisual",
+      "derive": true
+    },
+    {
+      "name": "onDismiss",
+      "derive": true
+    },
+    {
+      "name": "primaryAction",
+      "derive": true
+    },
+    {
+      "name": "secondaryAction",
+      "derive": true
+    },
+    {
+      "name": "title",
+      "derive": true
+    },
+    {
+      "name": "variant",
+      "derive": true
+    },
+    {
+      "name": "layout",
+      "derive": true
+    },
+    {
+      "name": "actionsLayout",
+      "derive": true
+    },
+    {
+      "name": "flush",
+      "derive": true
+    }
+  ],
+  "subcomponents": [
+    {
+      "name": "Banner.Title",
+      "props": [
+        {
+          "name": "as",
+          "derive": true
+        },
+        {
+          "name": "className",
+          "derive": true
+        }
+      ]
+    },
+    {
+      "name": "Banner.Description",
+      "props": [
+        {
+          "name": "className",
+          "type": "string",
+          "description": "Class name(s) for custom styling."
+        }
+      ]
+    },
+    {
+      "name": "Banner.PrimaryAction",
+      "props": []
+    },
+    {
+      "name": "Banner.SecondaryAction",
+      "props": []
+    }
+  ]
+}

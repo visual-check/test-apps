@@ -1,0 +1,137 @@
+{
+  "id": "token",
+  "name": "Token",
+  "status": "alpha",
+  "a11yReviewed": "2025-01-08",
+  "stories": [
+    {
+      "id": "components-token--default"
+    },
+    {
+      "id": "components-token-features--interactive-token"
+    },
+    {
+      "id": "components-token-features--token-with-leading-visual"
+    },
+    {
+      "id": "components-token-features--token-with-on-remove-fn"
+    },
+    {
+      "id": "components-token-features--default-issue-label-token"
+    },
+    {
+      "id": "components-token-features--interactive-issue-label-token"
+    },
+    {
+      "id": "components-token-features--issue-label-token-with-on-remove-fn"
+    },
+    {
+      "id": "components-token-features--small-token"
+    },
+    {
+      "id": "components-token-features--large-token"
+    },
+    {
+      "id": "components-token-features--x-large-token"
+    },
+    {
+      "id": "components-token-features--issue-label-token-custom-colors"
+    }
+  ],
+  "importPath": "@primer/react",
+  "props": [
+    {
+      "name": "leadingVisual",
+      "derive": true
+    },
+    {
+      "name": "text",
+      "derive": true
+    },
+    {
+      "name": "as",
+      "derive": true
+    },
+    {
+      "name": "onRemove",
+      "derive": true
+    },
+    {
+      "name": "hideRemoveButton",
+      "derive": true
+    },
+    {
+      "name": "isSelected",
+      "derive": true
+    },
+    {
+      "name": "id",
+      "derive": true
+    },
+    {
+      "name": "size",
+      "derive": true
+    },
+    {
+      "name": "disabled",
+      "derive": true
+    }
+  ],
+  "subcomponents": [
+    {
+      "name": "IssueLabelToken",
+      "deprecated": true,
+      "props": [
+        {
+          "name": "fillColor",
+          "type": "string",
+          "description": "The color that corresponds to the label",
+          "defaultValue": "'#999'"
+        },
+        {
+          "name": "text",
+          "required": true,
+          "type": "React.ReactNode",
+          "description": "The text label inside the token"
+        },
+        {
+          "name": "as",
+          "type": "'button' | 'a' | 'span'",
+          "defaultValue": "'span'",
+          "description": "The element to render the token as"
+        },
+        {
+          "name": "onRemove",
+          "type": "() => void",
+          "description": "The function that gets called when a user clicks the remove button, or keys `Backspace` or `Delete` when focused on the token"
+        },
+        {
+          "name": "hideRemoveButton",
+          "type": "boolean",
+          "description": "Whether the remove button should be rendered in the token"
+        },
+        {
+          "name": "isSelected",
+          "type": "boolean",
+          "description": "Whether the token is selected"
+        },
+        {
+          "name": "id",
+          "type": "number | string",
+          "description": "A unique identifier that can be associated with the token"
+        },
+        {
+          "name": "size",
+          "type": "'small' | 'medium' | 'large' | 'xlarge'",
+          "description": "Which size the token will be rendered at",
+          "defaultValue": "'medium'"
+        },
+        {
+          "name": "disabled",
+          "type": "boolean",
+          "description": "Whether or not the token is disabled (non-interactive)."
+        }
+      ]
+    }
+  ]
+}

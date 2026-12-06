@@ -36,7 +36,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        app: [react-inspector, freecodecamp-ui, dnd-kit, sb11, mantine, spartan]
+        app: [react-inspector, freecodecamp-ui, dnd-kit, sb11, mantine, spartan, primer-react]
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
@@ -60,8 +60,8 @@ jobs:
         if: ${{ !cancelled() && steps.setup.outcome == 'success' }}
         working-directory: apps/${{ matrix.app }}
         run: ./node_modules/.bin/visual-check test
-      # Two search paths make the artifact's root their common ancestor, apps/<app>, so `gh run download -D apps/<app>`
-      # restores the baselines in place. include-hidden-files lets the second path enter .visual-check.
+      # Several search paths make the artifact's root their common ancestor, apps/<app>, so `gh run download -D apps/<app>`
+      # restores the baselines in place. include-hidden-files lets the other paths enter .visual-check.
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         if: ${{ !cancelled() && steps.setup.outcome == 'success' }}
         with:
@@ -69,6 +69,7 @@ jobs:
           path: |
             apps/${{ matrix.app }}/.visual-check/baselines/
             apps/${{ matrix.app }}/apps/*/.visual-check/baselines/
+            apps/${{ matrix.app }}/packages/*/.visual-check/baselines/
           include-hidden-files: true
           if-no-files-found: warn
           retention-days: 7
