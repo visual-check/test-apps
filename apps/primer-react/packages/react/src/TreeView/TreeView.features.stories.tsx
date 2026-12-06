@@ -1,3 +1,4 @@
+import {visualCheck} from '../../.storybook/visual-check'
 import preview from '../../.storybook/preview'
 import {
   DiffAddedIcon,
@@ -773,29 +774,32 @@ export const StressTest = meta.story(() => {
   )
 })
 
-export const ContainIntrinsicSize = meta.story(() => {
-  return (
-    <TreeView aria-label="Files">
-      {Array.from({length: 10}).map((_, i) => (
-        <TreeView.Item key={i} id={`directory-${i}`} defaultExpanded containIntrinsicSize="2rem">
-          <TreeView.LeadingVisual>
-            <TreeView.DirectoryIcon />
-          </TreeView.LeadingVisual>
-          Directory {i}
-          <TreeView.SubTree>
-            {Array.from({length: 1000}).map((_, j) => (
-              <TreeView.Item key={j} id={`directory-${i}/file-${j}`} containIntrinsicSize="2rem">
-                <TreeView.LeadingVisual>
-                  <FileIcon />
-                </TreeView.LeadingVisual>
-                File {j}
-              </TreeView.Item>
-            ))}
-          </TreeView.SubTree>
-        </TreeView.Item>
-      ))}
-    </TreeView>
-  )
+export const ContainIntrinsicSize = meta.story({
+  parameters: {...visualCheck({disable: true})},
+  render: () => {
+    return (
+      <TreeView aria-label="Files">
+        {Array.from({length: 10}).map((_, i) => (
+          <TreeView.Item key={i} id={`directory-${i}`} defaultExpanded containIntrinsicSize="2rem">
+            <TreeView.LeadingVisual>
+              <TreeView.DirectoryIcon />
+            </TreeView.LeadingVisual>
+            Directory {i}
+            <TreeView.SubTree>
+              {Array.from({length: 1000}).map((_, j) => (
+                <TreeView.Item key={j} id={`directory-${i}/file-${j}`} containIntrinsicSize="2rem">
+                  <TreeView.LeadingVisual>
+                    <FileIcon />
+                  </TreeView.LeadingVisual>
+                  File {j}
+                </TreeView.Item>
+              ))}
+            </TreeView.SubTree>
+          </TreeView.Item>
+        ))}
+      </TreeView>
+    )
+  },
 })
 
 // `containIntrinsicSize` sets `content-visibility: auto` on the row container, which implies

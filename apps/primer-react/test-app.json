@@ -1,0 +1,5 @@
+{
+  "build": "npx turbo run build:storybook --filter=@primer/react --env-mode=loose",
+  "storybooks": [{ "port": 6006, "staticDir": "packages/react/storybook-static" }],
+  "addon": false
+}

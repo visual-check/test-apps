@@ -1,3 +1,4 @@
+import {visualCheck} from '../../.storybook/visual-check'
 import preview from '../../.storybook/preview'
 import type React from 'react'
 import {useEffect, useRef, useState, type JSX} from 'react'
@@ -401,29 +402,32 @@ export const FullscreenVariant = meta.story(() => {
   )
 })
 
-export const CenteredOnPage = meta.story(() => {
-  const [open, setOpen] = useState(false)
+export const CenteredOnPage = meta.story({
+  parameters: {...visualCheck({allowOverflow: true})},
+  render: () => {
+    const [open, setOpen] = useState(false)
 
-  return (
-    <div className={classes.CenteredTrigger}>
-      <AnchoredOverlay
-        open={open}
-        onOpen={() => setOpen(true)}
-        onClose={() => setOpen(false)}
-        renderAnchor={props => <Button {...props}>Open Overlay</Button>}
-        overlayProps={{
-          role: 'dialog',
-          'aria-modal': true,
-          'aria-label': 'Centered Overlay Demo',
-        }}
-        cssAnchorPositioningSettings={{fallbackStrategy: 'default'}}
-        focusZoneSettings={{disabled: true}}
-        preventOverflow={false}
-      >
-        <div className={classes.FlexColFill}>{hoverCard}</div>
-      </AnchoredOverlay>
-    </div>
-  )
+    return (
+      <div className={classes.CenteredTrigger}>
+        <AnchoredOverlay
+          open={open}
+          onOpen={() => setOpen(true)}
+          onClose={() => setOpen(false)}
+          renderAnchor={props => <Button {...props}>Open Overlay</Button>}
+          overlayProps={{
+            role: 'dialog',
+            'aria-modal': true,
+            'aria-label': 'Centered Overlay Demo',
+          }}
+          cssAnchorPositioningSettings={{fallbackStrategy: 'default'}}
+          focusZoneSettings={{disabled: true}}
+          preventOverflow={false}
+        >
+          <div className={classes.FlexColFill}>{hoverCard}</div>
+        </AnchoredOverlay>
+      </div>
+    )
+  },
 })
 
 const gridPositions = [
@@ -438,46 +442,49 @@ const gridPositions = [
   {row: 'end', col: 'end'},
 ]
 
-export const AnchorPositionGrid = meta.story(() => {
-  const [openCell, setOpenCell] = useState<string | null>(null)
+export const AnchorPositionGrid = meta.story({
+  parameters: {...visualCheck({allowOverflow: true})},
+  render: () => {
+    const [openCell, setOpenCell] = useState<string | null>(null)
 
-  return (
-    <div className={classes.AnchorGridContainer}>
-      <div className={classes.AnchorGrid}>
-        <div className={classes.AnchorGridInner}>
-          {gridPositions.map(({row, col}) => {
-            const key = `${row}-${col}`
-            const isCenter = row === 'center' && col === 'center'
+    return (
+      <div className={classes.AnchorGridContainer}>
+        <div className={classes.AnchorGrid}>
+          <div className={classes.AnchorGridInner}>
+            {gridPositions.map(({row, col}) => {
+              const key = `${row}-${col}`
+              const isCenter = row === 'center' && col === 'center'
 
-            return (
-              <div key={key} className={classes.AnchorGridCell}>
-                <span className={classes.AnchorGridLabel}>
-                  {row} / {col}
-                </span>
-                {isCenter ? (
-                  <AnchoredOverlay
-                    open={openCell === key}
-                    onOpen={() => setOpenCell(key)}
-                    onClose={() => setOpenCell(null)}
-                    renderAnchor={props => <Button {...props}>Anchor</Button>}
-                    overlayProps={{
-                      role: 'dialog',
-                      'aria-modal': true,
-                      'aria-label': 'Anchor Position Grid Demo',
-                    }}
-                    focusZoneSettings={{disabled: true}}
-                    preventOverflow={false}
-                  >
-                    <div className={classes.FlexColFill}>{hoverCard}</div>
-                  </AnchoredOverlay>
-                ) : null}
-              </div>
-            )
-          })}
+              return (
+                <div key={key} className={classes.AnchorGridCell}>
+                  <span className={classes.AnchorGridLabel}>
+                    {row} / {col}
+                  </span>
+                  {isCenter ? (
+                    <AnchoredOverlay
+                      open={openCell === key}
+                      onOpen={() => setOpenCell(key)}
+                      onClose={() => setOpenCell(null)}
+                      renderAnchor={props => <Button {...props}>Anchor</Button>}
+                      overlayProps={{
+                        role: 'dialog',
+                        'aria-modal': true,
+                        'aria-label': 'Anchor Position Grid Demo',
+                      }}
+                      focusZoneSettings={{disabled: true}}
+                      preventOverflow={false}
+                    >
+                      <div className={classes.FlexColFill}>{hoverCard}</div>
+                    </AnchoredOverlay>
+                  ) : null}
+                </div>
+              )
+            })}
+          </div>
         </div>
       </div>
-    </div>
-  )
+    )
+  },
 })
 
 const AnchorPositionOverlay = ({

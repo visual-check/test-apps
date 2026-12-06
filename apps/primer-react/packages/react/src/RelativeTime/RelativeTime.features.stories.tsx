@@ -1,3 +1,4 @@
+import {visualCheck} from '../../.storybook/visual-check'
 import preview from '../../.storybook/preview'
 import type React from 'react'
 import RelativeTime, {type RelativeTimeProps} from './RelativeTime'
@@ -194,6 +195,7 @@ export const RecentTime: Story = meta.story({
 })
 
 export const CountDownTimer: Story = meta.story({
+  parameters: {...visualCheck({masks: {timer: {selector: 'relative-time'}}})},
   render: args => {
     const {...rest} = args
     return <RelativeTimeStoryComponent noTitle={true} {...rest} />

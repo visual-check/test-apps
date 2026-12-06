@@ -1,3 +1,4 @@
+import {visualCheck} from '../../.storybook/visual-check'
 import preview from '../../.storybook/preview'
 import type React from 'react'
 import {useCallback, useState} from 'react'
@@ -249,6 +250,7 @@ export const Default = autocompleteStoryMeta.story(() => {
 })
 
 export const Playground = autocompleteStoryMeta.type<{args: FormControlArgs<AutocompleteArgs>}>().story({
+  parameters: {...visualCheck({disable: true})},
   render: (args: FormControlArgs<AutocompleteArgs>) => {
     const {parentArgs, labelArgs, captionArgs, validationArgs} = getFormControlArgsByChildComponent(args)
     const {menuArgs, inputArgs, overlayArgs, textInputArgs} = getArgsByChildComponent(args)

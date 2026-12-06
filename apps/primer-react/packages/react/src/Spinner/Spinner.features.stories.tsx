@@ -1,3 +1,4 @@
+import {visualCheck} from '../../.storybook/visual-check'
 import preview from '../../.storybook/preview'
 import {Stack} from '../Stack/Stack'
 import Spinner from './Spinner'
@@ -20,4 +21,13 @@ export const SuppressScreenReaderText = meta.story(() => (
   </Stack>
 ))
 
-export const WithDelay = meta.story(() => <Spinner delay="long" />)
+export const WithDelay = meta.story({
+  parameters: {
+    ...visualCheck({
+      wait: async () => {
+        await new Promise(resolve => setTimeout(resolve, 1100))
+      },
+    }),
+  },
+  render: () => <Spinner delay="long" />,
+})

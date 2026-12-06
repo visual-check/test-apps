@@ -1,7 +1,7 @@
 # The test apps on visual-check's packed packages (visual-check's docs/prd/17-test-apps.md › A run, Jobs). Each app
 # installs the packages with its own package manager, builds and serves its Storybooks with scripts/setup-app.sh, and
-# runs `test` against its committed baselines through visual-check/action. freecodecamp-ui and mantine run through the
-# Action's reusable workflow, sharded, each with its consistency job. react-inspector also runs from a node job
+# runs `test` against its committed baselines through visual-check/action. freecodecamp-ui, mantine and primer-react run
+# through the Action's reusable workflow, sharded, each with its consistency job. react-inspector also runs from a node job
 # container with the docker CLI added, where the browser joins that container's network. spartan runs in its own job,
 # which adds an affected run after a global stylesheet change. On Windows, react-inspector runs from inside a WSL distro
 # with Docker Engine in it. No job installs Docker Desktop, whose install hangs Windows runners.
@@ -66,7 +66,7 @@ jobs:
               | tee -a "$GITHUB_STEP_SUMMARY"
           fi
 
-  # Each app through the Action. freecodecamp-ui's and mantine's Linux runs are the sharded ones below.
+  # Each app through the Action. freecodecamp-ui's, mantine's and primer-react's Linux runs are the sharded ones below.
   app:
     name: ${{ matrix.app }} (${{ matrix.runner }})
     needs: ref
@@ -272,8 +272,8 @@ jobs:
           retention-days: 7
 
   # The sharded runs, through the Action's reusable workflow: a consistency job, then shard jobs that wait for it, each
-  # setting the app up itself. Their report artifacts' names differ by shard, but not between the two runs
-  # (visual-check#242), so a failure in both keeps only one run's reports.
+  # setting the app up itself. Their report artifacts' names differ by shard, but not between the runs
+  # (visual-check#242), so a failure in several keeps only one run's reports.
   sharded:
     name: freecodecamp-ui, sharded
     needs: ref
@@ -299,4 +299,18 @@ jobs:
       shards: 3
       node-version-file: apps/mantine/.nvmrc
       working-directory: apps/mantine
+      setup: ../../scripts/setup-app.sh "$RUNNER_TEMP/${{ inputs.artifact }}"
+
+  # primer-react: 1,200 snapshots from a Storybook 11 with addon-a11y, in an npm workspace built by Turbo.
+  sharded-primer-react:
+    name: primer-react, sharded
+    needs: ref
+    uses: visual-check/action/.github/workflows/test.yml@5957e74c10c31c2d931f516106e18695b4c340a4 # main
+    with:
+      repository: visual-check/test-apps
+      ref: ${{ needs.ref.outputs.ref }}
+      artifact: ${{ inputs.artifact }}
+      shards: 3
+      node-version-file: apps/primer-react/.nvmrc
+      working-directory: apps/primer-react
       setup: ../../scripts/setup-app.sh "$RUNNER_TEMP/${{ inputs.artifact }}"

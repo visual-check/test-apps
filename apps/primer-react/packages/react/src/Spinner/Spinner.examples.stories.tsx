@@ -1,3 +1,4 @@
+import {visualCheck} from '../../.storybook/visual-check'
 import preview from '../../.storybook/preview'
 import React, {useEffect, useState} from 'react'
 import Spinner from './Spinner'
@@ -96,23 +97,32 @@ export const FullLifecycleVisibleLoadingText = meta.story(() => {
   )
 })
 
-export const SynchronizedSpinners = meta.story(() => (
-  <>
-    <Spinner />
-    <Delay ms={250}>
+export const SynchronizedSpinners = meta.story({
+  parameters: {
+    ...visualCheck({
+      wait: async () => {
+        await new Promise(resolve => setTimeout(resolve, 2500))
+      },
+    }),
+  },
+  render: () => (
+    <>
       <Spinner />
-    </Delay>
-    <Delay ms={750}>
-      <Spinner />
-    </Delay>
-    <Delay ms={1500}>
-      <Spinner />
-    </Delay>
-    <Delay ms={2350}>
-      <Spinner />
-    </Delay>
-  </>
-))
+      <Delay ms={250}>
+        <Spinner />
+      </Delay>
+      <Delay ms={750}>
+        <Spinner />
+      </Delay>
+      <Delay ms={1500}>
+        <Spinner />
+      </Delay>
+      <Delay ms={2350}>
+        <Spinner />
+      </Delay>
+    </>
+  ),
+})
 
 function Delay({children, ms}: {children: React.ReactNode; ms: number}) {
   const [show, setShow] = useState(false)

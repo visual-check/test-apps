@@ -1,3 +1,4 @@
+import {visualCheck} from '../../.storybook/visual-check'
 import preview from '../../.storybook/preview'
 import type React from 'react'
 import {useState} from 'react'
@@ -303,6 +304,7 @@ export const WithLoadingIndicator = meta.type<{args: TextInputProps}>().story({
     loading: true,
   },
   parameters: {
+    ...visualCheck({expectedPageErrors: ['MUST have a FormControl.Label child']}),
     controls: {
       exclude: [...textInputExcludedControlKeys, 'loaderPosition', ...Object.keys(formControlArgTypes), 'children'],
     },

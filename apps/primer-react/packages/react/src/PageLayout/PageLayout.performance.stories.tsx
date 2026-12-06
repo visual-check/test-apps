@@ -1,3 +1,4 @@
+import {visualCheck} from '../../.storybook/visual-check'
 import preview from '../../.storybook/preview'
 import React, {useState} from 'react'
 import {PageLayout} from './PageLayout'
@@ -419,6 +420,13 @@ export const ResponsiveConstraintsTest = meta.story({
 })
 
 export const KeyboardARIATest = meta.story({
+  parameters: {
+    ...visualCheck({
+      wait: async ({canvas}) => {
+        await canvas.findByText('Pane width', {exact: false})
+      },
+    }),
+  },
   name: 'Keyboard & ARIA Test',
   render: () => {
     const [ariaAttributes, setAriaAttributes] = React.useState({

@@ -1,3 +1,4 @@
+import {visualCheck} from '../../.storybook/visual-check'
 import preview from '../../.storybook/preview'
 import {within, userEvent, expect} from 'storybook/test'
 import {overflowTemplateComponent as OverflowTemplateComponent} from './UnderlineNav.features.stories'
@@ -36,6 +37,7 @@ const selectAMenuItemPlay = async ({canvasElement}: {canvasElement: HTMLElement}
 }
 
 export const KeyboardNavigation = meta.story({
+  parameters: {...visualCheck({disable: true})},
   name: 'KeyboardNavigation',
   render: () => <OverflowTemplateComponent initialSelectedIndex={1} />,
   play: async ({canvasElement}: {canvasElement: HTMLElement}) => {
@@ -124,6 +126,7 @@ export const KeyboardNavigation = meta.story({
 })
 
 export const SelectAMenuItem = meta.story({
+  parameters: {...visualCheck({disable: true})},
   name: 'SelectAMenuItem',
   render: () => <OverflowTemplateComponent initialSelectedIndex={1} />,
   play: selectAMenuItemPlay,

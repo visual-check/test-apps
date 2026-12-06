@@ -1,3 +1,4 @@
+import {visualCheck} from '../../.storybook/visual-check'
 import preview from '../../.storybook/preview'
 import React, {useState, useRef} from 'react'
 
@@ -392,8 +393,11 @@ const gridPositions = [
   {row: 'end', col: 'end'},
 ]
 
-export const AnchorPositionGridFallbackDisabled = meta.story(() => {
-  return <AnchorPositionGridFallback cssAnchorPositioningSettings={{fallbackStrategy: 'none'}} />
+export const AnchorPositionGridFallbackDisabled = meta.story({
+  parameters: {...visualCheck({allowOverflow: true})},
+  render: () => {
+    return <AnchorPositionGridFallback cssAnchorPositioningSettings={{fallbackStrategy: 'none'}} />
+  },
 })
 
 const AnchorPositionGridFallback = ({
@@ -443,6 +447,9 @@ const AnchorPositionGridFallback = ({
   )
 }
 
-export const AnchorPositionGridFallbackOppositeSide = meta.story(() => {
-  return <AnchorPositionGridFallback cssAnchorPositioningSettings={{fallbackStrategy: 'opposite-side'}} />
+export const AnchorPositionGridFallbackOppositeSide = meta.story({
+  parameters: {...visualCheck({allowOverflow: true})},
+  render: () => {
+    return <AnchorPositionGridFallback cssAnchorPositioningSettings={{fallbackStrategy: 'opposite-side'}} />
+  },
 })

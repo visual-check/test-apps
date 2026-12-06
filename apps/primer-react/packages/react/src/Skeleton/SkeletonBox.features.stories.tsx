@@ -1,3 +1,4 @@
+import {visualCheck} from '../../.storybook/visual-check'
 import preview from '../../.storybook/preview'
 import {type ComponentProps} from 'react'
 import {SkeletonBox} from './SkeletonBox'
@@ -11,4 +12,13 @@ export const CustomHeight = meta.story(() => <SkeletonBox height="4rem" />)
 
 export const CustomWidth = meta.story(() => <SkeletonBox width="300px" />)
 
-export const WithDelay = meta.story(() => <SkeletonBox delay="long" />)
+export const WithDelay = meta.story({
+  parameters: {
+    ...visualCheck({
+      wait: async () => {
+        await new Promise(resolve => setTimeout(resolve, 1100))
+      },
+    }),
+  },
+  render: () => <SkeletonBox delay="long" />,
+})

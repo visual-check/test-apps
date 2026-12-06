@@ -1,3 +1,4 @@
+import {visualCheck} from '../../.storybook/visual-check'
 import preview from '../../.storybook/preview'
 import React from 'react'
 import {ActionList} from '.'
@@ -701,23 +702,26 @@ const SideEffectDescription = () => {
   return <>{seconds} seconds passed</>
 }
 
-export const ChildWithSideEffects = meta.story(() => {
-  const user = users[0]
-  const [selected, setSelected] = React.useState(true)
+export const ChildWithSideEffects = meta.story({
+  parameters: {...visualCheck({masks: {seconds: {selector: '[data-component="ActionList.Description"]'}}})},
+  render: () => {
+    const user = users[0]
+    const [selected, setSelected] = React.useState(true)
 
-  return (
-    <ActionList selectionVariant="multiple" role="listbox" aria-label="Assignees">
-      <ActionList.Item selected={selected} onSelect={() => setSelected(!selected)} role="option">
-        <ActionList.LeadingVisual>
-          <Avatar src={`https://avatars.githubusercontent.com/${user.login}`} />
-        </ActionList.LeadingVisual>
-        {user.login}
-        <ActionList.Description>
-          <SideEffectDescription />
-        </ActionList.Description>
-      </ActionList.Item>
-    </ActionList>
-  )
+    return (
+      <ActionList selectionVariant="multiple" role="listbox" aria-label="Assignees">
+        <ActionList.Item selected={selected} onSelect={() => setSelected(!selected)} role="option">
+          <ActionList.LeadingVisual>
+            <Avatar src={`https://avatars.githubusercontent.com/${user.login}`} />
+          </ActionList.LeadingVisual>
+          {user.login}
+          <ActionList.Description>
+            <SideEffectDescription />
+          </ActionList.Description>
+        </ActionList.Item>
+      </ActionList>
+    )
+  },
 })
 
 export const InsideOverlay = meta.story(() => {
