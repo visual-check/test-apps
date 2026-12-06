@@ -1528,6 +1528,6 @@ export const WithVideo = {
   `,
 };
 
-// visual-check trial (visual-check#230). A host mask, not a selector one: the YouTube frames may still be loading when
-// visual-check looks for remote content (visual-check#277).
-WithVideo.parameters = { ...WithVideo.parameters, ...visualCheck({ masks: { youtube: { host: "www.youtube.com" } } }) }; // preview-card--with-video
+// visual-check trial (visual-check#230). The YouTube frames get a host mask, which finds them even while they're still
+// loading (visual-check#277). The <video> plays a youtube.com URL, which isn't remote content, so a selector masks it.
+WithVideo.parameters = { ...WithVideo.parameters, ...visualCheck({ masks: { youtube: { host: "www.youtube.com" }, video: { selector: "video" } } }) }; // preview-card--with-video

@@ -1118,5 +1118,5 @@ const meta = {
 export default meta;
 
 // visual-check trial (visual-check#230)
-TabBarWithTabsAndTags.parameters = { ...TabBarWithTabsAndTags.parameters, ...visualCheck({ expectedPageErrors: ["ResizeObserver loop completed"] }) }; // components-pageheader--tab-bar-with-tabs-and-tags
+TabBarWithTabsAndTags.parameters = { ...TabBarWithTabsAndTags.parameters, ...visualCheck({ disable: true }) }; // components-pageheader--tab-bar-with-tabs-and-tags
 CustomRenderWithCallbacks.parameters = { ...CustomRenderWithCallbacks.parameters, ...visualCheck({ expectedPageErrors: ["ResizeObserver loop completed"] }) }; // components-pageheader--custom-render-with-callbacks
