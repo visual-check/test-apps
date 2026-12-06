@@ -1,0 +1,101 @@
+{
+  "id": "checkbox_group",
+  "name": "CheckboxGroup",
+  "status": "alpha",
+  "a11yReviewed": "2025-01-08",
+  "stories": [
+    {
+      "id": "components-checkboxgroup--default"
+    },
+    {
+      "id": "components-checkboxgroup-features--visually-hidden-label"
+    },
+    {
+      "id": "components-checkboxgroup-features--with-external-label"
+    },
+    {
+      "id": "components-checkboxgroup-features--error"
+    },
+    {
+      "id": "components-checkboxgroup-features--success"
+    },
+    {
+      "id": "components-checkboxgroup-features--caption"
+    }
+  ],
+  "importPath": "@primer/react",
+  "props": [
+    {
+      "name": "aria-labelledby",
+      "derive": true
+    },
+    {
+      "name": "children",
+      "type": "React.ReactNode",
+      "description": "`CheckboxGroup.Label`, `CheckboxGroup.Caption`, `CheckboxGroup.Validation`, and a `FormControl` for each option."
+    },
+    {
+      "name": "disabled",
+      "derive": true
+    },
+    {
+      "name": "id",
+      "derive": true
+    },
+    {
+      "name": "onChange",
+      "derive": true
+    },
+    {
+      "name": "required",
+      "derive": true
+    },
+    {
+      "name": "className",
+      "derive": true
+    }
+  ],
+  "subcomponents": [
+    {
+      "name": "CheckboxGroup.Label",
+      "props": [
+        {
+          "name": "visuallyHidden",
+          "derive": true
+        },
+        {
+          "name": "className",
+          "derive": true
+        }
+      ]
+    },
+    {
+      "name": "CheckboxGroup.Caption",
+      "props": [
+        {
+          "name": "children",
+          "type": "React.ReactNode",
+          "description": "The caption content"
+        },
+        {
+          "name": "className",
+          "derive": true
+        }
+      ]
+    },
+    {
+      "name": "CheckboxGroup.Validation",
+      "props": [
+        {
+          "name": "children",
+          "type": "React.ReactNode",
+          "description": "The validation message"
+        },
+        {
+          "name": "variant",
+          "derive": true
+        }
+      ]
+    }
+  ]
+}

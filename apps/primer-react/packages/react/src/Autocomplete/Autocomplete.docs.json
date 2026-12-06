@@ -1,0 +1,211 @@
+{
+  "id": "autocomplete",
+  "name": "Autocomplete",
+  "status": "alpha",
+  "a11yReviewed": "2025-01-08",
+  "stories": [
+    {
+      "id": "components-autocomplete--default"
+    },
+    {
+      "id": "components-autocomplete-features--with-token-input"
+    },
+    {
+      "id": "components-autocomplete-features--add-new-item"
+    },
+    {
+      "id": "components-autocomplete-features--custom-search-filter-fn"
+    },
+    {
+      "id": "components-autocomplete-features--custom-sort-after-menu-close"
+    },
+    {
+      "id": "components-autocomplete-features--with-callback-when-overlay-open-state-changes"
+    },
+    {
+      "id": "components-autocomplete-features--async-loading-of-items"
+    },
+    {
+      "id": "components-autocomplete-features--rendering-the-menu-outside-an-overlay"
+    },
+    {
+      "id": "components-autocomplete-features--custom-overlay-menu-anchor"
+    },
+    {
+      "id": "components-autocomplete-features--in-overlay-with-custom-scroll-container-ref"
+    },
+    {
+      "id": "components-autocomplete-features--in-a-dialog"
+    }
+  ],
+  "importPath": "@primer/react",
+  "props": [
+    {
+      "name": "children",
+      "type": "React.ReactNode"
+    },
+    {
+      "name": "id",
+      "derive": true
+    }
+  ],
+  "subcomponents": [
+    {
+      "name": "Autocomplete.Input",
+      "props": [
+        {
+          "name": "as",
+          "derive": true,
+          "type": "React.ComponentType<any>"
+        },
+        {
+          "name": "openOnFocus",
+          "derive": true
+        },
+        {
+          "name": "block",
+          "derive": true
+        },
+        {
+          "name": "contrast",
+          "derive": true
+        },
+        {
+          "name": "disabled",
+          "derive": true
+        },
+        {
+          "name": "monospace",
+          "derive": true
+        },
+        {
+          "name": "size",
+          "derive": true
+        },
+        {
+          "name": "validationStatus",
+          "derive": true
+        },
+        {
+          "name": "leadingVisual",
+          "derive": true
+        },
+        {
+          "name": "trailingVisual",
+          "derive": true
+        },
+        {
+          "name": "trailingAction",
+          "derive": true
+        },
+        {
+          "name": "loading",
+          "derive": true
+        },
+        {
+          "name": "loaderPosition",
+          "derive": true
+        },
+        {
+          "name": "loaderText",
+          "derive": true
+        },
+        {
+          "name": "characterLimit",
+          "derive": true
+        },
+        {
+          "name": "icon",
+          "derive": true
+        },
+        {
+          "name": "variant",
+          "derive": true
+        },
+        {
+          "name": "width",
+          "derive": true
+        },
+        {
+          "name": "minWidth",
+          "derive": true
+        },
+        {
+          "name": "maxWidth",
+          "derive": true
+        }
+      ]
+    },
+    {
+      "name": "Autocomplete.Overlay",
+      "props": [
+        {
+          "name": "menuAnchorRef",
+          "derive": true
+        },
+        {
+          "name": "children",
+          "derive": true
+        },
+        {
+          "name": "overlayProps",
+          "derive": true,
+          "deprecated": true
+        }
+      ]
+    },
+    {
+      "name": "Autocomplete.Menu",
+      "props": [
+        {
+          "name": "items",
+          "derive": true
+        },
+        {
+          "name": "selectedItemIds",
+          "derive": true
+        },
+        {
+          "name": "aria-labelledby",
+          "derive": true
+        },
+        {
+          "name": "addNewItem",
+          "derive": true
+        },
+        {
+          "name": "emptyStateText",
+          "derive": true
+        },
+        {
+          "name": "filterFn",
+          "derive": true
+        },
+        {
+          "name": "loading",
+          "derive": true
+        },
+        {
+          "name": "sortOnCloseFn",
+          "derive": true
+        },
+        {
+          "name": "selectionVariant",
+          "derive": true
+        },
+        {
+          "name": "onOpenChange",
+          "derive": true
+        },
+        {
+          "name": "onSelectedChange",
+          "derive": true
+        },
+        {
+          "name": "customScrollContainerRef",
+          "derive": true
+        }
+      ]
+    }
+  ]
+}

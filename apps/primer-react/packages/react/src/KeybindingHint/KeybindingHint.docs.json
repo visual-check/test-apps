@@ -1,0 +1,31 @@
+{
+  "id": "KeybindingHint",
+  "name": "KeybindingHint",
+  "status": "draft",
+  "a11yReviewed": "2025-01-08",
+  "stories": [],
+  "importPath": "@primer/react/experimental",
+  "props": [
+    {
+      "name": "keys",
+      "derive": true
+    },
+    {
+      "name": "format",
+      "derive": true
+    },
+    {
+      "name": "variant",
+      "derive": true
+    },
+    {
+      "name": "size",
+      "derive": true
+    },
+    {
+      "name": "className",
+      "derive": true
+    }
+  ],
+  "subcomponents": []
+}

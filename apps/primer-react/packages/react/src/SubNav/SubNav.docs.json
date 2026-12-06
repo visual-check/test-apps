@@ -1,0 +1,62 @@
+{
+  "id": "sub_nav",
+  "name": "SubNav",
+  "status": "alpha",
+  "a11yReviewed": "2025-01-08",
+  "stories": [
+    {
+      "id": "components-subnav--default"
+    },
+    {
+      "id": "components-subnav-features--selected"
+    }
+  ],
+  "importPath": "@primer/react",
+  "props": [
+    {
+      "name": "actions",
+      "derive": true
+    },
+    {
+      "name": "align",
+      "derive": true
+    },
+    {
+      "name": "full",
+      "derive": true
+    },
+    {
+      "name": "label",
+      "derive": true
+    },
+    {
+      "name": "aria-label",
+      "type": "string",
+      "description": "Used to set the `aria-label` on the top level `<nav>` element."
+    }
+  ],
+  "subcomponents": [
+    {
+      "name": "SubNav.Link",
+      "props": [
+        {
+          "name": "href",
+          "type": "string"
+        },
+        {
+          "name": "selected",
+          "derive": true
+        },
+        {
+          "name": "to",
+          "derive": true,
+          "type": "string | Partial<Path>"
+        }
+      ]
+    },
+    {
+      "name": "SubNav.Links",
+      "props": []
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": "skeleton_box",
+  "name": "SkeletonBox",
+  "status": "alpha",
+  "a11yReviewed": "2025-01-08",
+  "stories": [
+    {
+      "id": "components-skeleton-skeletonbox--default"
+    },
+    {
+      "id": "components-skeleton-skeletonbox-features--custom-height"
+    },
+    {
+      "id": "components-skeleton-skeletonbox-features--custom-width"
+    }
+  ],
+  "importPath": "@primer/react",
+  "props": [
+    {
+      "name": "delay",
+      "derive": true
+    },
+    {
+      "name": "width",
+      "derive": true
+    },
+    {
+      "name": "height",
+      "derive": true
+    },
+    {
+      "name": "className",
+      "derive": true
+    }
+  ],
+  "subcomponents": []
+}

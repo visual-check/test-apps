@@ -1,0 +1,118 @@
+{
+  "id": "timeline",
+  "name": "Timeline",
+  "status": "alpha",
+  "a11yReviewed": "2025-01-08",
+  "stories": [
+    {
+      "id": "components-timeline--default"
+    },
+    {
+      "id": "components-timeline-features--clip-sidebar"
+    },
+    {
+      "id": "components-timeline-features--clip-sidebar-start"
+    },
+    {
+      "id": "components-timeline-features--clip-sidebar-end"
+    },
+    {
+      "id": "components-timeline-features--condensed-items"
+    },
+    {
+      "id": "components-timeline-features--timeline-break"
+    },
+    {
+      "id": "components-timeline-features--badge-variants"
+    },
+    {
+      "id": "components-timeline-features--with-inline-links"
+    },
+    {
+      "id": "components-timeline-features--with-actions"
+    },
+    {
+      "id": "components-timeline-features--with-avatar"
+    }
+  ],
+  "importPath": "@primer/react",
+  "props": [
+    {
+      "name": "clipSidebar",
+      "derive": true
+    },
+    {
+      "name": "className",
+      "derive": true
+    }
+  ],
+  "subcomponents": [
+    {
+      "name": "Timeline.Item",
+      "props": [
+        {
+          "name": "condensed",
+          "derive": true
+        },
+        {
+          "name": "className",
+          "derive": true
+        }
+      ]
+    },
+    {
+      "name": "Timeline.Badge",
+      "props": [
+        {
+          "name": "variant",
+          "derive": true,
+          "type": "'accent' | 'success' | 'attention' | 'severe' | 'danger' | 'done' | 'open' | 'closed' | 'sponsors'"
+        },
+        {
+          "name": "children",
+          "derive": true
+        },
+        {
+          "name": "className",
+          "derive": true
+        }
+      ]
+    },
+    {
+      "name": "Timeline.Body",
+      "props": [
+        {
+          "name": "className",
+          "derive": true
+        }
+      ]
+    },
+    {
+      "name": "Timeline.Break",
+      "props": [
+        {
+          "name": "className",
+          "derive": true
+        }
+      ]
+    },
+    {
+      "name": "Timeline.Actions",
+      "props": [
+        {
+          "name": "className",
+          "derive": true
+        }
+      ]
+    },
+    {
+      "name": "Timeline.Avatar",
+      "props": [
+        {
+          "name": "className",
+          "derive": true
+        }
+      ]
+    }
+  ]
+}

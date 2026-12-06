@@ -1,0 +1,192 @@
+{
+  "id": "form_control",
+  "name": "FormControl",
+  "status": "alpha",
+  "a11yReviewed": "2025-01-08",
+  "stories": [
+    {
+      "id": "components-formcontrol--default"
+    },
+    {
+      "id": "components-formcontrol-features--with-complex-inputs"
+    },
+    {
+      "id": "components-formcontrol-features--with-custom-input"
+    },
+    {
+      "id": "components-formcontrol-features--with-checkbox-and-radio-inputs"
+    },
+    {
+      "id": "components-formcontrol-features--single-input"
+    },
+    {
+      "id": "components-formcontrol-features--validation-example"
+    },
+    {
+      "id": "components-formcontrol-features--with-select-panel"
+    },
+    {
+      "id": "components-formcontrol-features--with-leading-visual"
+    },
+    {
+      "id": "components-formcontrol-features--disabled-inputs"
+    },
+    {
+      "id": "components-formcontrol-features--custom-required"
+    },
+    {
+      "id": "components-formcontrol-features--with-caption"
+    },
+    {
+      "id": "components-formcontrol-features--with-caption-and-disabled"
+    },
+    {
+      "id": "components-formcontrol-features--with-hidden-label"
+    },
+    {
+      "id": "components-formcontrol-features--with-required-indicator"
+    },
+    {
+      "id": "components-formcontrol-features--with-success-validation"
+    },
+    {
+      "id": "components-formcontrol-features--with-error-validation"
+    }
+  ],
+  "importPath": "@primer/react",
+  "props": [
+    {
+      "name": "children",
+      "derive": true
+    },
+    {
+      "name": "disabled",
+      "derive": true
+    },
+    {
+      "name": "id",
+      "derive": true
+    },
+    {
+      "name": "required",
+      "derive": true
+    },
+    {
+      "name": "layout",
+      "derive": true
+    },
+    {
+      "name": "className",
+      "derive": true
+    },
+    {
+      "name": "style",
+      "derive": true
+    },
+    {
+      "name": "ref",
+      "type": "React.RefObject<HTMLDivElement>"
+    }
+  ],
+  "subcomponents": [
+    {
+      "name": "FormControl.Label",
+      "props": [
+        {
+          "name": "visuallyHidden",
+          "derive": true
+        },
+        {
+          "name": "as",
+          "derive": true
+        },
+        {
+          "name": "requiredText",
+          "derive": true
+        },
+        {
+          "name": "requiredIndicator",
+          "derive": true
+        },
+        {
+          "name": "htmlFor",
+          "derive": true
+        },
+        {
+          "name": "id",
+          "derive": true
+        },
+        {
+          "name": "className",
+          "derive": true
+        },
+        {
+          "name": "style",
+          "derive": true
+        }
+      ]
+    },
+    {
+      "name": "FormControl.Caption",
+      "props": [
+        {
+          "name": "children",
+          "type": "React.ReactNode",
+          "description": "The content (usually just text) that is rendered to give contextual info about the field"
+        },
+        {
+          "name": "id",
+          "derive": true
+        },
+        {
+          "name": "className",
+          "derive": true
+        },
+        {
+          "name": "style",
+          "derive": true
+        }
+      ]
+    },
+    {
+      "name": "FormControl.Validation",
+      "props": [
+        {
+          "name": "children",
+          "type": "React.ReactNode",
+          "description": "The content (usually just text) that is rendered to give contextual info about the validation result for the field"
+        },
+        {
+          "name": "variant",
+          "derive": true
+        },
+        {
+          "name": "id",
+          "derive": true
+        },
+        {
+          "name": "className",
+          "derive": true
+        },
+        {
+          "name": "style",
+          "derive": true
+        }
+      ]
+    },
+    {
+      "name": "FormControl.LeadingVisual",
+      "props": [
+        {
+          "name": "children",
+          "type": "React.ReactNode",
+          "description": "The visual to render before the choice input's label"
+        },
+        {
+          "name": "style",
+          "derive": true
+        }
+      ]
+    }
+  ]
+}

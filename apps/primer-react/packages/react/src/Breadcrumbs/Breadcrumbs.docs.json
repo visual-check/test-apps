@@ -1,0 +1,76 @@
+{
+  "id": "breadcrumbs",
+  "name": "Breadcrumbs",
+  "status": "alpha",
+  "a11yReviewed": "2025-01-08",
+  "stories": [
+    {
+      "id": "components-breadcrumbs--default"
+    }
+  ],
+  "importPath": "@primer/react",
+  "props": [
+    {
+      "name": "className",
+      "derive": true
+    },
+    {
+      "name": "children",
+      "type": "React.ReactNode",
+      "description": "Breadcrumb items to render. Each item should be a `Breadcrumbs.Item` component."
+    },
+    {
+      "name": "overflow",
+      "derive": true
+    },
+    {
+      "name": "variant",
+      "derive": true
+    },
+    {
+      "name": "style",
+      "derive": true
+    }
+  ],
+  "subcomponents": [
+    {
+      "name": "Breadcrumbs.Item",
+      "props": [
+        {
+          "name": "selected",
+          "derive": true
+        },
+        {
+          "name": "to",
+          "derive": true,
+          "type": "string | Partial<Path>"
+        },
+        {
+          "name": "href",
+          "type": "string",
+          "required": false,
+          "description": "The URL that the breadcrumb item links to. Used with regular anchor elements."
+        },
+        {
+          "name": "children",
+          "type": "React.ReactNode",
+          "description": "The content to display inside the breadcrumb item, typically text."
+        },
+        {
+          "name": "ref",
+          "type": "React.RefObject<HTMLAnchorElement>"
+        },
+        {
+          "name": "as",
+          "derive": true,
+          "defaultValue": "'a'",
+          "description": "The element or component to render the item as."
+        }
+      ],
+      "passthrough": {
+        "element": "a",
+        "url": "https://developer.mozilla.org/en-US/docs/Web/HTML/Element/a#Attributes"
+      }
+    }
+  ]
+}

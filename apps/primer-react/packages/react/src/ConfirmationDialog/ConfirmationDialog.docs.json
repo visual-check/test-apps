@@ -1,0 +1,55 @@
+{
+  "id": "confirmationdialog",
+  "docsId": "confirmationdialog",
+  "name": "ConfirmationDialog",
+  "status": "alpha",
+  "a11yReviewed": "2025-01-08",
+  "importPath": "@primer/react",
+  "stories": [],
+  "props": [
+    {
+      "name": "onClose",
+      "derive": true
+    },
+    {
+      "name": "title",
+      "derive": true
+    },
+    {
+      "name": "cancelButtonContent",
+      "derive": true
+    },
+    {
+      "name": "confirmButtonContent",
+      "derive": true
+    },
+    {
+      "name": "confirmButtonType",
+      "derive": true
+    },
+    {
+      "name": "cancelButtonLoading",
+      "derive": true
+    },
+    {
+      "name": "confirmButtonLoading",
+      "derive": true
+    },
+    {
+      "name": "overrideButtonFocus",
+      "derive": true
+    },
+    {
+      "name": "className",
+      "derive": true
+    },
+    {
+      "name": "width",
+      "derive": true
+    },
+    {
+      "name": "height",
+      "derive": true
+    }
+  ]
+}

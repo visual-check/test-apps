@@ -1,0 +1,37 @@
+{
+  "id": "hidden",
+  "name": "Hidden",
+  "status": "draft",
+  "a11yReviewed": "2025-01-08",
+  "stories": [
+    {
+      "id": "experimental-components-hidden--default"
+    },
+    {
+      "id": "experimental-components-hidden-features--hide-content"
+    },
+    {
+      "id": "experimental-components-hidden-features--render-content-responsively"
+    }
+  ],
+  "importPath": "@primer/react/experimental",
+  "props": [
+    {
+      "name": "when",
+      "derive": true
+    },
+    {
+      "name": "children",
+      "derive": true
+    },
+    {
+      "name": "className",
+      "derive": true
+    },
+    {
+      "name": "style",
+      "derive": true
+    }
+  ],
+  "subcomponents": []
+}

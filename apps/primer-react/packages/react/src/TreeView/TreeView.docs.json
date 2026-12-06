@@ -1,0 +1,205 @@
+{
+  "id": "tree_view",
+  "name": "TreeView",
+  "status": "beta",
+  "a11yReviewed": "2025-01-08",
+  "stories": [
+    {
+      "id": "components-treeview-features--files"
+    },
+    {
+      "id": "components-treeview-features--files-changed"
+    },
+    {
+      "id": "components-treeview-features--async-success"
+    },
+    {
+      "id": "components-treeview-features--async-error"
+    },
+    {
+      "id": "components-treeview-features--async-with-count"
+    },
+    {
+      "id": "components-treeview-features--controlled"
+    }
+  ],
+  "importPath": "@primer/react",
+  "props": [
+    {
+      "name": "aria-label",
+      "derive": true
+    },
+    {
+      "name": "aria-labelledby",
+      "derive": true
+    },
+    {
+      "name": "className",
+      "derive": true
+    },
+    {
+      "name": "flat",
+      "derive": true
+    },
+    {
+      "name": "truncate",
+      "derive": true
+    },
+    {
+      "name": "children",
+      "derive": true
+    },
+    {
+      "name": "style",
+      "derive": true
+    }
+  ],
+  "subcomponents": [
+    {
+      "name": "TreeView.Item",
+      "props": [
+        {
+          "name": "children",
+          "derive": true
+        },
+        {
+          "name": "id",
+          "derive": true
+        },
+        {
+          "name": "aria-label",
+          "derive": true
+        },
+        {
+          "name": "aria-labelledby",
+          "derive": true
+        },
+        {
+          "name": "className",
+          "derive": true
+        },
+        {
+          "name": "current",
+          "derive": true
+        },
+        {
+          "name": "defaultExpanded",
+          "derive": true
+        },
+        {
+          "name": "expanded",
+          "derive": true
+        },
+        {
+          "name": "secondaryActions",
+          "derive": true
+        },
+        {
+          "name": "containIntrinsicSize",
+          "derive": true
+        },
+        {
+          "name": "onExpandedChange",
+          "derive": true
+        },
+        {
+          "name": "onSelect",
+          "derive": true
+        },
+        {
+          "name": "ref",
+          "type": "React.Ref<HTMLElement>"
+        },
+        {
+          "name": "as",
+          "derive": true
+        }
+      ]
+    },
+    {
+      "name": "TreeView.LeadingVisual",
+      "props": [
+        {
+          "name": "children",
+          "derive": true
+        },
+        {
+          "name": "label",
+          "derive": true
+        }
+      ]
+    },
+    {
+      "name": "TreeView.TrailingVisual",
+      "props": [
+        {
+          "name": "children",
+          "derive": true
+        },
+        {
+          "name": "label",
+          "derive": true
+        }
+      ]
+    },
+    {
+      "name": "TreeView.LeadingAction",
+      "props": [
+        {
+          "name": "children",
+          "derive": true
+        },
+        {
+          "name": "label",
+          "derive": true
+        }
+      ]
+    },
+    {
+      "name": "TreeView.DirectoryIcon",
+      "props": []
+    },
+    {
+      "name": "TreeView.SubTree",
+      "props": [
+        {
+          "name": "children",
+          "derive": true
+        },
+        {
+          "name": "state",
+          "derive": true
+        },
+        {
+          "name": "count",
+          "derive": true
+        },
+        {
+          "name": "aria-label",
+          "derive": true
+        }
+      ]
+    },
+    {
+      "name": "TreeView.ErrorDialog",
+      "props": [
+        {
+          "name": "children",
+          "derive": true
+        },
+        {
+          "name": "title",
+          "derive": true
+        },
+        {
+          "name": "onRetry",
+          "derive": true
+        },
+        {
+          "name": "onDismiss",
+          "derive": true
+        }
+      ]
+    }
+  ]
+}

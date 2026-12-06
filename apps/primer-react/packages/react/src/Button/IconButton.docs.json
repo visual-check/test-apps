@@ -1,0 +1,123 @@
+{
+  "id": "icon_button",
+  "name": "IconButton",
+  "status": "alpha",
+  "a11yReviewed": "2025-01-08",
+  "stories": [
+    {
+      "id": "components-iconbutton--default"
+    },
+    {
+      "id": "components-iconbutton-features--primary"
+    },
+    {
+      "id": "components-iconbutton-features--danger"
+    },
+    {
+      "id": "components-iconbutton-features--invisible"
+    },
+    {
+      "id": "components-iconbutton-features--disabled"
+    },
+    {
+      "id": "components-iconbutton-features--small"
+    },
+    {
+      "id": "components-iconbutton-features--medium"
+    },
+    {
+      "id": "components-iconbutton-features--large"
+    },
+    {
+      "id": "components-iconbutton-features--with-description"
+    },
+    {
+      "id": "components-iconbutton-features--external-tooltip"
+    },
+    {
+      "id": "components-iconbutton-features--as-a-menu-anchor"
+    },
+    {
+      "id": "components-iconbutton-features--loading"
+    },
+    {
+      "id": "components-iconbutton-features--loading-trigger"
+    },
+    {
+      "id": "components-iconbutton-features--keybinding-hint-on-description"
+    },
+    {
+      "id": "components-iconbutton-features--keybinding-hint"
+    }
+  ],
+  "importPath": "@primer/react",
+  "props": [
+    {
+      "name": "as",
+      "derive": true,
+      "defaultValue": "'button'"
+    },
+    {
+      "name": "href",
+      "type": "string",
+      "description": "**May only be used when `as` is set to 'a'**.\n The URL the button links to. If `as` is set to 'a', this prop is required."
+    },
+    {
+      "name": "variant",
+      "derive": true
+    },
+    {
+      "name": "size",
+      "derive": true
+    },
+    {
+      "name": "loading",
+      "derive": true
+    },
+    {
+      "name": "loadingAnnouncement",
+      "derive": true
+    },
+    {
+      "name": "inactive",
+      "derive": true
+    },
+    {
+      "name": "icon",
+      "derive": true
+    },
+    {
+      "name": "aria-label",
+      "derive": true
+    },
+    {
+      "name": "aria-labelledby",
+      "derive": true
+    },
+    {
+      "name": "keyshortcuts",
+      "derive": true
+    },
+    {
+      "name": "keybindingHint",
+      "derive": true
+    },
+    {
+      "name": "tooltipDirection",
+      "derive": true
+    },
+    {
+      "name": "description",
+      "derive": true
+    },
+    {
+      "name": "notificationIndicator",
+      "derive": true
+    },
+    {
+      "name": "unsafeDisableTooltip",
+      "derive": true
+    }
+  ],
+  "subcomponents": []
+}

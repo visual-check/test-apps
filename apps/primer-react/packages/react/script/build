@@ -1,0 +1,21 @@
+#!/bin/bash
+
+set -e
+
+# Clean up
+npm run clean
+
+# Generate types for CSS Modules
+npm run type-css-modules
+
+# Bundle
+npx rolldown -c
+
+# Build components.json file for documentation
+npm run build:components.json
+
+# Build agent docs from components.json
+npm run build:agent-docs
+
+# Build hooks.json file for documentation
+npm run build:hooks.json

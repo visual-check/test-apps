@@ -1,0 +1,92 @@
+{
+  "id": "blankslate",
+  "name": "Blankslate",
+  "status": "draft",
+  "a11yReviewed": "2025-01-08",
+  "stories": [
+    {
+      "id": "experimental-components-blankslate--default"
+    },
+    {
+      "id": "experimental-components-blankslate-features--with-visual"
+    },
+    {
+      "id": "experimental-components-blankslate-features--with-primary-action-as-link"
+    },
+    {
+      "id": "experimental-components-blankslate-features--with-primary-action-as-button"
+    },
+    {
+      "id": "experimental-components-blankslate-features--with-secondary-action"
+    },
+    {
+      "id": "experimental-components-blankslate-features--with-border"
+    },
+    {
+      "id": "experimental-components-blankslate-features--narrow"
+    },
+    {
+      "id": "experimental-components-blankslate-features--spacious"
+    }
+  ],
+  "importPath": "@primer/react/experimental",
+  "props": [
+    {
+      "name": "border",
+      "derive": true
+    },
+    {
+      "name": "narrow",
+      "derive": true
+    },
+    {
+      "name": "spacious",
+      "derive": true
+    },
+    {
+      "name": "className",
+      "derive": true
+    },
+    {
+      "name": "size",
+      "derive": true
+    }
+  ],
+  "subcomponents": [
+    {
+      "name": "Blankslate.Visual",
+      "props": []
+    },
+    {
+      "name": "Blankslate.Heading",
+      "props": [
+        {
+          "name": "as",
+          "derive": true
+        }
+      ]
+    },
+    {
+      "name": "Blankslate.Description",
+      "props": []
+    },
+    {
+      "name": "Blankslate.PrimaryAction",
+      "props": [
+        {
+          "name": "href",
+          "derive": true
+        }
+      ]
+    },
+    {
+      "name": "Blankslate.SecondaryAction",
+      "props": [
+        {
+          "name": "href",
+          "derive": true
+        }
+      ]
+    }
+  ]
+}

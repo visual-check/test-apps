@@ -1,0 +1,77 @@
+{
+  "id": "stack",
+  "name": "Stack",
+  "status": "alpha",
+  "a11yReviewed": "2025-01-08",
+  "stories": [],
+  "importPath": "@primer/react",
+  "props": [
+    {
+      "name": "as",
+      "derive": true
+    },
+    {
+      "name": "gap",
+      "derive": true
+    },
+    {
+      "name": "direction",
+      "derive": true
+    },
+    {
+      "name": "align",
+      "derive": true
+    },
+    {
+      "name": "wrap",
+      "derive": true
+    },
+    {
+      "name": "justify",
+      "derive": true
+    },
+    {
+      "name": "padding",
+      "derive": true
+    },
+    {
+      "name": "paddingBlock",
+      "derive": true
+    },
+    {
+      "name": "paddingInline",
+      "derive": true
+    },
+    {
+      "name": "className",
+      "derive": true
+    }
+  ],
+  "subcomponents": [
+    {
+      "name": "Stack.Item",
+      "props": [
+        {
+          "name": "as",
+          "derive": true
+        },
+        {
+          "name": "grow",
+          "type": "boolean | ResponsiveValue<boolean>",
+          "defaultValue": "false",
+          "description": "Allow item to keep size or expand to fill the available space"
+        },
+        {
+          "name": "shrink",
+          "type": "boolean | ResponsiveValue<boolean>",
+          "defaultValue": "true",
+          "description": "Allow item to keep size or shrink to fit the available space"
+        },
+        {
+          "name": "className",
+          "derive": true
+        }
+      ]
+    }
+  ]
+}

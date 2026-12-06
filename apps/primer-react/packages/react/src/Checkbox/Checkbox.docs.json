@@ -1,0 +1,66 @@
+{
+  "id": "checkbox",
+  "name": "Checkbox",
+  "status": "alpha",
+  "a11yReviewed": "2025-01-08",
+  "stories": [
+    {
+      "id": "components-checkbox--default"
+    },
+    {
+      "id": "components-checkbox-features--with-leading-visual"
+    },
+    {
+      "id": "components-checkbox-features--disabled"
+    },
+    {
+      "id": "components-checkbox-features--with-caption"
+    },
+    {
+      "id": "components-checkbox-features--indeterminate"
+    }
+  ],
+  "importPath": "@primer/react",
+  "props": [
+    {
+      "name": "checked",
+      "type": "boolean",
+      "description": "Modifies true/false value of the native checkbox"
+    },
+    {
+      "name": "defaultChecked",
+      "type": "boolean",
+      "description": "Checks the input by default in uncontrolled mode"
+    },
+    {
+      "name": "disabled",
+      "derive": true
+    },
+    {
+      "name": "indeterminate",
+      "derive": true
+    },
+    {
+      "name": "onChange",
+      "type": "(event: React.ChangeEvent) => void",
+      "description": "A callback function that is triggered when the checked state has been changed"
+    },
+    {
+      "name": "required",
+      "derive": true
+    },
+    {
+      "name": "validationStatus",
+      "derive": true
+    },
+    {
+      "name": "value",
+      "derive": true
+    },
+    {
+      "name": "ref",
+      "type": "React.RefObject<HTMLInputElement>"
+    }
+  ],
+  "subcomponents": []
+}

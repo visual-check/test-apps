@@ -1,0 +1,43 @@
+{
+  "id": "header",
+  "name": "Header",
+  "status": "alpha",
+  "a11yReviewed": "2025-01-08",
+  "stories": [],
+  "importPath": "@primer/react",
+  "props": [
+    {
+      "name": "as",
+      "derive": true
+    }
+  ],
+  "subcomponents": [
+    {
+      "name": "Header.Item",
+      "props": [
+        {
+          "name": "full",
+          "derive": true
+        }
+      ]
+    },
+    {
+      "name": "Header.Link",
+      "props": [
+        {
+          "name": "href",
+          "type": "string",
+          "description": "URL to be used for the Link"
+        },
+        {
+          "name": "to",
+          "derive": true
+        },
+        {
+          "name": "as",
+          "derive": true
+        }
+      ]
+    }
+  ]
+}

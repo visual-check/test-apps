@@ -1,0 +1,179 @@
+{
+  "id": "text_input",
+  "name": "TextInput",
+  "status": "alpha",
+  "a11yReviewed": "2025-01-08",
+  "stories": [
+    {
+      "id": "components-textinput--default"
+    },
+    {
+      "id": "components-textinput-features--disabled"
+    },
+    {
+      "id": "components-textinput-features--with-caption"
+    },
+    {
+      "id": "components-textinput-features--visually-hidden-label"
+    },
+    {
+      "id": "components-textinput-features--error"
+    },
+    {
+      "id": "components-textinput-features--success"
+    },
+    {
+      "id": "components-textinput-features--block"
+    },
+    {
+      "id": "components-textinput-features--small"
+    },
+    {
+      "id": "components-textinput-features--large"
+    },
+    {
+      "id": "components-textinput-features--required"
+    },
+    {
+      "id": "components-textinput-features--with-leading-visual"
+    },
+    {
+      "id": "components-textinput-features--with-trailing-icon"
+    },
+    {
+      "id": "components-textinput-features--with-trailing-action"
+    },
+    {
+      "id": "components-textinput-features--with-tooltip-direction"
+    },
+    {
+      "id": "components-textinput-features--with-loading-indicator"
+    },
+    {
+      "id": "components-textinput-features--with-autocomplete-attribute"
+    }
+  ],
+  "importPath": "@primer/react",
+  "props": [
+    {
+      "name": "aria-label",
+      "type": "string",
+      "defaultValue": "",
+      "description": "Gives the input an accessible name."
+    },
+    {
+      "name": "autoComplete",
+      "type": "string",
+      "defaultValue": "",
+      "description": "Allows input to autofill based on value given."
+    },
+    {
+      "name": "block",
+      "derive": true
+    },
+    {
+      "name": "characterLimit",
+      "derive": true
+    },
+    {
+      "name": "contrast",
+      "derive": true
+    },
+    {
+      "name": "disabled",
+      "derive": true
+    },
+    {
+      "name": "size",
+      "derive": true
+    },
+    {
+      "name": "loading",
+      "derive": true
+    },
+    {
+      "name": "loaderPosition",
+      "derive": true
+    },
+    {
+      "name": "loaderText",
+      "derive": true
+    },
+    {
+      "name": "leadingVisual",
+      "derive": true
+    },
+    {
+      "name": "monospace",
+      "derive": true
+    },
+    {
+      "name": "trailingVisual",
+      "derive": true
+    },
+    {
+      "name": "trailingAction",
+      "derive": true
+    },
+    {
+      "name": "validationStatus",
+      "derive": true
+    },
+    {
+      "name": "variant",
+      "derive": true
+    },
+    {
+      "name": "width",
+      "derive": true
+    },
+    {
+      "name": "maxWidth",
+      "derive": true
+    },
+    {
+      "name": "minWidth",
+      "derive": true
+    },
+    {
+      "name": "icon",
+      "derive": true
+    },
+    {
+      "name": "ref",
+      "type": "React.RefObject<HTMLInputElement>"
+    }
+  ],
+  "subcomponents": [
+    {
+      "name": "TextInput.Action",
+      "props": [
+        {
+          "name": "aria-label",
+          "derive": true
+        },
+        {
+          "name": "tooltipDirection",
+          "derive": true
+        },
+        {
+          "name": "icon",
+          "derive": true
+        },
+        {
+          "name": "variant",
+          "derive": true,
+          "type": "'default' | 'primary' | 'invisible' | 'danger'"
+        },
+        {
+          "name": "children",
+          "derive": true
+        },
+        {
+          "name": "ref",
+          "type": "React.RefObject<HTMLButtonElement>"
+        }
+      ]
+    }
+  ]
+}

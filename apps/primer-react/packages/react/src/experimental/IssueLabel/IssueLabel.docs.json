@@ -1,0 +1,48 @@
+{
+  "id": "issue_label",
+  "name": "IssueLabel",
+  "status": "alpha",
+  "a11yReviewed": "2025-01-08",
+  "stories": [
+    {
+      "id": "experimental-components-issuelabel--default"
+    },
+    {
+      "id": "experimental-components-issuelabel-features--group-of-labels"
+    },
+    {
+      "id": "experimental-components-issuelabel-features--hex-color"
+    }
+  ],
+  "importPath": "@primer/react/experimental",
+  "props": [
+    {
+      "name": "as",
+      "derive": true,
+      "required": false
+    },
+    {
+      "name": "className",
+      "derive": true
+    },
+    {
+      "name": "fillColor",
+      "derive": true
+    },
+    {
+      "name": "variant",
+      "derive": true
+    },
+    {
+      "name": "href",
+      "derive": true,
+      "required": false
+    },
+    {
+      "name": "onClick",
+      "derive": true,
+      "required": false
+    }
+  ],
+  "subcomponents": []
+}

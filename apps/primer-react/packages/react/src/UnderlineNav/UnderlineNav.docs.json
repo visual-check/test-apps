@@ -1,0 +1,107 @@
+{
+  "id": "underline_nav",
+  "name": "UnderlineNav",
+  "status": "beta",
+  "a11yReviewed": "2025-01-08",
+  "stories": [
+    {
+      "id": "components-underlinenav--default"
+    },
+    {
+      "id": "components-underlinenav-features--default"
+    },
+    {
+      "id": "components-underlinenav-features--with-icons"
+    },
+    {
+      "id": "components-underlinenav-features--with-counter-labels"
+    },
+    {
+      "id": "components-underlinenav-features--overflow-template"
+    },
+    {
+      "id": "components-underlinenav-features--overflow-on-narrow-screen"
+    },
+    {
+      "id": "components-underlinenav-features--counters-loading-state"
+    },
+    {
+      "id": "components-underlinenav-features--variant-flush"
+    }
+  ],
+  "importPath": "@primer/react",
+  "props": [
+    {
+      "name": "aria-label",
+      "derive": true
+    },
+    {
+      "name": "children",
+      "derive": true
+    },
+    {
+      "name": "loadingCounters",
+      "derive": true
+    },
+    {
+      "name": "hideIconsBreakpoint",
+      "derive": true
+    },
+    {
+      "name": "variant",
+      "derive": true
+    },
+    {
+      "name": "as",
+      "derive": true
+    },
+    {
+      "name": "className",
+      "derive": true
+    }
+  ],
+  "subcomponents": [
+    {
+      "name": "UnderlineNav.Item",
+      "props": [
+        {
+          "name": "aria-current",
+          "derive": true
+        },
+        {
+          "name": "counter",
+          "derive": true
+        },
+        {
+          "name": "href",
+          "derive": true
+        },
+        {
+          "name": "icon",
+          "derive": true
+        },
+        {
+          "name": "leadingVisual",
+          "derive": true
+        },
+        {
+          "name": "onSelect",
+          "derive": true
+        },
+        {
+          "name": "as",
+          "derive": true,
+          "type": "React.ElementType"
+        },
+        {
+          "name": "children",
+          "derive": true
+        }
+      ],
+      "passthrough": {
+        "element": "a",
+        "url": "https://developer.mozilla.org/en-US/docs/Web/HTML/Element/a#Attributes"
+      }
+    }
+  ]
+}

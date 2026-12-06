@@ -1,0 +1,47 @@
+{
+  "id": "link",
+  "name": "Link",
+  "status": "alpha",
+  "a11yReviewed": "2025-01-08",
+  "stories": [
+    {
+      "id": "components-link--default"
+    },
+    {
+      "id": "components-link-features--muted"
+    },
+    {
+      "id": "components-link-features--inline"
+    }
+  ],
+  "importPath": "@primer/react",
+  "props": [
+    {
+      "name": "href",
+      "type": "string",
+      "description": "URL to be used for the Link. (The `href` is passed to the underlying `<a>` element. If `as` is specified, the link behavior may need different props)."
+    },
+    {
+      "name": "muted",
+      "derive": true
+    },
+    {
+      "name": "inline",
+      "derive": true
+    },
+    {
+      "name": "hoverColor",
+      "derive": true
+    },
+    {
+      "name": "ref",
+      "type": "React.RefObject<HTMLAnchorElement>"
+    },
+    {
+      "name": "as",
+      "derive": true,
+      "defaultValue": "'a'"
+    }
+  ],
+  "subcomponents": []
+}

@@ -1,0 +1,205 @@
+{
+  "id": "select_panel_v2",
+  "docsId": "select_panel",
+  "name": "SelectPanel",
+  "status": "deprecated",
+  "a11yReviewed": false,
+  "stories": [
+    {
+      "id": "deprecated-components-selectpanel-examples--minimal"
+    },
+    {
+      "id": "deprecated-components-selectpanel-examples--short-select-panel"
+    },
+    {
+      "id": "deprecated-components-selectpanel-features--instant-selection-variant"
+    },
+    {
+      "id": "deprecated-components-selectpanel-features--with-warning"
+    },
+    {
+      "id": "deprecated-components-selectpanel-examples--open-from-menu"
+    },
+    {
+      "id": "deprecated-components-selectpanel-examples--with-groups"
+    },
+    {
+      "id": "deprecated-components-selectpanel-examples--async-search-with-use-transition"
+    },
+    {
+      "id": "deprecated-components-selectpanel-examples--async-with-suspended-list"
+    },
+    {
+      "id": "deprecated-components-selectpanel-examples--with-filter-buttons"
+    }
+  ],
+  "importPath": "@primer/react/experimental",
+  "props": [
+    {
+      "name": "title",
+      "derive": true
+    },
+    {
+      "name": "description",
+      "derive": true
+    },
+    {
+      "name": "children",
+      "derive": true
+    },
+    {
+      "name": "defaultOpen",
+      "derive": true
+    },
+    {
+      "name": "open",
+      "derive": true
+    },
+    {
+      "name": "onSubmit",
+      "derive": true
+    },
+    {
+      "name": "onCancel",
+      "derive": true
+    },
+    {
+      "name": "onClearSelection",
+      "derive": true
+    },
+    {
+      "name": "variant",
+      "derive": true
+    },
+    {
+      "name": "selectionVariant",
+      "derive": true
+    },
+    {
+      "name": "anchorRef",
+      "derive": true
+    },
+    {
+      "name": "anchoredPositionSettings",
+      "derive": true
+    },
+    {
+      "name": "width",
+      "derive": true
+    },
+    {
+      "name": "maxHeight",
+      "derive": true
+    },
+    {
+      "name": "height",
+      "derive": true
+    },
+    {
+      "name": "id",
+      "derive": true
+    },
+    {
+      "name": "className",
+      "derive": true
+    }
+  ],
+  "subcomponents": [
+    {
+      "name": "SelectPanel.Button",
+      "props": [
+        {
+          "name": "children",
+          "derive": true
+        }
+      ]
+    },
+    {
+      "name": "SelectPanel.Header",
+      "props": [
+        {
+          "name": "children",
+          "type": "React.ReactNode",
+          "description": "Rendered before the list. Recommended: `SelectPanel.SearchInput`"
+        },
+        {
+          "name": "onBack",
+          "derive": true
+        }
+      ]
+    },
+    {
+      "name": "SelectPanel.SearchInput",
+      "props": [
+        {
+          "name": "onChange",
+          "type": "React.ChangeEventHandler<HTMLInputElement>",
+          "description": "Callback when input text changes, use this for search/filter"
+        },
+        {
+          "name": "loading",
+          "derive": true
+        }
+      ]
+    },
+    {
+      "name": "SelectPanel.Footer",
+      "props": [
+        {
+          "name": "children",
+          "type": "React.ReactNode",
+          "description": "Optional: `SelectPanel.SecondaryAction`"
+        }
+      ]
+    },
+    {
+      "name": "SelectPanel.SecondaryAction",
+      "props": [
+        {
+          "name": "variant",
+          "derive": true
+        },
+        {
+          "name": "children",
+          "derive": true
+        },
+        {
+          "name": "id",
+          "derive": true
+        }
+      ]
+    },
+    {
+      "name": "SelectPanel.Loading",
+      "props": [
+        {
+          "name": "children",
+          "type": "React.ReactNode",
+          "defaultValue": "'Fetching items...'",
+          "description": "The loading text."
+        }
+      ]
+    },
+    {
+      "name": "SelectPanel.Message",
+      "props": [
+        {
+          "name": "variant",
+          "derive": true
+        },
+        {
+          "name": "size",
+          "derive": true
+        },
+        {
+          "name": "title",
+          "derive": true
+        },
+        {
+          "name": "children",
+          "derive": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "id": "truncate",
+  "name": "Truncate",
+  "status": "alpha",
+  "a11yReviewed": "2025-01-08",
+  "stories": [
+    {
+      "id": "components-truncate--default"
+    },
+    {
+      "id": "components-truncate-features--expandable"
+    },
+    {
+      "id": "components-truncate-features--inline"
+    },
+    {
+      "id": "components-truncate-features--max-width"
+    },
+    {
+      "id": "components-truncate-features--as-link"
+    }
+  ],
+  "importPath": "@primer/react",
+  "props": [
+    {
+      "name": "title",
+      "derive": true
+    },
+    {
+      "name": "maxWidth",
+      "derive": true
+    },
+    {
+      "name": "inline",
+      "derive": true
+    },
+    {
+      "name": "expandable",
+      "derive": true
+    },
+    {
+      "name": "as",
+      "derive": true,
+      "defaultValue": "'div'",
+      "description": "The element or component to render as."
+    },
+    {
+      "name": "className",
+      "derive": true
+    },
+    {
+      "name": "style",
+      "derive": true
+    }
+  ],
+  "subcomponents": []
+}

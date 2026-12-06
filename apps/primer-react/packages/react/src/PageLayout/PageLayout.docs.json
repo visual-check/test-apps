@@ -1,0 +1,377 @@
+{
+  "id": "page_layout",
+  "name": "PageLayout",
+  "status": "alpha",
+  "a11yReviewed": "2025-01-08",
+  "stories": [
+    {
+      "id": "components-pagelayout--default"
+    },
+    {
+      "id": "components-pagelayout-features--pull-request-page"
+    },
+    {
+      "id": "components-pagelayout-features--sticky-pane"
+    },
+    {
+      "id": "components-pagelayout-features--nested-scroll-container"
+    },
+    {
+      "id": "components-pagelayout-features--custom-sticky-header"
+    },
+    {
+      "id": "components-pagelayout-features--resizable-pane"
+    },
+    {
+      "id": "components-pagelayout-features--scroll-container-within-page-layout-pane"
+    },
+    {
+      "id": "components-pagelayout-features--custom-pane-widths"
+    },
+    {
+      "id": "components-pagelayout-features--with-custom-pane-heading"
+    },
+    {
+      "id": "components-pagelayout-features--resizable-pane-without-persistence"
+    },
+    {
+      "id": "components-pagelayout-features--resizable-pane-with-custom-persistence"
+    },
+    {
+      "id": "components-pagelayout-features--resizable-pane-with-number-width"
+    },
+    {
+      "id": "components-pagelayout-features--resizable-pane-with-controlled-width"
+    },
+    {
+      "id": "components-pagelayout-features--sidebar-start"
+    },
+    {
+      "id": "components-pagelayout-features--sidebar-end"
+    },
+    {
+      "id": "components-pagelayout-features--resizable-sidebar"
+    },
+    {
+      "id": "components-pagelayout-features--resizable-sidebar-without-persistence"
+    },
+    {
+      "id": "components-pagelayout-features--resizable-sidebar-with-custom-persistence"
+    },
+    {
+      "id": "components-pagelayout-features--sidebar-with-pane-resizable"
+    },
+    {
+      "id": "components-pagelayout-features--sticky-sidebar"
+    },
+    {
+      "id": "components-pagelayout-features--sidebar-fullscreen-responsive-variant"
+    }
+  ],
+  "importPath": "@primer/react",
+  "props": [
+    {
+      "name": "containerWidth",
+      "derive": true
+    },
+    {
+      "name": "padding",
+      "derive": true,
+      "type": "'none' | 'condensed' | 'normal'"
+    },
+    {
+      "name": "columnGap",
+      "derive": true,
+      "type": "'none' | 'condensed' | 'normal'"
+    },
+    {
+      "name": "rowGap",
+      "derive": true,
+      "type": "'none' | 'condensed' | 'normal'"
+    },
+    {
+      "name": "className",
+      "derive": true
+    },
+    {
+      "name": "style",
+      "derive": true
+    }
+  ],
+  "subcomponents": [
+    {
+      "name": "PageLayout.Header",
+      "props": [
+        {
+          "name": "aria-label",
+          "derive": true
+        },
+        {
+          "name": "aria-labelledby",
+          "derive": true
+        },
+        {
+          "name": "padding",
+          "derive": true,
+          "type": "'none' | 'condensed' | 'normal'"
+        },
+        {
+          "name": "divider",
+          "derive": true
+        },
+        {
+          "name": "dividerWhenNarrow",
+          "derive": true
+        },
+        {
+          "name": "hidden",
+          "derive": true
+        },
+        {
+          "name": "className",
+          "derive": true
+        },
+        {
+          "name": "style",
+          "derive": true
+        }
+      ]
+    },
+    {
+      "name": "PageLayout.Content",
+      "props": [
+        {
+          "name": "aria-label",
+          "derive": true
+        },
+        {
+          "name": "aria-labelledby",
+          "derive": true
+        },
+        {
+          "name": "as",
+          "derive": true
+        },
+        {
+          "name": "width",
+          "derive": true
+        },
+        {
+          "name": "padding",
+          "derive": true,
+          "type": "'none' | 'condensed' | 'normal'"
+        },
+        {
+          "name": "hidden",
+          "derive": true
+        },
+        {
+          "name": "className",
+          "derive": true
+        },
+        {
+          "name": "style",
+          "derive": true
+        }
+      ]
+    },
+    {
+      "name": "PageLayout.Pane",
+      "props": [
+        {
+          "name": "aria-label",
+          "derive": true
+        },
+        {
+          "name": "aria-labelledby",
+          "derive": true
+        },
+        {
+          "name": "width",
+          "derive": true
+        },
+        {
+          "name": "minWidth",
+          "derive": true
+        },
+        {
+          "name": "resizable",
+          "derive": true
+        },
+        {
+          "name": "currentWidth",
+          "derive": true
+        },
+        {
+          "name": "onResizeEnd",
+          "derive": true
+        },
+        {
+          "name": "widthStorageKey",
+          "derive": true
+        },
+        {
+          "name": "sticky",
+          "derive": true
+        },
+        {
+          "name": "offsetHeader",
+          "derive": true
+        },
+        {
+          "name": "padding",
+          "derive": true,
+          "type": "'none' | 'condensed' | 'normal'"
+        },
+        {
+          "name": "divider",
+          "derive": true
+        },
+        {
+          "name": "dividerWhenNarrow",
+          "derive": true
+        },
+        {
+          "name": "hidden",
+          "derive": true
+        },
+        {
+          "name": "position",
+          "derive": true
+        },
+        {
+          "name": "ref",
+          "type": "React.RefObject<HTMLDivElement>"
+        },
+        {
+          "name": "positionWhenNarrow",
+          "derive": true
+        },
+        {
+          "name": "id",
+          "derive": true
+        },
+        {
+          "name": "className",
+          "derive": true
+        },
+        {
+          "name": "style",
+          "derive": true
+        }
+      ]
+    },
+    {
+      "name": "PageLayout.Sidebar",
+      "props": [
+        {
+          "name": "aria-label",
+          "derive": true
+        },
+        {
+          "name": "aria-labelledby",
+          "derive": true
+        },
+        {
+          "name": "position",
+          "derive": true
+        },
+        {
+          "name": "width",
+          "derive": true
+        },
+        {
+          "name": "minWidth",
+          "derive": true
+        },
+        {
+          "name": "resizable",
+          "derive": true
+        },
+        {
+          "name": "currentWidth",
+          "derive": true
+        },
+        {
+          "name": "onResizeEnd",
+          "derive": true
+        },
+        {
+          "name": "widthStorageKey",
+          "derive": true
+        },
+        {
+          "name": "padding",
+          "derive": true,
+          "type": "'none' | 'condensed' | 'normal'"
+        },
+        {
+          "name": "divider",
+          "derive": true
+        },
+        {
+          "name": "sticky",
+          "derive": true
+        },
+        {
+          "name": "responsiveVariant",
+          "derive": true
+        },
+        {
+          "name": "hidden",
+          "derive": true
+        },
+        {
+          "name": "id",
+          "derive": true
+        },
+        {
+          "name": "className",
+          "derive": true
+        },
+        {
+          "name": "style",
+          "derive": true
+        }
+      ]
+    },
+    {
+      "name": "PageLayout.Footer",
+      "props": [
+        {
+          "name": "aria-label",
+          "derive": true
+        },
+        {
+          "name": "aria-labelledby",
+          "derive": true
+        },
+        {
+          "name": "padding",
+          "derive": true,
+          "type": "'none' | 'condensed' | 'normal'"
+        },
+        {
+          "name": "divider",
+          "derive": true
+        },
+        {
+          "name": "dividerWhenNarrow",
+          "derive": true
+        },
+        {
+          "name": "hidden",
+          "derive": true
+        },
+        {
+          "name": "className",
+          "derive": true
+        },
+        {
+          "name": "style",
+          "derive": true
+        }
+      ]
+    }
+  ]
+}

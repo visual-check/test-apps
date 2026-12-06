@@ -1,0 +1,182 @@
+{
+  "id": "dialog_v2",
+  "docsId": "dialog",
+  "name": "Dialog",
+  "status": "alpha",
+  "a11yReviewed": "2025-01-08",
+  "stories": [
+    {
+      "id": "components-dialog--default"
+    },
+    {
+      "id": "components-dialog-features--with-custom-renderers"
+    },
+    {
+      "id": "components-dialog-features--stress-test"
+    },
+    {
+      "id": "components-dialog-features--repro-multistep-dialog-with-conditional-footer"
+    },
+    {
+      "id": "components-dialog-features--bottom-sheet-narrow"
+    },
+    {
+      "id": "components-dialog-features--full-screen-narrow"
+    },
+    {
+      "id": "components-dialog-features--side-sheet"
+    },
+    {
+      "id": "components-dialog-features--return-focus-ref"
+    },
+    {
+      "id": "components-dialog-features--new-issues"
+    },
+    {
+      "id": "components-dialog-features--retains-focus-trap-with-dynamic-content"
+    },
+    {
+      "id": "components-dialog-features--align-top"
+    },
+    {
+      "id": "components-dialog-features--align-bottom"
+    }
+  ],
+  "importPath": "@primer/react",
+  "props": [
+    {
+      "name": "title",
+      "derive": true
+    },
+    {
+      "name": "subtitle",
+      "derive": true
+    },
+    {
+      "name": "renderHeader",
+      "derive": true
+    },
+    {
+      "name": "renderBody",
+      "derive": true
+    },
+    {
+      "name": "renderFooter",
+      "derive": true
+    },
+    {
+      "name": "footerButtons",
+      "derive": true
+    },
+    {
+      "name": "onClose",
+      "derive": true
+    },
+    {
+      "name": "role",
+      "derive": true
+    },
+    {
+      "name": "width",
+      "derive": true
+    },
+    {
+      "name": "height",
+      "derive": true
+    },
+    {
+      "name": "returnFocusRef",
+      "derive": true
+    },
+    {
+      "name": "initialFocusRef",
+      "derive": true
+    },
+    {
+      "name": "position",
+      "derive": true
+    },
+    {
+      "name": "align",
+      "derive": true
+    },
+    {
+      "name": "className",
+      "derive": true
+    },
+    {
+      "name": "style",
+      "derive": true
+    }
+  ],
+  "subcomponents": [
+    {
+      "name": "Dialog.Body",
+      "props": []
+    },
+    {
+      "name": "Dialog.Buttons",
+      "props": [
+        {
+          "name": "buttons",
+          "derive": true
+        }
+      ]
+    },
+    {
+      "name": "Dialog.CloseButton",
+      "props": [
+        {
+          "name": "onClose",
+          "derive": true
+        },
+        {
+          "name": "onKeyDown",
+          "derive": true
+        }
+      ]
+    },
+    {
+      "name": "Dialog.Footer",
+      "props": []
+    },
+    {
+      "name": "Dialog.Header",
+      "props": []
+    },
+    {
+      "name": "Dialog.Title",
+      "props": []
+    },
+    {
+      "name": "Dialog.Subtitle",
+      "props": []
+    },
+    {
+      "name": "DialogButtonProps",
+      "props": [
+        {
+          "name": "buttonType",
+          "type": "'default' | 'primary' | 'danger' | 'normal'",
+          "description": "The variant of Button to use"
+        },
+        {
+          "name": "content",
+          "type": "React.ReactNode",
+          "required": true,
+          "description": "The Button's inner text"
+        },
+        {
+          "name": "autoFocus",
+          "type": "boolean",
+          "description": "If true, and if this is the only button with autoFocus set to true, focus this button automatically when the dialog appears."
+        },
+        {
+          "name": "ref",
+          "type": "React.RefObject<HTMLButtonElement | null>",
+          "description": "A reference to the rendered Button’s DOM node, used together with `autoFocus` for `focusTrap`’s `initialFocus`."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "id": "progress_bar",
+  "name": "ProgressBar",
+  "status": "alpha",
+  "a11yReviewed": "2025-01-08",
+  "stories": [
+    {
+      "id": "components-progressbar--default"
+    },
+    {
+      "id": "components-progressbar-features--progress-zero"
+    },
+    {
+      "id": "components-progressbar-features--progress-half"
+    },
+    {
+      "id": "components-progressbar-features--progress-done"
+    },
+    {
+      "id": "components-progressbar-features--size-small"
+    },
+    {
+      "id": "components-progressbar-features--size-large"
+    },
+    {
+      "id": "components-progressbar-features--inline"
+    },
+    {
+      "id": "components-progressbar-features--all-colors"
+    },
+    {
+      "id": "components-progressbar-features--multiple-items"
+    },
+    {
+      "id": "components-progressbar-features--animated"
+    }
+  ],
+  "importPath": "@primer/react",
+  "props": [
+    {
+      "name": "animated",
+      "derive": true
+    },
+    {
+      "name": "progress",
+      "derive": true
+    },
+    {
+      "name": "barSize",
+      "derive": true
+    },
+    {
+      "name": "inline",
+      "derive": true
+    },
+    {
+      "name": "bg",
+      "derive": true
+    },
+    {
+      "name": "className",
+      "derive": true
+    }
+  ],
+  "subcomponents": [
+    {
+      "name": "ProgressBar.Item",
+      "props": [
+        {
+          "name": "aria-label",
+          "derive": true
+        },
+        {
+          "name": "bg",
+          "derive": true
+        },
+        {
+          "name": "progress",
+          "derive": true
+        },
+        {
+          "name": "className",
+          "derive": true
+        }
+      ]
+    }
+  ]
+}

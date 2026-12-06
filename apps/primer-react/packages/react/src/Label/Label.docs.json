@@ -1,0 +1,61 @@
+{
+  "id": "label",
+  "name": "Label",
+  "status": "alpha",
+  "a11yReviewed": "2025-01-08",
+  "stories": [
+    {
+      "id": "components-label--default"
+    },
+    {
+      "id": "components-label-features--primary"
+    },
+    {
+      "id": "components-label-features--secondary"
+    },
+    {
+      "id": "components-label-features--accent"
+    },
+    {
+      "id": "components-label-features--success"
+    },
+    {
+      "id": "components-label-features--attention"
+    },
+    {
+      "id": "components-label-features--severe"
+    },
+    {
+      "id": "components-label-features--danger"
+    },
+    {
+      "id": "components-label-features--done"
+    },
+    {
+      "id": "components-label-features--sponsors"
+    },
+    {
+      "id": "components-label-features--size-large"
+    },
+    {
+      "id": "components-label-features--size-small"
+    }
+  ],
+  "importPath": "@primer/react",
+  "props": [
+    {
+      "name": "variant",
+      "derive": true
+    },
+    {
+      "name": "size",
+      "derive": true
+    },
+    {
+      "name": "as",
+      "derive": true,
+      "defaultValue": "'span'"
+    }
+  ],
+  "subcomponents": []
+}

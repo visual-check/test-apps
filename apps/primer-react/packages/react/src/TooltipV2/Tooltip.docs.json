@@ -1,0 +1,64 @@
+{
+  "id": "tooltip_v2",
+  "name": "Tooltip",
+  "docsId": "tooltip",
+  "status": "beta",
+  "a11yReviewed": "2025-01-08",
+  "importPath": "@primer/react/next",
+  "stories": [
+    {
+      "id": "components-tooltipv2--default"
+    },
+    {
+      "id": "components-tooltipv2-features--anchor-has-margin"
+    },
+    {
+      "id": "components-tooltipv2-features--label-type"
+    },
+    {
+      "id": "components-tooltipv2-features--description-type"
+    },
+    {
+      "id": "components-tooltipv2-features--icon-button-with-description"
+    },
+    {
+      "id": "components-tooltipv2-features--all-directions"
+    },
+    {
+      "id": "components-tooltipv2-features--multiline-text"
+    },
+    {
+      "id": "components-tooltipv2-features--calculated-direction"
+    },
+    {
+      "id": "components-tooltipv2-features--on-action-menu-anchor"
+    },
+    {
+      "id": "components-tooltipv2-features--conditional-text"
+    }
+  ],
+  "props": [
+    {
+      "name": "direction",
+      "derive": true,
+      "type": "'n' | 'ne' | 'e' | 'se' | 's' | 'sw' | 'w' | 'nw'"
+    },
+    {
+      "name": "text",
+      "derive": true
+    },
+    {
+      "name": "type",
+      "derive": true
+    },
+    {
+      "name": "keybindingHint",
+      "derive": true
+    },
+    {
+      "name": "delay",
+      "derive": true
+    }
+  ],
+  "subcomponents": []
+}
