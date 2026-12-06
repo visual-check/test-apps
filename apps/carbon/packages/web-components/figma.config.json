@@ -1,0 +1,11 @@
+{
+  "codeConnect": {
+    "include": ["code-connect/**/*.figma.ts"],
+    "label": "Web Components",
+    "language": "html",
+    "interactiveSetupFigmaFileUrl": "https://www.figma.com/design/YAnB1jKx0yCUL29j6uSLpg/",
+    "documentUrlSubstitutions": {
+      "https://www.figma.com/design/YAnB1jKx0yCUL29j6uSLpg/": "https://www.figma.com/design/YAnB1jKx0yCUL29j6uSLpg/"
+    }
+  }
+}

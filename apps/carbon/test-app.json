@@ -1,0 +1,8 @@
+{
+  "build": "yarn build && yarn workspace @carbon/react storybook:build && yarn workspace @carbon/web-components storybook:build",
+  "storybooks": [
+    { "port": 3011, "staticDir": "packages/react/storybook-static" },
+    { "port": 6011, "staticDir": "packages/web-components/storybook-static" }
+  ],
+  "addon": true
+}

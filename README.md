@@ -17,6 +17,7 @@ published are installed and tested in. The spec is visual-check's
 | `mantine` | mantinedev/mantine | `49e2bcb` | MIT | 10.6.3 + addon, `@storybook/nextjs` | Yarn 4.18.1 | `mantine` on 6006 | 1,810, `@mantine/core` only | 14 |
 | `spartan` | spartan-ng/spartan | `556abc0` | MIT | 10.4.2 + addon, `@storybook/angular` in Nx | pnpm 10.30.3 | `ui-storybook` on 4400 | 259 | 1 |
 | `primer-react` | primer/react | `d307883` | MIT | 11.0.0-beta.5 with addon-a11y, `@storybook/react-vite` | npm 11.16.0, Turbo | `react` on 6006 | 1,207 | 5 |
+| `carbon` | carbon-design-system/carbon | `a8bedf3` | Apache-2.0 | 10.6.7 + addon, `@storybook/react-vite` and `@storybook/web-components-vite` | Yarn 4.10.3 | `react` on 3011, `web-components` on 6011 | 993 (545, 448) | 1 (0, 1) |
 
 ## Storybook 11
 
@@ -43,8 +44,8 @@ visual-check's on every pull request. Its jobs:
   container would. The browser joins that container's network.
 - WSL: react-inspector from inside Ubuntu 24.04 in WSL on a Windows runner, with Docker Engine installed in the distro. It's
   a plain step, `scripts/run-in-wsl.sh`, because no Action can run in the distro.
-- The sharded runs: freecodecamp-ui, mantine and primer-react, each 3 shards plus its consistency job, through the
-  Action's reusable workflow `visual-check/action/.github/workflows/test.yml`.
+- The sharded runs: freecodecamp-ui, mantine, primer-react and carbon, each 3 shards plus its consistency job, through
+  the Action's reusable workflow `visual-check/action/.github/workflows/test.yml`.
 
 Stories disabled per app are listed in each `UPSTREAM.md`.
 

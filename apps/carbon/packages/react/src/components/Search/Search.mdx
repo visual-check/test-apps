@@ -1,0 +1,49 @@
+import { ArgTypes, Meta, Canvas } from '@storybook/addon-docs/blocks';
+import * as SearchStories from './Search.stories';
+
+<Meta isTemplate />
+
+# Search
+
+[Source code](https://github.com/carbon-design-system/carbon/tree/main/packages/react/src/components/Search)
+&nbsp;|&nbsp;
+[Usage guidelines](https://www.carbondesignsystem.com/components/search/usage)
+&nbsp;|&nbsp;
+[Accessibility](https://www.carbondesignsystem.com/components/search/accessibility)
+
+{/* <!-- START doctoc generated TOC please keep comment here to allow auto update --> <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE --> */}
+
+## Table of Contents
+
+- [Overview](#overview)
+- [Expandable](#expandable)
+- [Component API](#component-api)
+- [Feedback](#feedback)
+
+{/* <!-- END doctoc generated TOC please keep comment here to allow auto update --> */}
+
+## Overview
+
+<Canvas of={SearchStories.Default} />
+
+## Expandable
+
+<Canvas of={SearchStories.Expandable} />
+
+When collapsed, the magnifier shows a tooltip above the trigger. Use
+`tooltipAlignment` to change its direction, for example when the search sits at
+the top edge of a container:
+
+```jsx
+<ExpandableSearch labelText="Search" tooltipAlignment="bottom" />
+```
+
+## Component API
+
+<ArgTypes />
+
+## Feedback
+
+Help us improve this component by providing feedback, asking questions on Slack,
+or updating this file on
+[GitHub](https://github.com/carbon-design-system/carbon/edit/main/packages/react/src/components/Search/Search.mdx).

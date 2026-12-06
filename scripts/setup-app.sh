@@ -24,9 +24,11 @@ mkdir -p "$tools/bin"
 # In Git Bash, RUNNER_TEMP is a Windows path, whose colon would split PATH. pwd gives the POSIX form.
 tools=$(cd "$tools" && pwd)
 
-# Upstream's git hooks would install into this repository's .git. Storybook's and Turborepo's telemetry would reach
-# the network.
+# Upstream's git hooks would install into this repository's .git. Storybook's, Turborepo's and IBM's telemetry would
+# reach the network. IBM's, which carbon's packages start at install, also scans the repository in the background, at
+# up to 10 GB while the Storybooks build and visual-check runs, until the runner kills or stalls the job.
 export HUSKY=0 SKIP_INSTALL_SIMPLE_GIT_HOOKS=1 STORYBOOK_DISABLE_TELEMETRY=1 TURBO_TELEMETRY_DISABLED=1
+export IBM_TELEMETRY_DISABLED=true
 export COREPACK_ENABLE_DOWNLOAD_PROMPT=0
 
 # test-app.json, read up front so that set -e stops the script if it's missing, broken or lacks a key.
