@@ -42,6 +42,11 @@ Node 24.22.3 (`.nvmrc`) and Yarn 4.10.3 (`packageManager` and `.yarn/releases`) 
 than 4.17.1, which [visual-check#275](https://github.com/visual-check/visual-check/issues/275) needed. The visual-check
 packages are installed only at run time and are never committed.
 
+carbon's packages start IBM's telemetry (`@ibm/telemetry-js`) from their `postinstall` scripts. It scans the
+repository in a background process that grew to 10 GB on a CI runner while the Storybooks built and visual-check ran,
+and the runner then killed or stalled the job. `scripts/setup-app.sh` sets `IBM_TELEMETRY_DISABLED=true`, IBM's
+documented opt-out, as it turns Storybook's and Turborepo's telemetry off.
+
 ## No workarounds for fixed bugs
 
 The trial worked around three visual-check bugs, all fixed since. This copy drops the workarounds, so it guards the
