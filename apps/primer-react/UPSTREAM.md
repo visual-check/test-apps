@@ -66,7 +66,7 @@ upstream has it, so it guards the fixes:
   `components-anchoredoverlay-dev--anchor-position-grid-fallback-opposite-side`).
 - `components-textinput-features--with-loading-indicator` logs a missing `FormControl.Label` and sets
   `expectedPageErrors`.
-- 4 stories are disabled for visual-check (see below).
+- 5 stories are disabled for visual-check (see below).
 
 ## Disabled stories
 
@@ -76,3 +76,4 @@ upstream has it, so it guards the fixes:
 | `components-underlinenav-interactions--keyboard-navigation` | `packages/react/src/UnderlineNav/UnderlineNav.interactions.stories.tsx` | its play function throws, in a plain browser too |
 | `components-underlinenav-interactions--select-a-menu-item` | `packages/react/src/UnderlineNav/UnderlineNav.interactions.stories.tsx` | its play function throws, in a plain browser too |
 | `components-treeview-features--contain-intrinsic-size` | `packages/react/src/TreeView/TreeView.features.stories.tsx` | 320,363 px tall |
+| `components-dialog-features--side-sheet` | `packages/react/src/Dialog/Dialog.features.stories.tsx` | doesn't render the same way twice: its Close tooltip opens while the sheet slides in, and lands about 1 px apart between loads |

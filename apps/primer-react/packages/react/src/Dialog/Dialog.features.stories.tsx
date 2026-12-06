@@ -1,3 +1,4 @@
+import {visualCheck} from '../../.storybook/visual-check'
 import preview from '../../.storybook/preview'
 import React, {useState, useRef, useCallback} from 'react'
 import {Stack} from '../Stack'
@@ -330,6 +331,7 @@ export const FullScreenNarrow = meta.story({
 })
 
 export const SideSheet = meta.story({
+  parameters: {...visualCheck({disable: true})},
   render: () => {
     const [isOpen, setIsOpen] = useState(true)
     const buttonRef = useRef<HTMLButtonElement>(null)
