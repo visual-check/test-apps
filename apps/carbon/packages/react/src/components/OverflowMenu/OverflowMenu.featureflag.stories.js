@@ -1,3 +1,4 @@
+import { visualCheck } from '../../../.storybook/visual-check';
 /**
  * Copyright IBM Corp. 2023, 2026
  *
@@ -279,3 +280,6 @@ export const Default = (args) => {
     </OverflowMenu>
   );
 };
+
+// visual-check trial (visual-check#230)
+AutoAlign.parameters = { ...AutoAlign.parameters, ...visualCheck({ allowOverflow: true }) }; // components-overflowmenu-feature-flag--auto-align

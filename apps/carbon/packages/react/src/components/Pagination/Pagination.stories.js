@@ -1,3 +1,4 @@
+import { visualCheck } from '../../../.storybook/visual-check';
 /**
  * Copyright IBM Corp. 2016, 2026
  *
@@ -277,3 +278,6 @@ WithRenderPageSelect.parameters = {
     exclude: ['renderPageSelect'],
   },
 };
+
+// visual-check trial (visual-check#230)
+TooltipHover.parameters = { ...TooltipHover.parameters, ...visualCheck({ wait: async ({ canvasElement }) => { for (let tries = 0; tries < 100 && !canvasElement.querySelector(".cds--popover--open"); tries += 1) { await new Promise((resolve) => setTimeout(resolve, 20)); } } }) }; // components-pagination--tooltip-hover

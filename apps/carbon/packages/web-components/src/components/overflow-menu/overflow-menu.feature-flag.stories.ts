@@ -1,3 +1,4 @@
+import { visualCheck } from '../../../.storybook/visual-check';
 /**
  * Copyright IBM Corp. 2026
  *
@@ -277,3 +278,6 @@ const meta = {
 };
 
 export default meta;
+
+// visual-check trial (visual-check#230)
+AutoAlign.parameters = { ...AutoAlign.parameters, ...visualCheck({ allowOverflow: true }) }; // components-overflowmenu-feature-flag--auto-align

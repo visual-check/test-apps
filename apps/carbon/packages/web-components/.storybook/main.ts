@@ -64,6 +64,7 @@ const config: StorybookConfig = {
       },
     },
     '@storybook/addon-links',
+    getAbsolutePath('@visual-check/storybook-addon'),
   ],
   features: {
     interactions: false, // disable Interactions tab

@@ -1,3 +1,4 @@
+import { visualCheck } from '../../../.storybook/visual-check';
 /**
  * Copyright IBM Corp. 2023
  *
@@ -269,3 +270,6 @@ WithMenuAlignment.parameters = {
     ],
   },
 };
+
+// visual-check trial (visual-check#230)
+ExperimentalAutoAlign.parameters = { ...ExperimentalAutoAlign.parameters, ...visualCheck({ allowOverflow: true }) }; // components-menubutton--experimental-auto-align

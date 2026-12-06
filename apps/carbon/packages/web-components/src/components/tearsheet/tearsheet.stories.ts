@@ -1,3 +1,4 @@
+import { visualCheck } from '../../../.storybook/visual-check';
 /**
  *
  * Copyright IBM Corp. 2026
@@ -640,3 +641,19 @@ const meta = {
 };
 
 export default meta;
+
+// visual-check trial (visual-check#230)
+// Two focus moves race after the tearsheet opens: one to #input1, and the header's timer to the close button. The
+// hook lets both run, then focuses #input1 itself, so every capture shows the same focus.
+Default.parameters = {
+  ...Default.parameters,
+  ...visualCheck({
+    wait: async () => {
+      await new Promise((resolve) => setTimeout(resolve, 300));
+      const input = document.querySelector<HTMLElement>('#input1');
+      const inner = input?.shadowRoot?.querySelector<HTMLElement>('input') ?? input;
+      inner?.focus();
+      await new Promise((resolve) => requestAnimationFrame(resolve));
+    },
+  }),
+}; // components-tearsheet--default

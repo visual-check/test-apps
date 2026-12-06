@@ -1,3 +1,4 @@
+import { visualCheck } from '../../../.storybook/visual-check';
 /**
  * Copyright IBM Corp. 2026
  *
@@ -1526,3 +1527,7 @@ export const WithVideo = {
     </cds-grid>
   `,
 };
+
+// visual-check trial (visual-check#230). A host mask, not a selector one: the YouTube frames may still be loading when
+// visual-check looks for remote content (visual-check#277).
+WithVideo.parameters = { ...WithVideo.parameters, ...visualCheck({ masks: { youtube: { host: "www.youtube.com" } } }) }; // preview-card--with-video

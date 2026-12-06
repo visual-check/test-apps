@@ -1,3 +1,4 @@
+import { visualCheck } from '../../../.storybook/visual-check';
 /**
  * Copyright IBM Corp. 2025, 2026
  *
@@ -176,3 +177,23 @@ const meta: Meta = {
 };
 
 export default meta;
+
+// visual-check trial (visual-check#230)
+// The coachmark moves focus a timeout and a frame after it opens, into its shadow roots.
+const waitForCoachmarkFocus = async () => {
+  for (let tries = 0; tries < 100; tries += 1) {
+    const hosts: string[] = [];
+    let active: Element | null = document.activeElement;
+    while (active) {
+      hosts.push(active.localName);
+      active = active.shadowRoot?.activeElement ?? null;
+    }
+    if (hosts.some((name) => name.startsWith('cds-coachmark'))) {
+      return;
+    }
+    await new Promise((resolve) => setTimeout(resolve, 20));
+  }
+  throw new Error('The coachmark never took focus');
+};
+Tooltip.parameters = { ...Tooltip.parameters, ...visualCheck({ wait: waitForCoachmarkFocus }) }; // components-onboarding-coachmark--tooltip
+Floating.parameters = { ...Floating.parameters, ...visualCheck({ wait: waitForCoachmarkFocus }) }; // components-onboarding-coachmark--floating

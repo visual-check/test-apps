@@ -1,3 +1,4 @@
+import { visualCheck } from '../../../.storybook/visual-check';
 /**
  * Copyright IBM Corp. 2024, 2026
  *
@@ -199,3 +200,17 @@ export const Floating = (args, context) => {
 Floating.args = {
   align: 'bottom',
 };
+
+// visual-check trial (visual-check#230)
+// The coachmark moves focus 100 ms and a frame after it opens.
+const waitForCoachmarkFocus = async () => {
+  for (let tries = 0; tries < 100; tries += 1) {
+    if (document.activeElement?.closest('[class*="coachmark"]')) {
+      return;
+    }
+    await new Promise((resolve) => setTimeout(resolve, 20));
+  }
+  throw new Error('The coachmark never took focus');
+};
+Tooltip.parameters = { ...Tooltip.parameters, ...visualCheck({ allowOverflow: true, wait: waitForCoachmarkFocus }) }; // components-onboarding-coachmark--tooltip
+Floating.parameters = { ...Floating.parameters, ...visualCheck({ wait: waitForCoachmarkFocus }) }; // components-onboarding-coachmark--floating

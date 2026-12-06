@@ -1,3 +1,4 @@
+import { visualCheck } from '../../../.storybook/visual-check';
 /**
  * Copyright IBM Corp. 2016, 2026
  *
@@ -262,3 +263,6 @@ ExperimentalAutoAlign.args = {
   defaultOpen: true,
 };
 ExperimentalAutoAlign.argTypes = experimentalArgTypes;
+
+// visual-check trial (visual-check#230)
+ExperimentalAutoAlign.parameters = { ...ExperimentalAutoAlign.parameters, ...visualCheck({ allowOverflow: true }) }; // components-toggletip--experimental-auto-align

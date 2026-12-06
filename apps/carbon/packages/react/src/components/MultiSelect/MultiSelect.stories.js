@@ -1,3 +1,4 @@
+import { visualCheck } from '../../../.storybook/visual-check';
 /**
  * Copyright IBM Corp. 2016, 2026
  *
@@ -758,3 +759,6 @@ export const SelectAllWithDynamicItems = (args) => {
 };
 
 SelectAllWithDynamicItems.args = { ...sharedArgs };
+
+// visual-check trial (visual-check#230)
+ExperimentalAutoAlign.parameters = { ...ExperimentalAutoAlign.parameters, ...visualCheck({ allowOverflow: true }) }; // components-multiselect--experimental-auto-align

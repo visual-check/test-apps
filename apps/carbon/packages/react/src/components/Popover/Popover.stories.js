@@ -1,3 +1,4 @@
+import { visualCheck } from '../../../.storybook/visual-check';
 /**
  * Copyright IBM Corp. 2016, 2026
  *
@@ -489,3 +490,7 @@ TabTipExperimentalAutoAlign.parameters = {
     include: autoAlignControls.filter((control) => control !== 'caret'),
   },
 };
+
+// visual-check trial (visual-check#230)
+ExperimentalAutoAlign.parameters = { ...ExperimentalAutoAlign.parameters, ...visualCheck({ allowOverflow: true }) }; // components-popover--experimental-auto-align
+TabTipExperimentalAutoAlign.parameters = { ...TabTipExperimentalAutoAlign.parameters, ...visualCheck({ allowOverflow: true }) }; // components-popover--tab-tip-experimental-auto-align

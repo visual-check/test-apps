@@ -75,6 +75,7 @@ const config: StorybookConfig = {
         },
       },
     },
+    '@visual-check/storybook-addon',
   ],
   core: {
     builder: '@storybook/builder-vite',
