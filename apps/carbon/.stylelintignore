@@ -1,0 +1,15 @@
+**/build/**
+**/dist/**
+**/examples/**
+**/vendor/**
+**/_inlined/**
+**/coverage/**
+**/storybook-static*/**
+
+# Generated SCSS
+packages/colors/index.scss
+packages/themes/scss/**/generated/**
+packages/web-components/scss/**
+
+# Storybook-only styles
+packages/react/src/components/**

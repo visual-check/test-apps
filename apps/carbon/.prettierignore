@@ -1,0 +1,54 @@
+build
+dist
+es
+html
+lib
+node_modules
+ts
+umd
+
+# React
+**/storybook-static*/**
+packages/react/icons/index.js
+packages/react/icons/index.esm.js
+packages/react/icons/index.d.ts
+
+# Changelogs
+**/CHANGELOG.md
+
+# Generated sass files
+**/scss/vendor/**
+**/_inlined/**
+
+# Examples
+packages/**/examples/**
+!packages/themes/examples/**
+!packages/grid/examples/css-grid/**
+
+# Yarn
+**/.yarn/**
+
+# Generated files
+**/generated/**
+packages/themes/tokens/next/themes/**
+
+# Templates
+**/*.template.*
+
+# Nextjs
+.next
+
+# Upgrade
+packages/upgrade/cli.js
+packages/upgrade/**/*.output.js
+packages/upgrade/**/*.output.tsx
+
+# Accessibility Verification Testing
+**/.avt/**
+
+# .github files
+CODEOWNERS
+PULL_REQUEST_TEMPLATE.md
+
+# Third-party schemas, kept identical to the published files
+packages/test-utils/tokens/schemas/*/*.json
