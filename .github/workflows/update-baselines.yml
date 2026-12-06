@@ -36,7 +36,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        app: [carbon]
+        app: [react-inspector, freecodecamp-ui, dnd-kit, sb11, mantine, spartan, primer-react, carbon]
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
@@ -54,15 +54,7 @@ jobs:
         run: ../../scripts/setup-app.sh "$RUNNER_TEMP/packages"
       - name: Update the baselines
         working-directory: apps/${{ matrix.app }}
-        run: |
-          (while true; do echo "== $(date +%T)"; free -m | sed -n 2,3p; ps -eo rss,comm --sort=-rss | head -6; docker stats --no-stream --format '{{.Name}} {{.MemUsage}} {{.CPUPerc}}' 2>/dev/null; sleep 10; done) > "$RUNNER_TEMP/mem.log" 2>&1 &
-          timeout 25m env -u CI ./node_modules/.bin/visual-check update --all --reporter log 2>&1 | grep -v '^written ' || true
-          tail -60 "$RUNNER_TEMP/mem.log"
-      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
-        if: always()
-        with:
-          name: mem-${{ matrix.app }}
-          path: ${{ runner.temp }}/mem.log
+        run: env -u CI ./node_modules/.bin/visual-check update --all
       # A story `update` couldn't write has no baseline, so this fails too, on its consistency check.
       - name: Test against them
         if: ${{ !cancelled() && steps.setup.outcome == 'success' }}
