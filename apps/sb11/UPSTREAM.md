@@ -2,8 +2,7 @@
 
 A copy of `apps/freecodecamp-ui` ([freeCodeCamp/ui](https://github.com/freeCodeCamp/ui) at
 [`b0c467b`](https://github.com/freeCodeCamp/ui/tree/b0c467b97708cb71746f770fa1a0682711be1559), BSD-3-Clause, see
-`LICENSE.md`, kept for its notice) upgraded to Storybook 11.0.0-beta.3. Renovate moves it to each newer Storybook 11
-prerelease, then to 11's stable releases.
+`LICENSE.md`, kept for its notice) upgraded to Storybook 11.0.3. Renovate moves it to each newer Storybook 11 release.
 
 ## Left out
 
@@ -25,8 +24,8 @@ run time and are never committed.
 ## Local changes
 
 - `package.json` and `pnpm-lock.yaml`: `storybook`, `@storybook/react-vite`, `@storybook/react`,
-  `@storybook/addon-docs` and `@storybook/addon-a11y` at 11.0.0-beta.3 in place of 10.6.7. Upstream's `.storybook`
-  builds on 11 unchanged.
+  `@storybook/addon-docs` and `@storybook/addon-a11y` at 11.0.3 in place of 10.6.7. Upstream's `.storybook` builds on 11
+  unchanged.
 - `src/quiz-question/audio/audio.stories.tsx`, `src/quiz-question/quiz-question.stories.tsx` and
   `src/quiz/quiz.stories.tsx`: four stories are disabled for visual-check (see below).
 
