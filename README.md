@@ -13,7 +13,7 @@ published are installed and tested in. The spec is visual-check's
 | `react-inspector` | storybookjs/react-inspector | `ae89c6c` | MIT | 9.1.4 | Yarn 4.17.1 | `react-inspector` on 9001 | 76 | none |
 | `freecodecamp-ui` | freeCodeCamp/ui | `b0c467b` | BSD-3-Clause | 10.6.7 + addon | pnpm 12.21.0 | `freecodecamp-ui` on 6006 | 112 | 4 |
 | `dnd-kit` | clauderic/dnd-kit | `ccaf3d5` | MIT | 9.1.21 | Bun 1.3.11 | `stories` on 6006, `stories-vanilla` on 6007, `stories-vue` on 6008, `stories-solid` on 6009, `stories-svelte` on 6010 | 111 (63, 10, 13, 12, 13) | 1 (1, 0, 0, 0, 0) |
-| `sb11` | `apps/freecodecamp-ui`, upgraded | `b0c467b` | BSD-3-Clause | 11.0.0-beta.3 | pnpm 12.21.0 | `sb11` on 6006 | 112 | 4 |
+| `sb11` | `apps/freecodecamp-ui`, upgraded | `b0c467b` | BSD-3-Clause | 11.0.3 | pnpm 12.21.0 | `sb11` on 6006 | 112 | 4 |
 | `mantine` | mantinedev/mantine | `49e2bcb` | MIT | 10.6.3 + addon, `@storybook/nextjs` | Yarn 4.18.1 | `mantine` on 6006 | 1,810, `@mantine/core` only | 14 |
 | `spartan` | spartan-ng/spartan | `556abc0` | MIT | 10.4.2 + addon, `@storybook/angular` in Nx | pnpm 10.30.3 | `ui-storybook` on 4400 | 259 | 1 |
 | `primer-react` | primer/react | `d307883` | MIT | 11.0.0-beta.5 with addon-a11y, `@storybook/react-vite` | npm 11.16.0, Turbo | `react` on 6006 | 1,207 | 5 |
@@ -22,8 +22,8 @@ published are installed and tested in. The spec is visual-check's
 ## Storybook 11
 
 `sb11` is `freecodecamp-ui` on Storybook 11. `renovate.json` moves its Storybook packages to each newer Storybook 11
-prerelease, then to 11's stable releases, and leaves everything else alone. Renovate needs the
-[Renovate GitHub App](https://github.com/apps/renovate) installed on this repository.
+release and leaves everything else alone. Renovate needs the [Renovate GitHub App](https://github.com/apps/renovate)
+installed on this repository.
 
 ## A run
 
