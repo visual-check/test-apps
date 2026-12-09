@@ -3,6 +3,7 @@ import { Table, TableColumn, TableDurationColumn, TableRow, TableSimpleColumn } 
 import { type Args, defineMeta, type StoryContext } from '@storybook/addon-svelte-csf';
 import { fn } from 'storybook/test';
 
+import { visualCheck } from '../../.storybook/visual-check';
 import RowClickActionsColumn from './table/RowClickActionsColumn.svelte';
 
 /**
@@ -15,6 +16,8 @@ const { Story } = defineMeta({
   title: 'Table',
   tags: ['autodocs'],
   args: {},
+  // The rows reach 3 px past the right edge of the page.
+  parameters: { ...visualCheck({ allowOverflow: true }) },
 });
 
 type Person = {

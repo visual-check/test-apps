@@ -26,6 +26,7 @@ const config: StorybookConfig = {
     '@storybook/addon-svelte-csf',
     '@storybook/addon-themes',
     '@storybook/addon-docs',
+    '@visual-check/storybook-addon',
   ],
   typescript: {
     check: true,

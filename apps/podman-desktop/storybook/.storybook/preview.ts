@@ -21,9 +21,11 @@ import { withThemeByClassName } from '@storybook/addon-themes';
 import '@fortawesome/fontawesome-free/css/all.min.css';
 import './main.css';
 import './themes.css';
+import { visualCheck } from './visual-check';
 
 const preview: Preview = {
   parameters: {
+    ...visualCheck({ modes: ['dark', 'hc-light', 'hc-dark'] }),
     controls: {
       matchers: {
         color: /(background|color)$/i,
