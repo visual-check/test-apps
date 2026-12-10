@@ -29,6 +29,8 @@ tools=$(cd "$tools" && pwd)
 # up to 10 GB while the Storybooks build and visual-check runs, until the runner kills or stalls the job.
 export HUSKY=0 SKIP_INSTALL_SIMPLE_GIT_HOOKS=1 STORYBOOK_DISABLE_TELEMETRY=1 TURBO_TELEMETRY_DISABLED=1
 export IBM_TELEMETRY_DISABLED=true
+# Electron's binary, which podman-desktop's install would download, isn't needed to build or serve a Storybook.
+export ELECTRON_SKIP_BINARY_DOWNLOAD=1
 export COREPACK_ENABLE_DOWNLOAD_PROMPT=0
 
 # test-app.json, read up front so that set -e stops the script if it's missing, broken or lacks a key.
